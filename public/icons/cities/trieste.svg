@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Miramare Castle -->
+  <rect x="6" y="10" width="12" height="8" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Towers -->
+  <rect x="6" y="6" width="3" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="15" y="6" width="3" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Battlements -->
+  <path d="M7 6V4H8V6" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M16 6V4H17V6" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Sea -->
+  <path d="M2 18H6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 18H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Cliff -->
+  <path d="M6 18V20H18V18" stroke="#2b2b2a" stroke-width="2"/>
+</svg>

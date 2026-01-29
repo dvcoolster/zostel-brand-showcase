@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Promenade des Anglais -->
+  <path d="M2 14H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Palm trees -->
+  <path d="M6 14V10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6 10C4 8 3 7 3 7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6 10C8 8 9 7 9 7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18 14V10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 10C16 8 15 7 15 7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18 10C20 8 21 7 21 7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Beach/Sea -->
+  <path d="M2 18C4 17 6 17 8 18C10 19 12 19 14 18C16 17 18 17 20 18C22 19 22 19 22 19" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sun -->
+  <circle cx="12" cy="5" r="2" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

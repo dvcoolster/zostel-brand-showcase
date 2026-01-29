@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Medieval walls -->
+  <rect x="4" y="8" width="16" height="12" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Towers -->
+  <rect x="2" y="6" width="4" height="6" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="18" y="6" width="4" height="6" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Conical roofs -->
+  <path d="M2 6L4 3L6 6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 6L20 3L22 6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Battlements -->
+  <path d="M8 8V6H10V8" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M14 8V6H16V8" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Gate -->
+  <path d="M11 20V16H13V20" stroke="#2b2b2a" stroke-width="2"/>
+</svg>

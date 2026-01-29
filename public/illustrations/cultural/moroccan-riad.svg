@@ -1,0 +1,66 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky (viewed from courtyard) -->
+  <rect x="40" y="0" width="120" height="50" fill="#99DDFF"/>
+
+  <!-- Surrounding walls -->
+  <rect x="0" y="0" width="40" height="150" fill="#DDAA77"/>
+  <rect x="160" y="0" width="40" height="150" fill="#DDAA77"/>
+  <rect x="40" y="0" width="120" height="20" fill="#DDAA77"/>
+
+  <!-- Decorative tiles on walls (zellige) -->
+  <rect x="5" y="80" width="30" height="40" fill="#0066CC"/>
+  <rect x="10" y="85" width="20" height="30" fill="#33CCCC"/>
+  <path d="M15 90L20 95L25 90L20 85Z" fill="#FFFFFF"/>
+  <path d="M15 105L20 110L25 105L20 100Z" fill="#FFFFFF"/>
+
+  <rect x="165" y="80" width="30" height="40" fill="#0066CC"/>
+  <rect x="170" y="85" width="20" height="30" fill="#33CCCC"/>
+  <path d="M175 90L180 95L185 90L180 85Z" fill="#FFFFFF"/>
+  <path d="M175 105L180 110L185 105L180 100Z" fill="#FFFFFF"/>
+
+  <!-- Arched doorways -->
+  <path d="M5 50C5 35 15 25 25 25C35 25 45 35 45 50V75H5V50Z" fill="#5A5A5A"/>
+  <path d="M155 50C155 35 165 25 175 25C185 25 195 35 195 50V75H155V50Z" fill="#5A5A5A"/>
+
+  <!-- Courtyard floor (tiled) -->
+  <rect x="40" y="50" width="120" height="100" fill="#DDCCAA"/>
+  <path d="M40 70H160" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M40 90H160" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M40 110H160" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M40 130H160" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M60 50V150" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M80 50V150" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M100 50V150" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M120 50V150" stroke="#CCBB99" stroke-width="1"/>
+  <path d="M140 50V150" stroke="#CCBB99" stroke-width="1"/>
+
+  <!-- Central fountain -->
+  <ellipse cx="100" cy="100" rx="25" ry="15" fill="#33CCCC"/>
+  <ellipse cx="100" cy="100" rx="20" ry="12" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  <ellipse cx="100" cy="98" rx="8" ry="5" fill="#DDAA77"/>
+  <!-- Water jet -->
+  <path d="M100 98V85" stroke="#33CCCC" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="100" cy="83" rx="5" ry="3" fill="#33CCCC" opacity="0.5"/>
+
+  <!-- Orange trees in pots -->
+  <rect x="50" y="115" width="10" height="12" fill="#8B4513"/>
+  <ellipse cx="55" cy="108" rx="10" ry="10" fill="#00AA77"/>
+  <circle cx="52" cy="105" r="2" fill="#f15824"/>
+  <circle cx="58" cy="108" r="2" fill="#f15824"/>
+
+  <rect x="140" y="115" width="10" height="12" fill="#8B4513"/>
+  <ellipse cx="145" cy="108" rx="10" ry="10" fill="#00AA77"/>
+  <circle cx="142" cy="105" r="2" fill="#f15824"/>
+  <circle cx="148" cy="108" r="2" fill="#f15824"/>
+
+  <!-- Hanging lanterns -->
+  <path d="M70 20V30" stroke="#5A5A5A" stroke-width="1"/>
+  <rect x="65" y="30" width="10" height="15" fill="#FFAA00" opacity="0.8"/>
+
+  <path d="M130 20V30" stroke="#5A5A5A" stroke-width="1"/>
+  <rect x="125" y="30" width="10" height="15" fill="#FFAA00" opacity="0.8"/>
+
+  <!-- Birds -->
+  <path d="M80 15C82 13 84 15 86 13" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M110 12C112 10 114 12 116 10" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

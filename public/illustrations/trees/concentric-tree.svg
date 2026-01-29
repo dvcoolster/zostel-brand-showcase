@@ -1,0 +1,22 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Trunk -->
+  <rect x="47" y="85" width="6" height="15" fill="#2b2b2a"/>
+
+  <!-- Concentric semicircles - rainbow/arch style -->
+  <g>
+    <!-- Outermost arc -->
+    <path d="M10,85 A40,40 0 0,1 90,85" fill="none" stroke="#33CCCC" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Second arc -->
+    <path d="M18,85 A32,32 0 0,1 82,85" fill="none" stroke="#33CCCC" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Third arc -->
+    <path d="M26,85 A24,24 0 0,1 74,85" fill="none" stroke="#33CCCC" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Fourth arc -->
+    <path d="M34,85 A16,16 0 0,1 66,85" fill="none" stroke="#33CCCC" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Innermost arc -->
+    <path d="M42,85 A8,8 0 0,1 58,85" fill="none" stroke="#33CCCC" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

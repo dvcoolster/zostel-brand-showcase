@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Old town walls -->
+  <path d="M4 20V10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 20V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 20V6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 20V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 20V10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wall connections -->
+  <path d="M4 10H8V8H12V6L12 6H12V8H16V10H20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tower tops -->
+  <circle cx="4" cy="10" r="1.5" fill="#2b2b2a"/>
+  <circle cx="12" cy="6" r="1.5" fill="#2b2b2a"/>
+  <circle cx="20" cy="10" r="1.5" fill="#2b2b2a"/>
+</svg>

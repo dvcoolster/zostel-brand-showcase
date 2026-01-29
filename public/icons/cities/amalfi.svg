@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cliffside buildings -->
+  <rect x="4" y="10" width="4" height="10" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="10" y="6" width="4" height="14" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="16" y="8" width="4" height="12" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Church dome -->
+  <path d="M10 6C10 4 12 2 12 2C12 2 14 4 14 6" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Windows -->
+  <rect x="5" y="12" width="2" height="2" fill="#2b2b2a"/>
+  <rect x="17" y="10" width="2" height="2" fill="#2b2b2a"/>
+  <!-- Sea -->
+  <path d="M2 20H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

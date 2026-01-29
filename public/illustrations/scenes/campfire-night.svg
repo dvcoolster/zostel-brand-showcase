@@ -1,0 +1,48 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Night sky -->
+  <rect x="0" y="0" width="200" height="100" fill="#2b2b2a"/>
+
+  <!-- Stars -->
+  <circle cx="20" cy="20" r="1.5" fill="#FFFFFF"/>
+  <circle cx="50" cy="35" r="1" fill="#FFFFFF"/>
+  <circle cx="80" cy="15" r="1.5" fill="#FFFFFF"/>
+  <circle cx="100" cy="40" r="1" fill="#FFFFFF"/>
+  <circle cx="130" cy="25" r="2" fill="#FFFFFF"/>
+  <circle cx="160" cy="45" r="1" fill="#FFFFFF"/>
+  <circle cx="180" cy="20" r="1.5" fill="#FFFFFF"/>
+  <circle cx="40" cy="55" r="1" fill="#FFFFFF"/>
+  <circle cx="150" cy="60" r="1" fill="#FFFFFF"/>
+
+  <!-- Moon -->
+  <circle cx="170" cy="30" r="15" fill="#FFCC77"/>
+  <circle cx="175" cy="28" r="12" fill="#2b2b2a"/>
+
+  <!-- Ground -->
+  <rect x="0" y="100" width="200" height="50" fill="#5A5A5A"/>
+
+  <!-- Tent -->
+  <path d="M30,100 L60,60 L90,100 Z" fill="#f15824"/>
+  <path d="M50,100 L60,75 L70,100 Z" fill="#2b2b2a"/>
+
+  <!-- Campfire glow -->
+  <ellipse cx="130" cy="100" rx="40" ry="15" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Fire logs -->
+  <rect x="115" y="115" width="30" height="6" rx="3" fill="#5A5A5A" transform="rotate(-15 130 118)"/>
+  <rect x="115" y="115" width="30" height="6" rx="3" fill="#5A5A5A" transform="rotate(15 130 118)"/>
+
+  <!-- Fire flames -->
+  <path d="M130,120 Q120,100 125,85 Q130,95 130,85 Q130,95 135,85 Q140,100 130,120 Z" fill="#f15824"/>
+  <path d="M130,115 Q125,100 128,90 Q130,98 132,90 Q135,100 130,115 Z" fill="#FFAA00"/>
+  <path d="M130,110 Q127,102 129,95 Q130,100 131,95 Q133,102 130,110 Z" fill="#FFF000"/>
+
+  <!-- Sparks -->
+  <circle cx="120" cy="75" r="2" fill="#FFAA00"/>
+  <circle cx="140" cy="70" r="1.5" fill="#f15824"/>
+  <circle cx="125" cy="65" r="1" fill="#FFAA00"/>
+
+  <!-- Person silhouette -->
+  <circle cx="160" cy="85" r="6" fill="#2b2b2a"/>
+  <rect x="157" y="90" width="6" height="15" fill="#2b2b2a"/>
+  <path d="M155,95 L150,105" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+</svg>

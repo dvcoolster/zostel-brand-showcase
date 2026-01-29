@@ -1,0 +1,70 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="30" rx="25" ry="12" fill="#FFFFFF"/>
+
+  <!-- Palm tree left -->
+  <rect x="18" y="40" width="8" height="60" fill="#8B4513"/>
+  <path d="M22 40C10 30 5 25 0 25" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M22 40C15 25 15 15 20 10" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M22 40C35 30 45 25 50 30" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M22 45C5 40 0 45 0 50" stroke="#008866" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Palm tree right -->
+  <rect x="172" y="45" width="8" height="55" fill="#8B4513"/>
+  <path d="M176 45C190 35 195 30 200 30" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M176 45C185 30 185 20 180 15" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M176 45C165 35 155 30 150 35" stroke="#00AA77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M176 50C195 45 200 50 200 55" stroke="#008866" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Grass/garden -->
+  <rect x="0" y="100" width="200" height="50" fill="#88DD44"/>
+
+  <!-- Tropical plants -->
+  <ellipse cx="60" cy="105" rx="15" ry="12" fill="#00AA77"/>
+  <ellipse cx="140" cy="108" rx="12" ry="10" fill="#00AA77"/>
+  <ellipse cx="85" cy="115" rx="10" ry="8" fill="#008866"/>
+  <ellipse cx="115" cy="112" rx="12" ry="9" fill="#008866"/>
+
+  <!-- Flowers -->
+  <circle cx="55" cy="100" r="4" fill="#FF0066"/>
+  <circle cx="65" cy="102" r="3" fill="#FFAA00"/>
+  <circle cx="135" cy="103" r="4" fill="#FF0066"/>
+  <circle cx="145" cy="105" r="3" fill="#f15824"/>
+
+  <!-- Hammock 1 (main, occupied) -->
+  <path d="M25 75C45 95 70 100 100 100C130 100 155 95 175 75" stroke="#8B4513" stroke-width="3" fill="none"/>
+  <!-- Hammock fabric -->
+  <path d="M30 78C50 95 75 98 100 98C125 98 150 95 170 78" fill="#f15824" opacity="0.8"/>
+  <path d="M35 80C55 92 78 95 100 95C122 95 145 92 165 80" fill="#FFAA00" opacity="0.6"/>
+  <!-- Ropes to trees -->
+  <path d="M25 75L22 55" stroke="#8B4513" stroke-width="2"/>
+  <path d="M175 75L176 55" stroke="#8B4513" stroke-width="2"/>
+  <!-- Person in hammock -->
+  <circle cx="100" cy="85" r="6" fill="#FFCC77"/>
+  <ellipse cx="100" cy="92" rx="15" ry="5" fill="#0066CC"/>
+
+  <!-- Hammock 2 (empty, background) -->
+  <path d="M50 110C60 118 75 120 90 120C105 120 120 118 130 110" stroke="#8B4513" stroke-width="2" fill="#00AA77" opacity="0.5"/>
+
+  <!-- Side table -->
+  <ellipse cx="70" cy="95" rx="8" ry="4" fill="#8B4513"/>
+  <rect x="67" y="95" width="6" height="15" fill="#8B4513"/>
+  <!-- Book and drink -->
+  <rect x="66" y="92" width="6" height="4" fill="#f15824"/>
+  <rect x="73" y="90" width="3" height="6" fill="#2b2b2a"/>
+
+  <!-- Butterfly -->
+  <path d="M150 70L153 67L156 70L153 73Z" fill="#FF0066"/>
+  <path d="M150 70L147 67L144 70L147 73Z" fill="#FFAA00"/>
+
+  <!-- Birds -->
+  <path d="M80 35C82 33 84 35 86 33" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M120 40C122 38 124 40 126 38" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Sun rays hint -->
+  <circle cx="170" cy="20" r="12" fill="#FFAA00" opacity="0.3"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Duomo di Milano Gothic spires -->
+  <path d="M12 2L10 8H14L12 2Z" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 6L7 10H9L8 6Z" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 6L15 10H17L16 6Z" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Main facade -->
+  <rect x="5" y="10" width="14" height="10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Gothic windows -->
+  <path d="M8 12V17" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M12 12V17" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M16 12V17" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Door -->
+  <path d="M10 20V16C10 15 11 14 12 14C13 14 14 15 14 16V20" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

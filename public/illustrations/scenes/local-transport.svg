@@ -1,0 +1,81 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="45" cy="25" rx="20" ry="10" fill="white"/>
+  <ellipse cx="60" cy="23" rx="15" ry="8" fill="white"/>
+  <ellipse cx="150" cy="30" rx="18" ry="9" fill="white"/>
+
+  <!-- Buildings background -->
+  <rect x="0" y="50" width="25" height="50" fill="#FFCC77" opacity="0.6"/>
+  <rect x="30" y="40" width="30" height="60" fill="#f15824" opacity="0.3"/>
+  <rect x="65" y="55" width="25" height="45" fill="#FFCC77" opacity="0.6"/>
+  <rect x="110" y="45" width="35" height="55" fill="#00AA77" opacity="0.3"/>
+  <rect x="150" y="50" width="25" height="50" fill="#FFCC77" opacity="0.6"/>
+  <rect x="180" y="40" width="20" height="60" fill="#0066CC" opacity="0.3"/>
+
+  <!-- Street -->
+  <rect y="100" width="200" height="50" fill="#5A5A5A" opacity="0.3"/>
+  <path d="M0 125H200" stroke="#FFAA00" stroke-width="2" stroke-dasharray="10 5"/>
+
+  <!-- Auto-rickshaw (tuk-tuk) -->
+  <rect x="30" y="105" width="30" height="20" rx="3" fill="#FFAA00"/>
+  <path d="M25 110C22 110 20 115 20 118C20 122 22 125 25 125H30V105L25 110Z" fill="#FF9900"/>
+  <!-- Canopy -->
+  <path d="M30 105Q45 100 60 105" fill="#2b2b2a"/>
+  <!-- Wheels -->
+  <circle cx="25" cy="125" r="5" fill="#2b2b2a"/>
+  <circle cx="55" cy="125" r="5" fill="#2b2b2a"/>
+  <!-- Driver -->
+  <circle cx="35" cy="112" r="4" fill="#2b2b2a"/>
+  <!-- Passengers -->
+  <circle cx="48" cy="112" r="3" fill="#2b2b2a"/>
+  <circle cx="55" cy="112" r="3" fill="#2b2b2a"/>
+
+  <!-- Bicycle -->
+  <circle cx="100" cy="125" r="8" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <circle cx="120" cy="125" r="8" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <path d="M100 125L110 115L120 125" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M110 115V125" stroke="#2b2b2a" stroke-width="2"/>
+  <circle cx="110" cy="108" r="4" fill="#2b2b2a"/>
+  <path d="M110 112L107 120" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M107 120L100 125" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M107 120L115 127" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Basket -->
+  <rect x="118" y="112" width="8" height="6" stroke="#5A5A5A" stroke-width="1.5" fill="none"/>
+
+  <!-- Motorbike/scooter -->
+  <circle cx="160" cy="125" r="6" fill="#2b2b2a"/>
+  <circle cx="180" cy="125" r="6" fill="#2b2b2a"/>
+  <path d="M160 125L168 118L180 125" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="162" y="113" width="12" height="6" rx="2" fill="#f15824"/>
+  <!-- Rider -->
+  <circle cx="170" cy="105" r="5" fill="#2b2b2a"/>
+  <path d="M170 110L168 118" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Helmet -->
+  <ellipse cx="170" cy="103" rx="6" ry="4" fill="#0066CC"/>
+
+  <!-- Street vendors -->
+  <rect x="5" y="108" width="12" height="18" fill="#00AA77"/>
+  <circle cx="11" cy="105" r="4" fill="#2b2b2a"/>
+
+  <!-- Cart with goods -->
+  <rect x="7" y="118" width="8" height="6" fill="#FFAA00"/>
+
+  <!-- Pedestrian -->
+  <circle cx="85" cy="112" r="4" fill="#2b2b2a"/>
+  <path d="M85 116V128" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M82 120L88 120" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M85 128L82 138" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M85 128L88 138" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Traffic light -->
+  <rect x="140" y="95" width="6" height="15" fill="#5A5A5A"/>
+  <circle cx="143" cy="100" r="2" fill="#00AA77"/>
+  <path d="M143 110V130" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Shop signs -->
+  <rect x="35" y="60" width="20" height="8" fill="#FF0066"/>
+  <rect x="115" y="55" width="25" height="8" fill="#FFAA00"/>
+</svg>

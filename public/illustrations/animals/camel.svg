@@ -1,0 +1,29 @@
+<svg width="150" height="100" viewBox="0 0 150 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Camel body -->
+  <ellipse cx="75" cy="55" rx="45" ry="25" fill="#f15824"/>
+
+  <!-- Hump -->
+  <ellipse cx="60" cy="35" rx="18" ry="18" fill="#f15824"/>
+  <ellipse cx="90" cy="38" rx="15" ry="15" fill="#f15824"/>
+
+  <!-- Saddle/blanket -->
+  <path d="M45,40 Q75,25 105,40 L100,55 Q75,45 50,55 Z" fill="#FF0066"/>
+
+  <!-- Head -->
+  <ellipse cx="130" cy="40" rx="12" ry="8" fill="#f15824"/>
+
+  <!-- Neck -->
+  <path d="M110,50 Q120,35 130,35" stroke="#f15824" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Eye -->
+  <circle cx="135" cy="38" r="2" fill="#2b2b2a"/>
+
+  <!-- Legs -->
+  <rect x="45" y="75" width="8" height="22" rx="3" fill="#f15824"/>
+  <rect x="60" y="75" width="8" height="22" rx="3" fill="#f15824"/>
+  <rect x="82" y="75" width="8" height="22" rx="3" fill="#f15824"/>
+  <rect x="97" y="75" width="8" height="22" rx="3" fill="#f15824"/>
+
+  <!-- Tail -->
+  <path d="M30,55 Q20,60 25,70" stroke="#f15824" stroke-width="4" stroke-linecap="round"/>
+</svg>

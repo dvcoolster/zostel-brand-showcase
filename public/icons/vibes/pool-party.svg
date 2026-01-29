@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pool floatie -->
+  <ellipse cx="12" cy="14" rx="8" ry="4" stroke="#2b2b2a" stroke-width="2"/>
+  <ellipse cx="12" cy="14" rx="4" ry="2" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Person on floatie -->
+  <circle cx="12" cy="10" r="3" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Waves -->
+  <path d="M2 18C4 17 6 17 8 18C10 19 12 19 14 18C16 17 18 17 20 18C22 19 22 19 22 19" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Drink -->
+  <path d="M18 8L19 6H21L20 8" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

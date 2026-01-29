@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Speech bubbles -->
+  <path d="M4 4H12V10H8L6 12V10H4V4Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 10H20V16H16L14 18V16H12V10Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- A and あ symbols -->
+  <text x="7" y="8" fill="#2b2b2a" font-size="4" font-weight="bold">A</text>
+  <text x="15" y="14" fill="#2b2b2a" font-size="3">あ</text>
+</svg>

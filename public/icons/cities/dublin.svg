@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ha'penny Bridge arch -->
+  <path d="M3 16C3 10 8 6 12 6C16 6 21 10 21 16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Bridge railings -->
+  <path d="M5 14V16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M9 10V16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M12 8V16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M15 10V16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M19 14V16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- River Liffey -->
+  <path d="M2 18C4 17 6 17 8 18C10 19 12 19 14 18C16 17 18 17 20 18C22 19 22 19 22 19" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sun half -->
+  <path d="M4 16C4 11.5817 7.58172 8 12 8C16.4183 8 20 11.5817 20 16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sun rays -->
+  <path d="M12 4V6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6 6L7.5 7.5" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 6L16.5 7.5" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 12H4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 12H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Horizon -->
+  <path d="M2 16H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Reflection -->
+  <path d="M8 18H16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M10 20H14" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

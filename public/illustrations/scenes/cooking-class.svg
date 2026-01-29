@@ -1,0 +1,74 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Kitchen background -->
+  <rect width="200" height="150" fill="#FFCC77" opacity="0.3"/>
+
+  <!-- Back wall with shelves -->
+  <rect x="10" y="10" width="180" height="80" fill="#FFCC77" opacity="0.5"/>
+
+  <!-- Shelves -->
+  <path d="M20 25H80" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M120 25H180" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M20 50H80" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Jars and pots on shelves -->
+  <rect x="25" y="15" width="10" height="10" fill="#f15824" opacity="0.6"/>
+  <rect x="40" y="12" width="8" height="13" fill="#00AA77" opacity="0.6"/>
+  <rect x="55" y="15" width="12" height="10" fill="#FFAA00" opacity="0.6"/>
+  <rect x="125" y="15" width="10" height="10" fill="#FF0066" opacity="0.6"/>
+  <rect x="150" y="12" width="8" height="13" fill="#0066CC" opacity="0.6"/>
+  <rect x="25" y="40" width="15" height="10" fill="#5A5A5A" opacity="0.4"/>
+  <rect x="50" y="40" width="10" height="10" fill="#5A5A5A" opacity="0.4"/>
+
+  <!-- Counter/cooking station -->
+  <rect x="20" y="90" width="160" height="50" fill="#5A5A5A" opacity="0.2"/>
+  <path d="M20 90H180" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Stove -->
+  <rect x="80" y="95" width="40" height="35" fill="#2b2b2a" opacity="0.3"/>
+  <circle cx="90" cy="105" r="6" stroke="#f15824" stroke-width="2"/>
+  <circle cx="110" cy="105" r="6" stroke="#f15824" stroke-width="2"/>
+
+  <!-- Pot with steam -->
+  <ellipse cx="90" cy="100" rx="8" ry="4" fill="#5A5A5A"/>
+  <path d="M88 96C86 92 90 88 92 92" stroke="#5A5A5A" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Pan -->
+  <ellipse cx="110" cy="100" rx="10" ry="5" fill="#5A5A5A"/>
+  <path d="M120 100H130" stroke="#5A5A5A" stroke-width="3"/>
+
+  <!-- Chef/instructor -->
+  <circle cx="60" cy="70" r="8" fill="#2b2b2a"/>
+  <!-- Chef hat -->
+  <rect x="52" y="58" width="16" height="8" fill="white"/>
+  <path d="M52 60C52 55 68 55 68 60" fill="white"/>
+  <path d="M60 78V100" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M55 85L65 85" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M60 100L55 115" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M60 100L65 115" stroke="#2b2b2a" stroke-width="3"/>
+  <!-- Apron -->
+  <rect x="55" y="82" width="10" height="18" fill="white" opacity="0.8"/>
+
+  <!-- Student 1 -->
+  <circle cx="140" cy="75" r="6" fill="#2b2b2a"/>
+  <path d="M140 81V95" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M136 86L144 86" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M140 95L136 110" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M140 95L144 110" stroke="#2b2b2a" stroke-width="2.5"/>
+
+  <!-- Student 2 -->
+  <circle cx="160" cy="78" r="5" fill="#2b2b2a"/>
+  <path d="M160 83V95" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M157 88L163 88" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M160 95L157 108" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M160 95L163 108" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Cutting board with vegetables -->
+  <rect x="25" y="95" width="30" height="20" fill="#FFCC77"/>
+  <circle cx="35" cy="102" r="3" fill="#f15824"/>
+  <circle cx="45" cy="105" r="2" fill="#00AA77"/>
+  <rect x="30" y="108" width="8" height="3" fill="#FFAA00"/>
+
+  <!-- Ingredients -->
+  <circle cx="150" cy="95" r="4" fill="#FF0066"/>
+  <circle cx="160" cy="93" r="3" fill="#00AA77"/>
+</svg>

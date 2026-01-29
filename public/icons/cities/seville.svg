@@ -1,0 +1,17 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Giralda tower -->
+  <rect x="8" y="4" width="8" height="16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top section -->
+  <rect x="10" y="2" width="4" height="2" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Weathervane -->
+  <path d="M12 2V1" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Decorative bands -->
+  <path d="M8 8H16" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M8 12H16" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M8 16H16" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Windows -->
+  <path d="M10 6V7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M14 6V7" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Arched door -->
+  <path d="M10 20V17C10 16 11 15 12 15C13 15 14 16 14 17V20" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

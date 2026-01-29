@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Thermometer -->
+  <path d="M14 14.76V3.5C14 2.12 12.88 1 11.5 1C10.12 1 9 2.12 9 3.5V14.76C7.79 15.57 7 16.95 7 18.5C7 21.05 9.05 23.1 11.6 23.1C14.15 23.1 16.2 21.05 16.2 18.5C16.2 16.95 15.41 15.57 14.2 14.76" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Mercury -->
+  <circle cx="11.5" cy="18" r="2" fill="#2b2b2a"/>
+  <path d="M11.5 16V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Heat waves -->
+  <path d="M18 6C18 5 19 4 19 3" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M20 8C20 7 21 6 21 5" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

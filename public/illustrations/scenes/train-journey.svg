@@ -1,0 +1,81 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Mountains in background -->
+  <path d="M0 80L40 40L80 70L120 30L160 60L200 50V100H0V80Z" fill="#00AA77" opacity="0.5"/>
+  <path d="M0 90L30 60L60 80L100 50L140 75L180 55L200 70V100H0V90Z" fill="#00AA77" opacity="0.7"/>
+
+  <!-- Snow caps -->
+  <path d="M115 35L120 30L125 35L120 40Z" fill="white"/>
+
+  <!-- Ground/tracks area -->
+  <rect y="100" width="200" height="50" fill="#5A5A5A" opacity="0.2"/>
+
+  <!-- Train tracks -->
+  <path d="M0 130H200" stroke="#5A5A5A" stroke-width="3"/>
+  <path d="M0 135H200" stroke="#5A5A5A" stroke-width="3"/>
+  <!-- Track ties -->
+  <path d="M10 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M30 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M50 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M70 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M90 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M110 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M130 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M150 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M170 128V137" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M190 128V137" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Train engine -->
+  <rect x="20" y="105" width="40" height="22" rx="3" fill="#f15824"/>
+  <!-- Engine front -->
+  <path d="M15 107C12 107 10 110 10 115C10 120 12 125 15 127H20V105L15 107Z" fill="#FF5500"/>
+  <!-- Chimney -->
+  <rect x="25" y="98" width="8" height="7" fill="#2b2b2a"/>
+  <!-- Smoke -->
+  <circle cx="30" cy="90" r="5" fill="#5A5A5A" opacity="0.4"/>
+  <circle cx="38" cy="85" r="4" fill="#5A5A5A" opacity="0.3"/>
+  <circle cx="48" cy="82" r="3" fill="#5A5A5A" opacity="0.2"/>
+  <!-- Engine window -->
+  <rect x="45" y="108" width="10" height="8" fill="#99DDFF"/>
+  <!-- Wheels -->
+  <circle cx="30" cy="127" r="6" fill="#2b2b2a"/>
+  <circle cx="50" cy="127" r="6" fill="#2b2b2a"/>
+
+  <!-- Passenger car 1 -->
+  <rect x="65" y="105" width="50" height="22" rx="2" fill="#0066CC"/>
+  <!-- Windows -->
+  <rect x="70" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="82" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="94" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="106" y="108" width="6" height="8" fill="#99DDFF"/>
+  <!-- Wheels -->
+  <circle cx="75" cy="127" r="5" fill="#2b2b2a"/>
+  <circle cx="105" cy="127" r="5" fill="#2b2b2a"/>
+
+  <!-- Passenger car 2 -->
+  <rect x="120" y="105" width="50" height="22" rx="2" fill="#00AA77"/>
+  <!-- Windows -->
+  <rect x="125" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="137" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="149" y="108" width="8" height="8" fill="#99DDFF"/>
+  <rect x="161" y="108" width="6" height="8" fill="#99DDFF"/>
+  <!-- Wheels -->
+  <circle cx="130" cy="127" r="5" fill="#2b2b2a"/>
+  <circle cx="160" cy="127" r="5" fill="#2b2b2a"/>
+
+  <!-- Connector between cars -->
+  <rect x="60" y="112" width="5" height="6" fill="#5A5A5A"/>
+  <rect x="115" y="112" width="5" height="6" fill="#5A5A5A"/>
+
+  <!-- Passenger silhouettes in windows -->
+  <circle cx="74" cy="110" r="2" fill="#2b2b2a"/>
+  <circle cx="86" cy="110" r="2" fill="#2b2b2a"/>
+  <circle cx="129" cy="110" r="2" fill="#2b2b2a"/>
+  <circle cx="153" cy="110" r="2" fill="#2b2b2a"/>
+
+  <!-- Birds in sky -->
+  <path d="M100 40C102 38 104 40 106 38" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M140 35C142 33 144 35 146 33" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

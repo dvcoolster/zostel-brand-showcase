@@ -1,0 +1,73 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Sun -->
+  <circle cx="170" cy="30" r="18" fill="#FFAA00"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="22" ry="11" fill="white"/>
+  <ellipse cx="58" cy="23" rx="16" ry="9" fill="white"/>
+  <ellipse cx="130" cy="35" rx="18" ry="9" fill="white"/>
+
+  <!-- Rolling hills -->
+  <path d="M0 90C30 80 60 95 90 85C120 75 150 90 180 80C190 78 200 82 200 85V150H0V90Z" fill="#00AA77" opacity="0.5"/>
+  <path d="M0 100C40 90 80 105 120 95C160 85 200 100 200 100V150H0V100Z" fill="#00AA77" opacity="0.7"/>
+
+  <!-- Path/road -->
+  <path d="M0 120C50 115 100 125 150 118C175 115 200 120 200 120V130C200 130 175 125 150 128C100 135 50 125 0 130V120Z" fill="#5A5A5A" opacity="0.3"/>
+  <path d="M10 125Q100 130 190 123" stroke="#5A5A5A" stroke-width="1" stroke-dasharray="5 3"/>
+
+  <!-- Cyclist 1 (leader) -->
+  <!-- Bike -->
+  <circle cx="140" cy="118" r="8" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <circle cx="160" cy="118" r="8" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <path d="M140 118L150 108L160 118" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M150 108L150 118" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Cyclist body -->
+  <circle cx="150" cy="100" r="5" fill="#2b2b2a"/>
+  <path d="M150 105L147 115" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M147 115L140 118" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M147 115L155 120" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Arms on handlebars -->
+  <path d="M150 107L155 110" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Helmet -->
+  <ellipse cx="150" cy="98" rx="6" ry="3" fill="#f15824"/>
+
+  <!-- Cyclist 2 -->
+  <circle cx="90" cy="122" r="7" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <circle cx="108" cy="122" r="7" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <path d="M90 122L99 113L108 122" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M99 113L99 122" stroke="#2b2b2a" stroke-width="2"/>
+  <circle cx="99" cy="105" r="4" fill="#2b2b2a"/>
+  <path d="M99 109L96 118" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M96 118L90 122" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M96 118L103 123" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M99 110L103 113" stroke="#2b2b2a" stroke-width="2"/>
+  <ellipse cx="99" cy="103" rx="5" ry="2.5" fill="#00AA77"/>
+
+  <!-- Cyclist 3 -->
+  <circle cx="50" cy="125" r="6" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <circle cx="66" cy="125" r="6" stroke="#2b2b2a" stroke-width="2" fill="none"/>
+  <path d="M50 125L58 117L66 125" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M58 117L58 125" stroke="#2b2b2a" stroke-width="1.5"/>
+  <circle cx="58" cy="110" r="4" fill="#2b2b2a"/>
+  <path d="M58 114L55 122" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M55 122L50 125" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M55 122L62 126" stroke="#2b2b2a" stroke-width="1.5"/>
+  <ellipse cx="58" cy="108" rx="5" ry="2.5" fill="#0066CC"/>
+
+  <!-- Wildflowers -->
+  <circle cx="25" cy="115" r="2" fill="#FF0066"/>
+  <circle cx="75" cy="110" r="2" fill="#FFAA00"/>
+  <circle cx="115" cy="108" r="2" fill="#FF0066"/>
+  <circle cx="175" cy="112" r="2" fill="#FFAA00"/>
+
+  <!-- Trees in distance -->
+  <path d="M10 100L15 85L20 100Z" fill="#00AA77"/>
+  <path d="M185 95L190 80L195 95Z" fill="#00AA77"/>
+
+  <!-- Birds -->
+  <path d="M60 50C62 48 64 50 66 48" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M100 45C102 43 104 45 106 43" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

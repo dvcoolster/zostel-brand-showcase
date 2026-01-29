@@ -1,0 +1,558 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// NEW Brand Manual Illustrations
+import {
+  // Trees (Page 32)
+  PalmLeaf,
+  CurvyBranch,
+  PineTriangle,
+  HorizontalLineTree,
+  DottedTree,
+  ConcentricTree,
+  TriangleNested,
+  CurvyPlant,
+  MenorahTree,
+  ConnectedDots,
+  ZostelStar,
+  // Animals (Page 33)
+  Elephant,
+  Camel,
+  Birds,
+  Owl,
+  // People (Page 36)
+  Cyclist,
+  ScubaDiver,
+  BungeeJumper,
+  Skier,
+  // Landmarks (Page 37)
+  IndiaGate,
+  TajMahal,
+  Charminar,
+  RajasthanTurban,
+  KeralaBoat,
+  // Backpacking Elements (Page 36)
+  TentSimple,
+  CompassRoseFull,
+  TrailPath,
+  // Backpacking Icons (Page 38)
+  IconMountains,
+  IconMountainsFilled,
+  IconBinoculars,
+  IconWoodLog,
+  IconTent,
+  IconSignpost,
+  IconCompass,
+  IconHotAirBalloon,
+  IconDeer,
+  IconMap,
+  IconArrow,
+  IconCampfire,
+  IconCompassRose,
+  // Mascot (Page 36)
+  ZMan,
+  // Celestial (Page 32)
+  SunRadiant,
+  MoonDotted,
+  // Nature Elements (Pages 33-34)
+  WaterWaves,
+  FieldPines,
+  ValleyMountains,
+  // Patterns (Pages 34-35)
+  KhovarCircles,
+  GondWavePattern,
+  GondLinePattern,
+} from '../components/illustrations';
+---
+
+<BaseLayout title="Brand Illustrations | Zostel Brand System">
+  <section class="py-20 bg-zostel-beige/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Brand Illustrations</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-3xl mx-auto">
+          Complete catalogue of brand illustrations from the Zostel Brand Manual.
+          Pixel-perfect SVG recreations with animation support.
+        </p>
+      </div>
+
+      <!-- TREES Section (Page 32) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Trees</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 32</span>
+          <span class="px-2 py-1 bg-zostel-grey/10 text-zostel-grey text-xs rounded-full">11 Styles</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Eleven unique tree styles representing different artistic interpretations - from geometric patterns to organic forms.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <PalmLeaf size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Palm Leaf</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <CurvyBranch size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Curvy Branch</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <PineTriangle size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Pine Triangle</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <HorizontalLineTree size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Horizontal Lines</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <DottedTree size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Dotted Tree</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <ConcentricTree size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Concentric</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <TriangleNested size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Triangle Nested</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <CurvyPlant size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Curvy Plant</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <MenorahTree size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Menorah Tree</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <ConnectedDots size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Connected Dots</span>
+          </div>
+          <div class="bg-zostel-beige/30 rounded-xl p-4 flex flex-col items-center">
+            <ZostelStar size={80} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Zostel Star</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANIMALS Section (Page 33) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Animals</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 33</span>
+          <span class="px-2 py-1 bg-zostel-grey/10 text-zostel-grey text-xs rounded-full">4 Illustrations</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Stylized animal illustrations representing India's diverse wildlife and cultural symbols.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="bg-pink-50 rounded-xl p-6 flex flex-col items-center">
+            <Elephant size={140} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Elephant</span>
+          </div>
+          <div class="bg-amber-50 rounded-xl p-6 flex flex-col items-center">
+            <Camel size={140} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Camel</span>
+          </div>
+          <div class="bg-cyan-50 rounded-xl p-6 flex flex-col items-center">
+            <Birds size={140} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Birds</span>
+          </div>
+          <div class="bg-yellow-50 rounded-xl p-6 flex flex-col items-center">
+            <Owl size={120} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Owl</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PEOPLE Section (Page 36) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">People & Activities</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 36</span>
+          <span class="px-2 py-1 bg-zostel-grey/10 text-zostel-grey text-xs rounded-full">4 Illustrations</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Adventure activities showcasing the spirit of travel and exploration.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="bg-blue-50 rounded-xl p-6 flex flex-col items-center">
+            <Cyclist size={130} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Cyclist</span>
+          </div>
+          <div class="bg-cyan-50 rounded-xl p-6 flex flex-col items-center">
+            <ScubaDiver size={150} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Scuba Diver</span>
+          </div>
+          <div class="bg-orange-50 rounded-xl p-6 flex flex-col items-center">
+            <BungeeJumper size={120} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Bungee Jumper</span>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-6 flex flex-col items-center">
+            <Skier size={130} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Skier</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LANDMARKS Section (Page 37) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">City-Specific Landmarks</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 37</span>
+          <span class="px-2 py-1 bg-zostel-grey/10 text-zostel-grey text-xs rounded-full">5 Landmarks</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Iconic Indian landmarks representing different cities and regions.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div class="bg-slate-50 rounded-xl p-6 flex flex-col items-center">
+            <IndiaGate size={110} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60 text-center">India Gate<br/><span class="text-xs opacity-60">Delhi</span></span>
+          </div>
+          <div class="bg-teal-50 rounded-xl p-6 flex flex-col items-center">
+            <TajMahal size={140} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60 text-center">Taj Mahal<br/><span class="text-xs opacity-60">Agra</span></span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 flex flex-col items-center">
+            <Charminar size={110} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60 text-center">Charminar<br/><span class="text-xs opacity-60">Hyderabad</span></span>
+          </div>
+          <div class="bg-pink-50 rounded-xl p-6 flex flex-col items-center">
+            <RajasthanTurban size={110} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60 text-center">Rajasthani Turban<br/><span class="text-xs opacity-60">Rajasthan</span></span>
+          </div>
+          <div class="bg-amber-50 rounded-xl p-6 flex flex-col items-center">
+            <KeralaBoat size={160} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60 text-center">Snake Boat<br/><span class="text-xs opacity-60">Kerala</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MASCOT Section (Page 36) -->
+      <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-8 shadow-sm mb-8 text-white">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold">Z-Man Mascot</h2>
+          <span class="px-2 py-1 bg-white/20 text-white text-xs rounded-full">Page 36</span>
+        </div>
+        <p class="text-white/70 mb-8">
+          The Zostel superhero mascot - representing adventure, travel, and the spirit of exploration.
+        </p>
+
+        <div class="flex flex-col md:flex-row items-center gap-8">
+          <div class="bg-white/10 rounded-xl p-8">
+            <ZMan size={200} animated client:load />
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-bold mb-4">Character Elements</h3>
+            <ul class="space-y-2 text-white/80 text-sm">
+              <li class="flex items-center gap-2">
+                <span class="w-4 h-4 rounded bg-blue-500"></span>
+                Blue superhero suit & cape
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-4 h-4 rounded bg-yellow-400"></span>
+                Yellow "Z" emblem, boots & gloves
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-4 h-4 rounded bg-blue-400"></span>
+                Blue mask matching suit
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-white"></span>
+                Flying/leaping pose with fist forward
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACKPACKING ELEMENTS Section (Page 36) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Backpacking Elements</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 36</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Essential backpacking and camping elements for the travel experience.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-green-50 rounded-xl p-6 flex flex-col items-center">
+            <TentSimple size={120} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">A-Frame Tent</span>
+          </div>
+          <div class="bg-lime-50 rounded-xl p-6 flex flex-col items-center">
+            <CompassRoseFull size={120} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Compass Rose</span>
+          </div>
+          <div class="bg-green-50 rounded-xl p-6 flex flex-col items-center">
+            <TrailPath size={160} animated client:load />
+            <span class="mt-4 text-sm text-zostel-grey/60">Trail Path</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACKPACKING ICONS Section (Page 38) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Backpacking Icons</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 38</span>
+          <span class="px-2 py-1 bg-zostel-grey/10 text-zostel-grey text-xs rounded-full">13 Icons</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Thick border style icons representing various backpacking and adventure elements.
+        </p>
+
+        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 gap-4">
+          <div class="bg-cyan-50 rounded-xl p-4 flex flex-col items-center">
+            <IconMountains size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Mountains</span>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-4 flex flex-col items-center">
+            <IconMountainsFilled size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Peaks Filled</span>
+          </div>
+          <div class="bg-purple-50 rounded-xl p-4 flex flex-col items-center">
+            <IconBinoculars size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Binoculars</span>
+          </div>
+          <div class="bg-orange-50 rounded-xl p-4 flex flex-col items-center">
+            <IconWoodLog size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Wood Log</span>
+          </div>
+          <div class="bg-blue-50 rounded-xl p-4 flex flex-col items-center">
+            <IconTent size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Tent</span>
+          </div>
+          <div class="bg-amber-50 rounded-xl p-4 flex flex-col items-center">
+            <IconSignpost size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Signpost</span>
+          </div>
+          <div class="bg-pink-50 rounded-xl p-4 flex flex-col items-center">
+            <IconCompass size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Compass</span>
+          </div>
+          <div class="bg-teal-50 rounded-xl p-4 flex flex-col items-center">
+            <IconHotAirBalloon size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Balloon</span>
+          </div>
+          <div class="bg-orange-50 rounded-xl p-4 flex flex-col items-center">
+            <IconDeer size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Deer</span>
+          </div>
+          <div class="bg-amber-50 rounded-xl p-4 flex flex-col items-center">
+            <IconMap size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Map</span>
+          </div>
+          <div class="bg-green-50 rounded-xl p-4 flex flex-col items-center">
+            <IconArrow size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Arrow</span>
+          </div>
+          <div class="bg-red-50 rounded-xl p-4 flex flex-col items-center">
+            <IconCampfire size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Campfire</span>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-4 flex flex-col items-center">
+            <IconCompassRose size={50} animated client:load />
+            <span class="mt-2 text-xs text-zostel-grey/60 text-center">Compass Rose</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CELESTIAL Section (Page 32) -->
+      <div class="bg-gradient-to-r from-amber-100 via-white to-slate-200 rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Celestial Elements</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Page 32</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Sun and moon with radiating patterns and dotted textures.
+        </p>
+
+        <div class="grid grid-cols-2 gap-8">
+          <div class="bg-gradient-to-b from-amber-50 to-orange-100 rounded-xl p-8 flex flex-col items-center">
+            <SunRadiant size={140} animated client:load />
+            <span class="mt-6 text-sm text-zostel-grey/60">Sun Radiant</span>
+          </div>
+          <div class="bg-gradient-to-b from-slate-100 to-slate-300 rounded-xl p-8 flex flex-col items-center">
+            <MoonDotted size={140} animated client:load />
+            <span class="mt-6 text-sm text-zostel-grey/60">Moon Dotted</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- NATURE Section (Pages 33-34) -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-zostel-grey">Nature Elements</h2>
+          <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">Pages 33-34</span>
+        </div>
+        <p class="text-zostel-grey/70 mb-8">
+          Landscape elements including water, trees, and mountain valleys.
+        </p>
+
+        <div class="space-y-6">
+          <div class="bg-cyan-50 rounded-xl p-6">
+            <h3 class="text-sm font-bold text-zostel-grey mb-4">Water Waves</h3>
+            <WaterWaves width={300} height={80} animated client:load />
+          </div>
+          <div class="bg-green-50 rounded-xl p-6">
+            <h3 class="text-sm font-bold text-zostel-grey mb-4">Field Pines</h3>
+            <FieldPines width={300} height={100} animated client:load />
+          </div>
+          <div class="bg-gradient-to-b from-sky-100 to-green-100 rounded-xl p-6">
+            <h3 class="text-sm font-bold text-zostel-grey mb-4">Valley Mountains</h3>
+            <ValleyMountains width={400} height={200} animated client:load />
+          </div>
+        </div>
+      </div>
+
+      <!-- PATTERNS Section (Pages 34-35) -->
+      <div class="bg-zostel-grey rounded-2xl p-8 mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <h2 class="text-2xl font-bold text-white">Traditional Indian Patterns</h2>
+          <span class="px-2 py-1 bg-white/20 text-white text-xs rounded-full">Pages 34-35</span>
+        </div>
+        <p class="text-white/70 mb-8">
+          Patterns inspired by Khovar and Gond tribal art forms, reflecting India's rich cultural heritage.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white/10 rounded-xl p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Khovar Circles</h3>
+            <p class="text-white/60 text-sm mb-4">Interlocking circles from Khovar art of Jharkhand.</p>
+            <div class="bg-white/5 rounded-lg overflow-hidden">
+              <KhovarCircles width={200} height={200} animated client:load />
+            </div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Gond Wave</h3>
+            <p class="text-white/60 text-sm mb-4">Fish scale/scallop pattern from Gond art.</p>
+            <div class="bg-white/5 rounded-lg overflow-hidden">
+              <GondWavePattern width={200} height={200} animated client:load />
+            </div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Gond Lines</h3>
+            <p class="text-white/60 text-sm mb-4">Horizontal lines with vertical bars.</p>
+            <div class="bg-white/5 rounded-lg overflow-hidden">
+              <GondLinePattern width={200} height={200} animated client:load />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Composite Scene -->
+      <div class="bg-gradient-to-b from-sky-200 via-amber-100 to-green-200 rounded-2xl p-8 relative overflow-hidden mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Composite Scene</h2>
+        <p class="text-zostel-grey/70 mb-8">
+          All illustration elements combined into a travel-inspired scene.
+        </p>
+
+        <div class="relative h-96">
+          <!-- Sky elements -->
+          <div class="absolute top-4 left-8">
+            <SunRadiant size={70} animated client:load />
+          </div>
+          <div class="absolute top-12 right-16">
+            <Birds size={100} animated client:load />
+          </div>
+          <div class="absolute top-20 right-1/3">
+            <IconHotAirBalloon size={50} animated client:load />
+          </div>
+
+          <!-- Mountains in background -->
+          <div class="absolute bottom-0 left-0 right-0">
+            <ValleyMountains width={800} height={250} animated client:load />
+          </div>
+
+          <!-- Z-Man flying -->
+          <div class="absolute top-24 left-1/4">
+            <ZMan size={80} animated client:load />
+          </div>
+
+          <!-- Foreground elements -->
+          <div class="absolute bottom-20 left-1/4">
+            <TentSimple size={80} animated client:load />
+          </div>
+          <div class="absolute bottom-24 right-1/3">
+            <IconCampfire size={40} animated client:load />
+          </div>
+          <div class="absolute bottom-16 left-12">
+            <PineTriangle size={60} animated client:load />
+          </div>
+          <div class="absolute bottom-16 right-12">
+            <ConcentricTree size={50} animated client:load />
+          </div>
+
+          <!-- Water at bottom -->
+          <div class="absolute bottom-0 left-0 right-0">
+            <WaterWaves width={800} height={40} animated client:load />
+          </div>
+        </div>
+      </div>
+
+      <!-- Usage Guide -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Usage</h2>
+        <div class="bg-zostel-beige/30 rounded-lg p-6">
+          <pre class="text-sm text-zostel-grey overflow-x-auto"><code>{`// Import new brand illustrations
+import {
+  // Trees
+  PalmLeaf, CurvyBranch, PineTriangle, ZostelStar,
+  // Animals
+  Elephant, Camel, Birds, Owl,
+  // People
+  Cyclist, ScubaDiver, BungeeJumper, Skier,
+  // Landmarks
+  IndiaGate, TajMahal, Charminar, RajasthanTurban, KeralaBoat,
+  // Mascot
+  ZMan,
+  // Icons
+  IconMountains, IconCampfire, IconCompass,
+  // Celestial & Nature
+  SunRadiant, MoonDotted, WaterWaves, ValleyMountains,
+  // Patterns
+  KhovarCircles, GondWavePattern, GondLinePattern,
+} from '../components/illustrations';
+
+// Basic usage with animation
+<ZMan size={150} animated />
+<PalmLeaf size={100} animated />
+<Elephant size={120} animated />
+
+// Patterns as backgrounds
+<KhovarCircles width={200} height={200} asBackground />
+<GondWavePattern width={200} height={200} asBackground />
+
+// Nature scenes
+<ValleyMountains width={400} height={200} animated />
+<WaterWaves width={300} height={60} animated />`}</code></pre>
+        </div>
+
+        <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+          <div class="bg-zostel-orange/10 rounded-lg p-4">
+            <div class="text-3xl font-bold text-zostel-orange">11</div>
+            <div class="text-xs text-zostel-grey/60">Tree Styles</div>
+          </div>
+          <div class="bg-zostel-orange/10 rounded-lg p-4">
+            <div class="text-3xl font-bold text-zostel-orange">4</div>
+            <div class="text-xs text-zostel-grey/60">Animals</div>
+          </div>
+          <div class="bg-zostel-orange/10 rounded-lg p-4">
+            <div class="text-3xl font-bold text-zostel-orange">13</div>
+            <div class="text-xs text-zostel-grey/60">Icons</div>
+          </div>
+          <div class="bg-zostel-orange/10 rounded-lg p-4">
+            <div class="text-3xl font-bold text-zostel-orange">50+</div>
+            <div class="text-xs text-zostel-grey/60">Total Illustrations</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

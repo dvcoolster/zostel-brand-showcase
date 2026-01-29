@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fort on hill -->
+  <path d="M4 20L6 14H18L20 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Fort walls with battlements -->
+  <path d="M6 14V10H8V8H10V10H14V8H16V10H18V14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Central tower -->
+  <path d="M11 10V6L12 4L13 6V10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sand dune -->
+  <path d="M2 20C4 19 6 18 10 20C14 22 18 19 22 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

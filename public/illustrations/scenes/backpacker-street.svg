@@ -1,0 +1,70 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="70" fill="#99DDFF"/>
+
+  <!-- Buildings -->
+  <rect x="0" y="40" width="35" height="110" fill="#F0EDDE"/>
+  <rect x="40" y="50" width="30" height="100" fill="#DDCCAA"/>
+  <rect x="75" y="35" width="25" height="115" fill="#F0EDDE"/>
+  <rect x="105" y="45" width="35" height="105" fill="#DDCCAA"/>
+  <rect x="145" y="40" width="55" height="110" fill="#F0EDDE"/>
+
+  <!-- Windows -->
+  <rect x="5" y="50" width="8" height="10" fill="#99DDFF"/>
+  <rect x="18" y="50" width="8" height="10" fill="#99DDFF"/>
+  <rect x="5" y="70" width="8" height="10" fill="#99DDFF"/>
+  <rect x="150" y="50" width="10" height="12" fill="#99DDFF"/>
+  <rect x="170" y="50" width="10" height="12" fill="#99DDFF"/>
+
+  <!-- Hostel sign -->
+  <rect x="45" y="55" width="20" height="10" fill="#f15824"/>
+  <rect x="110" y="50" width="25" height="8" fill="#00AA77"/>
+
+  <!-- Shop awnings -->
+  <path d="M0 90L20 80L40 90" fill="#FF0066"/>
+  <path d="M75 95L87 85L100 95" fill="#FFAA00"/>
+  <path d="M145 90L170 78L195 90" fill="#00AA77"/>
+
+  <!-- Street -->
+  <rect x="0" y="120" width="200" height="30" fill="#CCBBAA"/>
+
+  <!-- People/backpackers -->
+  <!-- Person 1 with backpack -->
+  <circle cx="50" cy="105" r="5" fill="#FFCC77"/>
+  <rect x="47" y="110" width="6" height="12" fill="#f15824"/>
+  <rect x="52" y="108" width="5" height="10" rx="1" fill="#00AA77"/>
+
+  <!-- Person 2 with backpack -->
+  <circle cx="90" cy="108" r="5" fill="#FFCC77"/>
+  <rect x="87" y="113" width="6" height="10" fill="#0066CC"/>
+  <rect x="92" y="111" width="5" height="9" rx="1" fill="#FFAA00"/>
+
+  <!-- Person 3 looking at phone -->
+  <circle cx="130" cy="105" r="5" fill="#FFCC77"/>
+  <rect x="127" y="110" width="6" height="12" fill="#FF0066"/>
+  <rect x="132" y="112" width="3" height="5" fill="#2b2b2a"/>
+
+  <!-- Tuk tuk -->
+  <rect x="160" y="108" width="25" height="15" rx="3" fill="#FFAA00"/>
+  <circle cx="167" cy="125" r="4" stroke="#2b2b2a" stroke-width="2" fill="#F0EDDE"/>
+  <circle cx="180" cy="125" r="4" stroke="#2b2b2a" stroke-width="2" fill="#F0EDDE"/>
+  <rect x="158" y="110" width="8" height="10" fill="#99DDFF"/>
+
+  <!-- Motorbike parked -->
+  <ellipse cx="25" cy="122" rx="8" ry="5" fill="#5A5A5A"/>
+  <circle cx="20" cy="125" r="4" stroke="#2b2b2a" stroke-width="2" fill="#F0EDDE"/>
+  <circle cx="30" cy="125" r="4" stroke="#2b2b2a" stroke-width="2" fill="#F0EDDE"/>
+
+  <!-- Street vendors -->
+  <rect x="70" y="115" width="12" height="8" fill="#FF0066"/>
+  <ellipse cx="76" cy="113" rx="8" ry="3" fill="#00AA77"/>
+
+  <!-- Power lines -->
+  <path d="M0 30H200" stroke="#2b2b2a" stroke-width="1"/>
+  <path d="M35 30V45" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M140 30V40" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Clouds -->
+  <ellipse cx="30" cy="20" rx="15" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="25" rx="20" ry="10" fill="#FFFFFF"/>
+</svg>

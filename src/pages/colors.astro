@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ColorPalette, GradientShowcase } from '../components/brand/ColorPalette';
+---
+
+<BaseLayout title="Color Palette | Zostel Brand System">
+  <section class="py-20 bg-zostel-beige/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Color Palette</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+          A vibrant spectrum inspired by the landscapes of India - from sunny beaches
+          to lush valleys, crystal waters to blooming fields.
+        </p>
+      </div>
+
+      <ColorPalette client:load />
+
+      <div class="mt-16">
+        <GradientShowcase client:load />
+      </div>
+
+      <!-- Color Usage -->
+      <div class="mt-16 bg-white rounded-2xl p-8 shadow-sm">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Color Usage Guidelines</h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-lg font-bold text-zostel-grey mb-3">Primary Colors</h3>
+            <p class="text-zostel-grey/70 text-sm">
+              <strong>Warm Orange (#f15824)</strong> is the signature brand color.
+              Use it for the logo symbol, CTAs, and primary accents.
+              <br /><br />
+              <strong>Steel Grey (#2b2b2a)</strong> is used for text, the tagline band,
+              and secondary elements.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold text-zostel-grey mb-3">Secondary Palettes</h3>
+            <p class="text-zostel-grey/70 text-sm">
+              Secondary colors represent different travel themes:
+              <br />
+              <strong>Sunny Days</strong> - Beach destinations
+              <br />
+              <strong>Waters</strong> - Coastal and lake areas
+              <br />
+              <strong>Fields</strong> - Nature and countryside
+              <br />
+              <strong>Flowers</strong> - Cultural and festive themes
+              <br />
+              <strong>Valleys</strong> - Mountain destinations
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

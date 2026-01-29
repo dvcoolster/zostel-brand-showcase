@@ -1,0 +1,289 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Logo, ZostelSymbol, AnimatedLogo } from '../components/brand/Logo';
+import { ZostelLogoFull } from '../components/brand/logo/ZostelLogoFull';
+import { ZostelWordmarkText } from '../components/brand/logo/ZostelWordmark';
+---
+
+<BaseLayout title="Logo | Zostel Brand System">
+  <!-- Hero Section -->
+  <section class="py-20 bg-gradient-to-br from-zostel-beige to-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-black text-zostel-grey mb-6">
+        Logo System
+      </h1>
+      <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+        The Zostel logo represents the spirit and freedom of backpacking and travel.
+        Use it consistently to maintain brand recognition across all touchpoints.
+      </p>
+    </div>
+  </section>
+
+  <!-- Primary Logo -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-8">Primary Logo</h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Full Logo -->
+        <div class="bg-zostel-beige/30 rounded-2xl p-12 flex flex-col items-center justify-center min-h-[300px]">
+          <ZostelLogoFull size={120} layout="vertical" color="default" client:load />
+          <p class="mt-6 text-sm text-zostel-grey/60">Full Logo - Vertical Layout</p>
+        </div>
+
+        <!-- Horizontal Layout -->
+        <div class="bg-zostel-beige/30 rounded-2xl p-12 flex flex-col items-center justify-center min-h-[300px]">
+          <ZostelLogoFull size={80} layout="horizontal" color="default" client:load />
+          <p class="mt-6 text-sm text-zostel-grey/60">Full Logo - Horizontal Layout</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logo Symbol -->
+  <section class="py-16 bg-zostel-beige/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-4">Logo Symbol</h2>
+      <p class="text-zostel-grey/70 mb-8 max-w-2xl">
+        The symbol can be used independently as a brand mark when space is limited
+        or when the Zostel name is already established in context.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- Orange on Light -->
+        <div class="bg-white rounded-2xl p-8 flex flex-col items-center justify-center border border-zostel-beige">
+          <ZostelSymbol size={80} color="#f15824" client:load />
+          <p class="mt-4 text-xs text-zostel-grey/60">Orange on Light</p>
+        </div>
+
+        <!-- Grey on Light -->
+        <div class="bg-white rounded-2xl p-8 flex flex-col items-center justify-center border border-zostel-beige">
+          <ZostelSymbol size={80} color="#2b2b2a" client:load />
+          <p class="mt-4 text-xs text-zostel-grey/60">Grey on Light</p>
+        </div>
+
+        <!-- White on Orange -->
+        <div class="bg-zostel-orange rounded-2xl p-8 flex flex-col items-center justify-center">
+          <ZostelSymbol size={80} color="#FFFFFF" client:load />
+          <p class="mt-4 text-xs text-white/80">White on Orange</p>
+        </div>
+
+        <!-- White on Dark -->
+        <div class="bg-zostel-grey rounded-2xl p-8 flex flex-col items-center justify-center">
+          <ZostelSymbol size={80} color="#FFFFFF" client:load />
+          <p class="mt-4 text-xs text-white/80">White on Dark</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wordmark -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-4">Wordmark</h2>
+      <p class="text-zostel-grey/70 mb-8 max-w-2xl">
+        The wordmark uses expanded letter spacing for a distinctive, premium feel.
+        Never recreate or modify the wordmark - always use the official version.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-zostel-beige/30 rounded-2xl p-8 flex flex-col items-center justify-center min-h-[150px]">
+          <ZostelWordmarkText color="#2b2b2a" size="lg" spaced client:load />
+          <p class="mt-4 text-xs text-zostel-grey/60">Grey Wordmark</p>
+        </div>
+
+        <div class="bg-zostel-orange rounded-2xl p-8 flex flex-col items-center justify-center min-h-[150px]">
+          <ZostelWordmarkText color="#FFFFFF" size="lg" spaced client:load />
+          <p class="mt-4 text-xs text-white/80">White on Orange</p>
+        </div>
+
+        <div class="bg-zostel-grey rounded-2xl p-8 flex flex-col items-center justify-center min-h-[150px]">
+          <ZostelWordmarkText color="#FFFFFF" size="lg" spaced client:load />
+          <p class="mt-4 text-xs text-white/80">White on Dark</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animated Logo -->
+  <section class="py-16 bg-gradient-to-br from-zostel-grey to-zostel-grey/90">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-white mb-4">Animated Logo</h2>
+      <p class="text-white/70 mb-8 max-w-2xl">
+        For digital applications, the logo can be animated to create engaging experiences.
+        Use animations sparingly and ensure they don't distract from the content.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Draw Animation -->
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-8 flex flex-col items-center justify-center min-h-[200px]">
+          <AnimatedLogo size={100} color="#f15824" client:load />
+          <p class="mt-4 text-sm text-white/80">Draw Animation</p>
+        </div>
+
+        <!-- Pulse Animation -->
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-8 flex flex-col items-center justify-center min-h-[200px]">
+          <ZostelSymbol size={100} color="#f15824" animated client:load />
+          <p class="mt-4 text-sm text-white/80">Pulse Animation</p>
+        </div>
+
+        <!-- Static for Reference -->
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-8 flex flex-col items-center justify-center min-h-[200px]">
+          <ZostelLogoFull size={80} layout="vertical" color="white" animated client:load />
+          <p class="mt-4 text-sm text-white/80">Full Logo Animated</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clear Space -->
+  <section class="py-16 bg-zostel-beige/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-4">Clear Space</h2>
+      <p class="text-zostel-grey/70 mb-8 max-w-2xl">
+        Maintain minimum clear space around the logo equal to the height of the symbol.
+        This ensures the logo has visual breathing room and remains impactful.
+      </p>
+
+      <div class="bg-white rounded-2xl p-12 max-w-xl mx-auto">
+        <div class="relative border-2 border-dashed border-zostel-orange/30 p-12">
+          <!-- Clear space indicators -->
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-full text-xs text-zostel-orange pb-2">1x</div>
+          <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-full text-xs text-zostel-orange pt-2">1x</div>
+          <div class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-full text-xs text-zostel-orange pr-2">1x</div>
+          <div class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-full text-xs text-zostel-orange pl-2">1x</div>
+
+          <div class="flex justify-center">
+            <ZostelLogoFull size={80} layout="vertical" color="default" client:load />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color Usage -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-4">Color Usage</h2>
+      <p class="text-zostel-grey/70 mb-8 max-w-2xl">
+        The logo should only be used in approved color combinations to maintain brand consistency.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- 2-Color (Primary) -->
+        <div>
+          <h3 class="text-xl font-bold text-zostel-grey mb-4">2-Color (Primary)</h3>
+          <p class="text-sm text-zostel-grey/60 mb-4">Use on white backgrounds only</p>
+          <div class="bg-white border-2 border-zostel-beige rounded-2xl p-8 flex justify-center">
+            <ZostelLogoFull size={80} layout="horizontal" color="default" client:load />
+          </div>
+        </div>
+
+        <!-- 1-Color Options -->
+        <div>
+          <h3 class="text-xl font-bold text-zostel-grey mb-4">1-Color Options</h3>
+          <p class="text-sm text-zostel-grey/60 mb-4">For special applications</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-zostel-grey rounded-xl p-6 flex justify-center">
+              <ZostelLogoFull size={60} layout="vertical" color="white" client:load />
+            </div>
+            <div class="bg-zostel-orange rounded-xl p-6 flex justify-center">
+              <ZostelLogoFull size={60} layout="vertical" color="white" client:load />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Do's and Don'ts -->
+  <section class="py-16 bg-zostel-beige/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-zostel-grey mb-8">Usage Guidelines</h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Do's -->
+        <div>
+          <h3 class="text-xl font-bold text-green-600 mb-6 flex items-center gap-2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Do
+          </h3>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-green-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Use the logo at approved sizes (minimum 24px symbol)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-green-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Maintain clear space around the logo</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-green-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Use approved color combinations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-green-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Use white/transparent backgrounds</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Don'ts -->
+        <div>
+          <h3 class="text-xl font-bold text-red-600 mb-6 flex items-center gap-2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+            Don't
+          </h3>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-red-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Stretch or distort the logo</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-red-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Change the logo colors</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-red-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Add effects like shadows or gradients</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-red-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Recreate or modify the wordmark</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-2 h-2 rounded-full bg-red-500 mt-2"></div>
+              <span class="text-zostel-grey/80">Place on busy or colored backgrounds (2-color version)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section class="py-16 bg-gradient-to-r from-zostel-orange to-flower-1">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-white mb-4">Download Logo Assets</h2>
+      <p class="text-white/90 mb-8">
+        Get all logo files in SVG, PNG, and other formats for your projects.
+      </p>
+      <a
+        href="/downloads"
+        class="inline-flex items-center gap-2 px-8 py-4 bg-white text-zostel-orange font-bold rounded-full hover:scale-105 transition-transform shadow-lg"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download All Logo Files
+      </a>
+    </div>
+  </section>
+</BaseLayout>

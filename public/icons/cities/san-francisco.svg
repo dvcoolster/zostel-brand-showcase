@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Golden Gate Bridge -->
+  <path d="M2 16h20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M4 16V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 16V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M4 8c4-4 12-4 16 0" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 16v-4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 16v-6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 16v-4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 20h20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

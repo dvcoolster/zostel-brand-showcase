@@ -1,0 +1,52 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Main facade -->
+  <rect x="50" y="50" width="100" height="90" fill="#F0EDDE"/>
+
+  <!-- Main central spire -->
+  <path d="M100 5L90 50H110L100 5z" fill="#DDCCAA"/>
+  <circle cx="100" cy="5" r="3" fill="#FFAA00"/>
+
+  <!-- Side spires (4 of them) -->
+  <path d="M65 15L60 60H70L65 15z" fill="#DDCCAA"/>
+  <circle cx="65" cy="15" r="2" fill="#FFAA00"/>
+
+  <path d="M85 20L80 55H90L85 20z" fill="#DDCCAA"/>
+  <circle cx="85" cy="20" r="2" fill="#FFAA00"/>
+
+  <path d="M115 20L110 55H120L115 20z" fill="#DDCCAA"/>
+  <circle cx="115" cy="20" r="2" fill="#FFAA00"/>
+
+  <path d="M135 15L130 60H140L135 15z" fill="#DDCCAA"/>
+  <circle cx="135" cy="15" r="2" fill="#FFAA00"/>
+
+  <!-- Detailed Gothic elements -->
+  <path d="M70 50L75 40L80 50" stroke="#CCBB99" stroke-width="2"/>
+  <path d="M90 50L95 35L100 50" stroke="#CCBB99" stroke-width="2"/>
+  <path d="M100 50L105 35L110 50" stroke="#CCBB99" stroke-width="2"/>
+  <path d="M120 50L125 40L130 50" stroke="#CCBB99" stroke-width="2"/>
+
+  <!-- Rose window -->
+  <circle cx="100" cy="70" r="12" stroke="#5A5A5A" stroke-width="2" fill="#99DDFF"/>
+  <circle cx="100" cy="70" r="6" stroke="#5A5A5A" stroke-width="1"/>
+
+  <!-- Gothic arched windows -->
+  <path d="M65 80C65 75 70 70 75 70C80 70 85 75 85 80V100H65V80z" fill="#5A5A5A"/>
+  <path d="M115 80C115 75 120 70 125 70C130 70 135 75 135 80V100H115V80z" fill="#5A5A5A"/>
+
+  <!-- Main entrance -->
+  <path d="M85 100C85 90 92 85 100 85C108 85 115 90 115 100V140H85V100z" fill="#5A5A5A"/>
+
+  <!-- Decorative details -->
+  <rect x="55" y="105" width="5" height="30" fill="#CCBB99"/>
+  <rect x="140" y="105" width="5" height="30" fill="#CCBB99"/>
+
+  <!-- Ground/plaza -->
+  <rect x="0" y="140" width="200" height="10" fill="#CCBBAA"/>
+
+  <!-- Trees -->
+  <ellipse cx="25" cy="130" rx="12" ry="10" fill="#00AA77"/>
+  <ellipse cx="175" cy="130" rx="12" ry="10" fill="#00AA77"/>
+</svg>

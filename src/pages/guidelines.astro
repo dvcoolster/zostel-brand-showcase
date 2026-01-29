@@ -1,0 +1,284 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Logo, ZostelSymbol } from '../components/brand/Logo';
+import { TaglineBand } from '../components/brand/ThemeLines';
+---
+
+<BaseLayout title="Brand Guidelines | Zostel Brand System">
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Brand Guidelines</h1>
+        <p class="text-xl text-zostel-grey/70">
+          Rules and best practices for using the Zostel brand consistently.
+        </p>
+      </div>
+
+      <!-- Logo Usage -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Logo Usage</h2>
+
+        <div class="space-y-8">
+          <!-- Clear Space -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Clear Space</h3>
+            <p class="text-zostel-grey/70 mb-6">
+              Always maintain minimum clear space around the logo equal to the height
+              of one chevron arm. This ensures the logo has room to breathe and maintains impact.
+            </p>
+            <div class="bg-zostel-beige/30 rounded-xl p-8 flex justify-center">
+              <div class="border-2 border-dashed border-zostel-orange/30 p-8">
+                <Logo size={80} client:load />
+              </div>
+            </div>
+          </div>
+
+          <!-- Color Variations -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Color Variations</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="bg-white border-2 border-zostel-beige rounded-xl p-6 text-center">
+                <div class="flex justify-center mb-4">
+                  <Logo size={60} client:load />
+                </div>
+                <span class="text-sm text-zostel-grey/70">Primary (on White)</span>
+                <div class="mt-2 text-xs text-green-600 font-bold">CORRECT</div>
+              </div>
+              <div class="bg-zostel-grey rounded-xl p-6 text-center">
+                <div class="flex justify-center mb-4">
+                  <Logo size={60} color="white" symbolOnly client:load />
+                </div>
+                <span class="text-sm text-white/70">White (on Dark)</span>
+                <div class="mt-2 text-xs text-green-400 font-bold">CORRECT</div>
+              </div>
+              <div class="bg-zostel-orange rounded-xl p-6 text-center">
+                <div class="flex justify-center mb-4">
+                  <ZostelSymbol size={60} color="#FFFFFF" client:load />
+                </div>
+                <span class="text-sm text-white/70">White on Orange</span>
+                <div class="mt-2 text-xs text-green-300 font-bold">CORRECT</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Don'ts -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Don'ts</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="border-2 border-red-200 rounded-xl p-6">
+                <div class="flex justify-center mb-4 opacity-50">
+                  <div style="transform: skewX(-15deg)">
+                    <ZostelSymbol size={50} color="#f15824" client:load />
+                  </div>
+                </div>
+                <p class="text-sm text-red-600 text-center">Don't distort or skew</p>
+              </div>
+              <div class="border-2 border-red-200 rounded-xl p-6">
+                <div class="flex justify-center mb-4">
+                  <ZostelSymbol size={50} color="#00FF00" client:load />
+                </div>
+                <p class="text-sm text-red-600 text-center">Don't use non-brand colors</p>
+              </div>
+              <div class="border-2 border-red-200 rounded-xl p-6">
+                <div class="flex justify-center mb-4" style="filter: drop-shadow(0 0 10px #f15824)">
+                  <ZostelSymbol size={50} color="#f15824" client:load />
+                </div>
+                <p class="text-sm text-red-600 text-center">Don't add effects or glows</p>
+              </div>
+              <div class="border-2 border-red-200 rounded-xl p-6 bg-gradient-to-r from-blue-500 to-purple-500">
+                <div class="flex justify-center mb-4">
+                  <ZostelSymbol size={50} color="#f15824" client:load />
+                </div>
+                <p class="text-sm text-red-600 text-center bg-white/80 rounded px-2">Don't place on busy backgrounds</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Color Guidelines -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Color Guidelines</h2>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm space-y-6">
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Primary Colors</h3>
+            <p class="text-zostel-grey/70 mb-4">
+              The primary palette should dominate all communications. Warm Orange is
+              the signature brand color, used for the logo symbol and key call-to-actions.
+            </p>
+            <div class="flex gap-4">
+              <div class="w-20 h-20 rounded-lg bg-zostel-orange"></div>
+              <div class="w-20 h-20 rounded-lg bg-zostel-grey"></div>
+              <div class="w-20 h-20 rounded-lg bg-zostel-beige border"></div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Secondary Colors</h3>
+            <p class="text-zostel-grey/70 mb-4">
+              Secondary palettes are used sparingly to add variety and represent
+              different travel themes - beaches, mountains, valleys, etc.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Usage Ratios</h3>
+            <div class="flex items-center gap-4">
+              <div class="flex-1 h-8 bg-zostel-orange rounded"></div>
+              <div class="w-24 h-8 bg-zostel-grey rounded"></div>
+              <div class="w-16 h-8 bg-zostel-beige rounded border"></div>
+            </div>
+            <p class="text-sm text-zostel-grey/60 mt-2">
+              Approximate ratio: 60% Orange / 30% Grey / 10% Beige
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Typography</h2>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm space-y-6">
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Primary Typeface</h3>
+            <p class="text-zostel-grey/70 mb-4">
+              <strong>Futura</strong> is the primary typeface, representing efficiency,
+              forwardness, and modern design. It originated from the Bauhaus movement.
+            </p>
+            <div class="text-6xl font-light text-zostel-grey mb-2">Futura Light</div>
+            <div class="text-6xl font-bold text-zostel-grey mb-2">Futura Bold</div>
+            <div class="text-6xl font-black text-zostel-orange">Futura Black</div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Fallback Fonts</h3>
+            <p class="text-zostel-grey/70">
+              When Futura is unavailable, use <strong>Century Gothic</strong> or
+              <strong>Verdana</strong> as web-safe alternatives.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Layout System -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Layout System</h2>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+          <h3 class="text-xl font-bold text-zostel-grey mb-4">Straight Header Layout</h3>
+          <p class="text-zostel-grey/70 mb-6">
+            The standard layout for Zostel communications follows a consistent structure:
+          </p>
+
+          <div class="border-2 border-zostel-beige rounded-xl overflow-hidden max-w-sm mx-auto">
+            <div class="bg-white p-4 flex justify-center">
+              <Logo size={50} client:load />
+            </div>
+            <TaglineBand size="sm" client:load />
+            <div class="bg-water-2 h-40 flex items-center justify-center">
+              <span class="text-white text-2xl font-bold">IMAGE AREA</span>
+            </div>
+            <div class="bg-zostel-grey p-3 text-center">
+              <span class="text-white text-sm">zostel.com</span>
+            </div>
+          </div>
+
+          <ol class="mt-6 space-y-2 text-sm text-zostel-grey/70">
+            <li><strong>1.</strong> Logo (centered, white background)</li>
+            <li><strong>2.</strong> Tagline band ("LIVE IT. NOW." on grey)</li>
+            <li><strong>3.</strong> Main content area (image/illustration)</li>
+            <li><strong>4.</strong> Footer (optional, grey with URL)</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Imagery -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Imagery Guidelines</h2>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm space-y-6">
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Photography Style</h3>
+            <ul class="space-y-2 text-zostel-grey/70">
+              <li class="flex items-start gap-2">
+                <span class="text-green-500 mt-1">✓</span>
+                Natural and authentic - not overly posed
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-500 mt-1">✓</span>
+                Captures the spirit of backpacking and travel
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-500 mt-1">✓</span>
+                Single concept per image for clarity
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-500 mt-1">✓</span>
+                Inspirational - evokes the desire to explore
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold text-zostel-grey mb-4">Avoid</h3>
+            <ul class="space-y-2 text-zostel-grey/70">
+              <li class="flex items-start gap-2">
+                <span class="text-red-500 mt-1">✗</span>
+                Artificial or stock photo aesthetics
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-red-500 mt-1">✗</span>
+                Overly edited or filtered images
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-red-500 mt-1">✗</span>
+                Crowded compositions
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Downloads -->
+      <section>
+        <h2 class="text-3xl font-bold text-zostel-grey mb-6">Downloads</h2>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <a
+            href="/zostel-brand-tokens.json"
+            download
+            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4"
+          >
+            <div class="w-12 h-12 bg-zostel-orange rounded-lg flex items-center justify-center text-white">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-zostel-grey">Brand Tokens (JSON)</h4>
+              <p class="text-sm text-zostel-grey/60">Colors, fonts, spacing values</p>
+            </div>
+          </a>
+
+          <a
+            href="/zostel-design-tokens.css"
+            download
+            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4"
+          >
+            <div class="w-12 h-12 bg-zostel-grey rounded-lg flex items-center justify-center text-white">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-zostel-grey">CSS Tokens</h4>
+              <p class="text-sm text-zostel-grey/60">CSS custom properties</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

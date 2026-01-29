@@ -1,0 +1,210 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Get all SVG files from public folder
+const logoFiles = ['zostel-symbol.svg', 'zostel-full.svg', 'zostel-wordmark.svg', 'zostel-symbol-white.svg'];
+
+const iconCategories = {
+  amenities: ['wifi', 'air-conditioning', 'restaurant', 'kitchen', 'games', 'bed', 'laundry', 'lockers', 'television', 'lakeside', 'hangout', 'help-desk'],
+  backpacking: ['mountains', 'tent', 'campfire', 'compass', 'map', 'binoculars', 'backpack', 'signpost', 'balloon', 'deer', 'arrow', 'compass-rose', 'wood-log', 'hiking-pole', 'sleeping-bag'],
+  nature: ['sun', 'moon', 'tree-leaf', 'tree-pine', 'tree-bare', 'tree-dotted', 'tree-linear', 'water-wave', 'valley', 'flower', 'bird', 'butterfly'],
+  landmarks: ['india-gate', 'taj-mahal', 'charminar', 'turban', 'snake-boat', 'gateway'],
+  ui: ['menu', 'close', 'search', 'user', 'heart', 'share', 'download', 'external-link', 'chevron-left', 'chevron-right']
+};
+
+const illustrationCategories = {
+  trees: ['palm-leaf', 'curvy-branch', 'pine-triangle', 'horizontal-line-tree', 'dotted-tree', 'concentric-tree', 'triangle-nested', 'curvy-plant', 'menorah-tree', 'connected-dots', 'zostel-star'],
+  animals: ['elephant', 'camel', 'owl', 'birds'],
+  people: ['cyclist', 'scuba-diver', 'bungee-jumper', 'skier', 'backpacker-sitting'],
+  landmarks: ['taj-mahal', 'india-gate', 'charminar', 'rajasthan-turban', 'kerala-boat'],
+  celestial: ['sun-radiant', 'moon-dotted'],
+  nature: ['valley-mountains'],
+  patterns: ['khovar-circles', 'gond-wave', 'gond-line'],
+  buildings: ['zostel-hostel']
+};
+---
+
+<BaseLayout title="Downloads | Zostel Brand System">
+  <section class="py-20 bg-gradient-to-b from-zostel-beige/30 to-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Download Assets</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+          All brand assets as clean, static SVG files ready for use.
+          92 total files organized by category.
+        </p>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+          <div class="text-4xl font-bold text-zostel-orange">4</div>
+          <div class="text-sm text-zostel-grey/60">Logo Files</div>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+          <div class="text-4xl font-bold text-zostel-orange">55</div>
+          <div class="text-sm text-zostel-grey/60">Icons</div>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+          <div class="text-4xl font-bold text-zostel-orange">32</div>
+          <div class="text-sm text-zostel-grey/60">Illustrations</div>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+          <div class="text-4xl font-bold text-zostel-orange">92</div>
+          <div class="text-sm text-zostel-grey/60">Total Files</div>
+        </div>
+      </div>
+
+      <!-- Logos Section -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <h2 class="text-2xl font-bold text-zostel-grey">Logos</h2>
+            <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">4 files</span>
+          </div>
+          <a href="/logo/" class="text-sm text-zostel-orange hover:underline" target="_blank">
+            Browse folder →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          {logoFiles.map((file) => (
+            <a
+              href={`/logo/${file}`}
+              download
+              class="group bg-zostel-beige/30 hover:bg-zostel-beige/50 rounded-xl p-6 flex flex-col items-center transition-colors"
+            >
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src={`/logo/${file}`} alt={file} class="max-w-full max-h-full" />
+              </div>
+              <span class="text-xs text-zostel-grey/70 text-center group-hover:text-zostel-grey">{file}</span>
+              <span class="mt-2 text-xs text-zostel-orange opacity-0 group-hover:opacity-100 transition-opacity">Download</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- Icons Section -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <h2 class="text-2xl font-bold text-zostel-grey">Icons</h2>
+            <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">55 files</span>
+          </div>
+        </div>
+
+        {Object.entries(iconCategories).map(([category, files]) => (
+          <div class="mb-8 last:mb-0">
+            <div class="flex items-center gap-2 mb-4">
+              <h3 class="text-lg font-bold text-zostel-grey capitalize">{category}</h3>
+              <span class="text-xs text-zostel-grey/50">({files.length})</span>
+              <a href={`/icons/${category}/`} class="ml-auto text-xs text-zostel-orange hover:underline" target="_blank">
+                Browse folder →
+              </a>
+            </div>
+            <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-3">
+              {files.map((file) => (
+                <a
+                  href={`/icons/${category}/${file}.svg`}
+                  download
+                  class="group bg-zostel-beige/20 hover:bg-zostel-orange/10 rounded-lg p-3 flex flex-col items-center transition-colors"
+                  title={file}
+                >
+                  <div class="w-8 h-8 mb-2 flex items-center justify-center">
+                    <img src={`/icons/${category}/${file}.svg`} alt={file} class="max-w-full max-h-full" />
+                  </div>
+                  <span class="text-[10px] text-zostel-grey/60 text-center truncate w-full group-hover:text-zostel-grey">{file}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Illustrations Section -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <h2 class="text-2xl font-bold text-zostel-grey">Illustrations</h2>
+            <span class="px-2 py-1 bg-zostel-orange/10 text-zostel-orange text-xs rounded-full">32 files</span>
+          </div>
+        </div>
+
+        {Object.entries(illustrationCategories).map(([category, files]) => (
+          <div class="mb-8 last:mb-0">
+            <div class="flex items-center gap-2 mb-4">
+              <h3 class="text-lg font-bold text-zostel-grey capitalize">{category}</h3>
+              <span class="text-xs text-zostel-grey/50">({files.length})</span>
+              <a href={`/illustrations/${category}/`} class="ml-auto text-xs text-zostel-orange hover:underline" target="_blank">
+                Browse folder →
+              </a>
+            </div>
+            <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4">
+              {files.map((file) => (
+                <a
+                  href={`/illustrations/${category}/${file}.svg`}
+                  download
+                  class="group bg-zostel-beige/20 hover:bg-zostel-orange/10 rounded-xl p-4 flex flex-col items-center transition-colors"
+                  title={file}
+                >
+                  <div class="w-12 h-12 mb-2 flex items-center justify-center">
+                    <img src={`/illustrations/${category}/${file}.svg`} alt={file} class="max-w-full max-h-full" />
+                  </div>
+                  <span class="text-xs text-zostel-grey/60 text-center truncate w-full group-hover:text-zostel-grey">{file}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Brand Tokens -->
+      <div class="bg-zostel-grey rounded-2xl p-8 text-white">
+        <h2 class="text-2xl font-bold mb-6">Design Tokens</h2>
+        <p class="text-white/70 mb-6">
+          Download brand tokens in JSON and CSS formats for seamless integration into your design system.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <a
+            href="/zostel-brand-tokens.json"
+            download
+            class="bg-white/10 hover:bg-white/20 rounded-xl p-6 flex items-center gap-4 transition-colors"
+          >
+            <div class="w-12 h-12 bg-zostel-orange rounded-lg flex items-center justify-center">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-bold">Brand Tokens (JSON)</h4>
+              <p class="text-sm text-white/60">Colors, fonts, spacing values</p>
+            </div>
+          </a>
+
+          <a
+            href="/zostel-design-tokens.css"
+            download
+            class="bg-white/10 hover:bg-white/20 rounded-xl p-6 flex items-center gap-4 transition-colors"
+          >
+            <div class="w-12 h-12 bg-water-2 rounded-lg flex items-center justify-center">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-bold">CSS Tokens</h4>
+              <p class="text-sm text-white/60">CSS custom properties</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Usage Note -->
+      <div class="mt-8 text-center text-sm text-zostel-grey/60">
+        <p>All assets are provided in SVG format for maximum quality and scalability.</p>
+        <p class="mt-1">Right-click and "Save as" or click to download individual files.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

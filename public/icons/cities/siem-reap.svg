@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Angkor Wat tower silhouette -->
+  <path d="M12 4L10 8H14L12 4Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 4V2" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <rect x="9" y="8" width="6" height="6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Side towers -->
+  <path d="M6 10L5 12H7L6 10Z" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18 10L17 12H19L18 10Z" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Base -->
+  <rect x="4" y="14" width="16" height="6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Columns -->
+  <path d="M7 14V20" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M17 14V20" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

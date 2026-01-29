@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AnimationsShowcase from '../components/AnimationsShowcase';
+---
+
+<BaseLayout title="Animations | Zostel Brand System">
+  <section class="py-20 bg-zostel-beige/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Animations</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+          Programmatic Lottie animations and CSS transitions that bring the Zostel brand to life.
+        </p>
+      </div>
+
+      <AnimationsShowcase client:load />
+    </div>
+  </section>
+</BaseLayout>

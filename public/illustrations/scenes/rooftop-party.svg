@@ -1,0 +1,65 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Night sky -->
+  <rect width="200" height="100" fill="#1a1a2e"/>
+
+  <!-- Stars -->
+  <circle cx="20" cy="20" r="1" fill="white"/>
+  <circle cx="60" cy="30" r="1.5" fill="white"/>
+  <circle cx="100" cy="15" r="1" fill="white"/>
+  <circle cx="150" cy="25" r="1.5" fill="white"/>
+  <circle cx="180" cy="35" r="1" fill="white"/>
+
+  <!-- City skyline background -->
+  <rect x="10" y="50" width="20" height="50" fill="#2b2b2a"/>
+  <rect x="35" y="40" width="25" height="60" fill="#2b2b2a"/>
+  <rect x="65" y="55" width="15" height="45" fill="#2b2b2a"/>
+  <rect x="140" y="45" width="20" height="55" fill="#2b2b2a"/>
+  <rect x="165" y="35" width="30" height="65" fill="#2b2b2a"/>
+
+  <!-- Windows lit up -->
+  <rect x="15" y="55" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+  <rect x="40" y="45" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+  <rect x="50" y="55" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+  <rect x="145" y="50" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+  <rect x="170" y="40" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+  <rect x="180" y="50" width="4" height="4" fill="#FFAA00" opacity="0.6"/>
+
+  <!-- Rooftop floor -->
+  <rect x="80" y="100" width="80" height="50" fill="#5A5A5A"/>
+
+  <!-- String lights -->
+  <path d="M85 95Q100 90 115 95Q130 100 145 95Q155 92 160 95" stroke="#5A5A5A" stroke-width="1"/>
+  <circle cx="92" cy="93" r="3" fill="#FFAA00"/>
+  <circle cx="108" cy="95" r="3" fill="#FF0066"/>
+  <circle cx="123" cy="93" r="3" fill="#00AA77"/>
+  <circle cx="138" cy="96" r="3" fill="#FFAA00"/>
+  <circle cx="152" cy="94" r="3" fill="#FF0066"/>
+
+  <!-- DJ booth -->
+  <rect x="85" y="110" width="25" height="15" fill="#2b2b2a"/>
+  <circle cx="92" cy="117" r="4" stroke="#f15824" stroke-width="2"/>
+  <circle cx="105" cy="117" r="4" stroke="#f15824" stroke-width="2"/>
+
+  <!-- Dancing people -->
+  <circle cx="125" cy="108" r="5" fill="#f15824"/>
+  <path d="M125 113V125" stroke="#f15824" stroke-width="3"/>
+  <path d="M120 117L130 120" stroke="#f15824" stroke-width="2"/>
+  <path d="M122 125L120 135" stroke="#f15824" stroke-width="3"/>
+  <path d="M128 125L132 135" stroke="#f15824" stroke-width="3"/>
+
+  <circle cx="145" cy="110" r="5" fill="#FF0066"/>
+  <path d="M145 115V127" stroke="#FF0066" stroke-width="3"/>
+  <path d="M140 119L150 122" stroke="#FF0066" stroke-width="2"/>
+  <path d="M142 127L140 137" stroke="#FF0066" stroke-width="3"/>
+  <path d="M148 127L152 137" stroke="#FF0066" stroke-width="3"/>
+
+  <!-- Bar/drinks table -->
+  <rect x="90" y="130" width="30" height="12" fill="#5A5A5A"/>
+  <rect x="95" y="127" width="5" height="6" fill="#00AA77"/>
+  <rect x="105" y="127" width="5" height="6" fill="#f15824"/>
+  <rect x="112" y="127" width="5" height="6" fill="#0066CC"/>
+
+  <!-- Potted plants -->
+  <rect x="155" y="125" width="8" height="10" fill="#5A5A5A"/>
+  <path d="M155 125L159 115L163 125" fill="#00AA77"/>
+</svg>

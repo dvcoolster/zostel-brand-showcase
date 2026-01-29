@@ -1,0 +1,78 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Night sky -->
+  <rect width="200" height="80" fill="#1a1a2e"/>
+
+  <!-- Stars -->
+  <circle cx="30" cy="15" r="1" fill="white"/>
+  <circle cx="80" cy="25" r="1.5" fill="white"/>
+  <circle cx="130" cy="10" r="1" fill="white"/>
+  <circle cx="170" cy="30" r="1" fill="white"/>
+
+  <!-- Lanterns string -->
+  <path d="M0 40Q50 35 100 40Q150 45 200 40" stroke="#5A5A5A" stroke-width="1"/>
+
+  <!-- Paper lanterns -->
+  <ellipse cx="25" cy="45" rx="8" ry="10" fill="#f15824" opacity="0.8"/>
+  <ellipse cx="60" cy="42" rx="8" ry="10" fill="#FFAA00" opacity="0.8"/>
+  <ellipse cx="95" cy="47" rx="8" ry="10" fill="#FF0066" opacity="0.8"/>
+  <ellipse cx="130" cy="43" rx="8" ry="10" fill="#f15824" opacity="0.8"/>
+  <ellipse cx="165" cy="46" rx="8" ry="10" fill="#FFAA00" opacity="0.8"/>
+
+  <!-- Ground -->
+  <rect y="80" width="200" height="70" fill="#5A5A5A" opacity="0.2"/>
+
+  <!-- Food stalls -->
+  <!-- Stall 1 -->
+  <rect x="10" y="85" width="35" height="30" fill="#f15824"/>
+  <path d="M5 85L27.5 70L50 85" fill="#f15824"/>
+  <!-- Steam/smoke -->
+  <path d="M25 80C23 75 27 72 25 68" stroke="white" stroke-width="1.5" opacity="0.5"/>
+  <!-- Food items -->
+  <circle cx="18" cy="95" r="4" fill="#FFAA00"/>
+  <circle cx="30" cy="97" r="3" fill="#00AA77"/>
+  <circle cx="38" cy="95" r="4" fill="#FF0066"/>
+
+  <!-- Stall 2 -->
+  <rect x="60" y="85" width="35" height="30" fill="#00AA77"/>
+  <path d="M55 85L77.5 70L100 85" fill="#00AA77"/>
+  <rect x="65" y="92" width="8" height="8" fill="#FFAA00"/>
+  <rect x="78" y="92" width="8" height="8" fill="#f15824"/>
+
+  <!-- Stall 3 -->
+  <rect x="110" y="85" width="35" height="30" fill="#FF0066"/>
+  <path d="M105 85L127.5 70L150 85" fill="#FF0066"/>
+  <!-- Skewers -->
+  <path d="M115 95V108" stroke="#5A5A5A" stroke-width="2"/>
+  <circle cx="115" cy="97" r="2" fill="#f15824"/>
+  <circle cx="115" cy="102" r="2" fill="#00AA77"/>
+  <path d="M125 95V108" stroke="#5A5A5A" stroke-width="2"/>
+  <circle cx="125" cy="97" r="2" fill="#FFAA00"/>
+  <circle cx="125" cy="102" r="2" fill="#f15824"/>
+  <path d="M135 95V108" stroke="#5A5A5A" stroke-width="2"/>
+  <circle cx="135" cy="97" r="2" fill="#00AA77"/>
+  <circle cx="135" cy="102" r="2" fill="#FFAA00"/>
+
+  <!-- Stall 4 - Drinks -->
+  <rect x="155" y="85" width="35" height="30" fill="#0066CC"/>
+  <path d="M150 85L172.5 70L195 85" fill="#0066CC"/>
+  <rect x="160" y="92" width="6" height="10" fill="#00AA77"/>
+  <rect x="170" y="90" width="6" height="12" fill="#f15824"/>
+  <rect x="180" y="92" width="6" height="10" fill="#FFAA00"/>
+
+  <!-- Shoppers -->
+  <circle cx="50" cy="110" r="5" fill="#2b2b2a"/>
+  <path d="M50 115V130" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M47 120L53 120" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="100" cy="115" r="4" fill="#2b2b2a"/>
+  <path d="M100 119V132" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="150" cy="112" r="5" fill="#2b2b2a"/>
+  <path d="M150 117V132" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M147 122L153 122" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Glow effects from lanterns -->
+  <circle cx="25" cy="45" r="15" fill="#f15824" opacity="0.1"/>
+  <circle cx="95" cy="47" r="15" fill="#FF0066" opacity="0.1"/>
+  <circle cx="165" cy="46" r="15" fill="#FFAA00" opacity="0.1"/>
+</svg>

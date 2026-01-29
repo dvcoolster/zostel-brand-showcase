@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- St. Mary's Basilica towers -->
+  <rect x="6" y="8" width="5" height="12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="10" width="5" height="10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tall spire -->
+  <path d="M8.5 8L8.5 3" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="8.5" cy="2.5" r="1" fill="#2b2b2a"/>
+  <!-- Shorter dome -->
+  <path d="M13 10C13 8 15.5 6 18 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Windows -->
+  <circle cx="8.5" cy="12" r="1.5" stroke="#2b2b2a" stroke-width="1.5"/>
+  <rect x="14" y="14" width="3" height="4" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky gradient effect -->
+  <rect x="0" y="0" width="200" height="80" fill="#FFCC77"/>
+  <rect x="0" y="0" width="200" height="40" fill="#f15824" opacity="0.3"/>
+
+  <!-- Sun -->
+  <circle cx="100" cy="30" r="20" fill="#FFAA00"/>
+  <circle cx="100" cy="30" r="25" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Mountains -->
+  <path d="M0 100L40 50L80 80L120 40L160 70L200 50V150H0z" fill="#5A5A5A"/>
+  <path d="M120 40L140 60L160 55 150 70" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- Foreground hill -->
+  <path d="M0 140L50 100L100 120L150 90L200 110V150H0z" fill="#00AA77"/>
+
+  <!-- Yoga platform -->
+  <ellipse cx="100" cy="120" rx="30" ry="8" fill="#8B4513"/>
+
+  <!-- Person in tree pose -->
+  <circle cx="100" cy="90" r="6" fill="#FFCC77"/>
+  <!-- Body -->
+  <rect x="97" y="96" width="6" height="15" fill="#FF0066"/>
+  <!-- Arms up (namaste) -->
+  <path d="M100 96L95 85L100 80L105 85L100 96" stroke="#FFCC77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Standing leg -->
+  <path d="M100 111L100 120" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bent leg -->
+  <path d="M100 108L108 105L105 111" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small trees/plants -->
+  <ellipse cx="40" cy="125" rx="8" ry="6" fill="#008866"/>
+  <ellipse cx="160" cy="115" rx="10" ry="8" fill="#008866"/>
+
+  <!-- Birds -->
+  <path d="M60 40C62 38 64 40 66 38" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M140 50C142 48 144 50 146 48" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#88DD44"/>
+</svg>

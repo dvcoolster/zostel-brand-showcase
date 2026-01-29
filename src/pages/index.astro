@@ -1,0 +1,298 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { MountainScene } from '../components/scenes/MountainScene';
+import { ZostelLogoFull } from '../components/brand/logo/ZostelLogoFull';
+import { ThemeLines } from '../components/brand/ThemeLines';
+---
+
+<BaseLayout title="Zostel Brand System | Live It. Now.">
+  <!-- Full Screen Hero - Immersive Brand Experience -->
+  <section class="relative h-screen overflow-hidden">
+    <!-- Animated Mountain Scene Background -->
+    <div class="absolute inset-0">
+      <MountainScene client:load />
+    </div>
+
+    <!-- Animated Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 animate-gradient-shift"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-20 h-full flex flex-col items-center justify-center px-6">
+      <!-- Central Logo & Tagline -->
+      <div class="text-center animate-fade-in-up">
+        <!-- Logo with Animation -->
+        <div class="mb-8 flex justify-center">
+          <div class="animate-logo-entrance">
+            <ZostelLogoFull
+              size={100}
+              layout="vertical"
+              color="white"
+              animated
+              client:load
+            />
+          </div>
+        </div>
+
+        <!-- Animated Tagline -->
+        <div class="mb-10 overflow-hidden">
+          <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tight drop-shadow-2xl animate-tagline-reveal">
+            LIVE IT. NOW.
+          </h1>
+          <p class="mt-4 text-xl md:text-2xl text-white/90 drop-shadow-lg animate-subtitle-reveal">
+            India's leading backpacking hostel chain
+          </p>
+        </div>
+
+        <!-- Theme Line with Stagger Animation -->
+        <div class="mb-12 flex justify-center animate-theme-reveal">
+          <ThemeLines theme="adventure" size="lg" color="white" animated client:load />
+        </div>
+
+        <!-- Navigation Cards - Animated Entry -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto animate-cards-reveal">
+          <a
+            href="/logo"
+            class="group backdrop-blur-md bg-white/10 hover:bg-white/20 border border-white/20 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:border-white/40"
+          >
+            <div class="text-3xl mb-2 group-hover:scale-110 transition-transform">
+              <svg width="32" height="32" viewBox="270 3 150 157" fill="white" class="mx-auto">
+                <path d="M270.2,66.8c.6-.1,1.1,0,1.6,0,7.4,0,14.8,0,22.2,0,11.4,0,22.8,0,34.2,0,.5,0,1.1,0,1.6,0,.2,0,.3-.2.3-.4-.2-.4-.3-.7-.5-1.1-3.4-6.2-6.8-12.4-10.1-18.6-2.7-4.9-5.4-9.9-8.1-14.8-.3-.5-.5-.9-.8-1.4-.1-.2-.4-.2-.5,0,0,.1-.2.2-.3.3-.3.5-.6.9-.9,1.4-1.2,1.8-2.3,3.6-3.5,5.3-.2.2-.3.5-.5.7,0,.1-.4.2-.5,0-.1,0-.3-.1-.4-.2-1.5-.9-3-1.8-4.4-2.7-.2-.1-.3-.2-.5-.3,0,0-.1-.3,0-.4.2-.4.4-.8.7-1.1,3.3-5.1,6.6-10.1,9.8-15.2,3-4.6,6-9.3,9-13.9.2-.3.4-.6.7-1,0-.1.3-.1.4,0,.2.3.4.7.6,1,3.7,7,7.5,13.9,11.2,20.9,5.1,9.5,10.2,19,15.4,28.6.2.4.4.8.7,1.2,0,.2.4.2.5,0,.3-.4.5-.8.8-1.3,2.1-3.8,4.2-7.6,6.3-11.4,3.6-6.5,7.2-13,10.8-19.4.3-.6.6-1.1.9-1.7.1-.2,0-.5-.3-.5-.2,0-.4,0-.6,0-.3,0-.7,0-1,0-2.6,0-5.1,0-7.7,0-.4,0-.9,0-1.3,0-.2,0-.4-.2-.5-.5,0-.2,0-.4,0-.6,0-1.5,0-3,0-4.4,0-.2,0-.5,0-.7,0-.1.2-.2.3-.3.1,0,.3,0,.4,0,.4,0,.9,0,1.3,0,11.2,0,22.3,0,33.5,0,2.3,0,2.1-.3,1.3,1.8-1.3,3.3-2.9,6.5-4.6,9.6-7,13.2-13.9,26.5-20.9,39.7-.2.4-.4.8-.6,1.2,0,0,.1.3.2.3.1,0,.3,0,.4,0,.4,0,.9,0,1.3,0,11.7,0,23.4,0,35.1,0,2.4,0,2.4.2,1.2-2-1.2-2.3-2.5-4.5-3.7-6.8-.1-.3-.3-.5-.4-.8,0-.1,0-.3.1-.4.1,0,.2-.2.4-.3,1.6-1,3.1-1.9,4.7-2.8.2-.1.3-.2.5-.3,0,0,.2,0,.3,0,.3.4.6.8.8,1.2,3.9,6.8,7.9,13.7,11.8,20.5,1.9,3.3,3.7,6.5,5.6,9.8.2.4.4.8.6,1.2,0,.1,0,.3,0,.4,0,.2-.2.4-.3.5-.2,0-.4,0-.6,0-.5,0-1.1,0-1.6,0-17.9,0-35.8,0-53.6,0-.5,0-1.1,0-1.6,0-.3,0-.7,0-1,0-.5,0-.6.3-.4.7.2.4.4.7.5,1.1,1.2,2.3,2.5,4.6,3.7,6.9,4.5,8.3,8.9,16.5,13.4,24.8.2.4.5.8.7,1.1,0,0,.3,0,.4,0,.2-.3.4-.5.6-.8,1.5-2.2,2.9-4.5,4.3-6.7.2-.3.4-.7.6-1,.4-.7.5-.7,1.2-.3.4.3.8.5,1.2.8,1.1.7,2.2,1.5,3.3,2.2.2.1.4.3.6.5,0,0,.1.3,0,.4,0,.2-.2.4-.3.7-4.4,7.1-8.7,14.1-13.1,21.2-1.9,3.1-3.8,6.1-5.7,9.2-.1.2-.3.5-.6.6-.4-.3-.5-.7-.7-1.1-1.9-3.3-3.8-6.7-5.8-10-7.6-13.2-15.1-26.4-22.7-39.5-.2-.3-.4-.7-.6-1-.1-.2-.4-.1-.5,0-.2.3-.4.7-.6,1-2.5,4.2-5.1,8.3-7.6,12.5-4.1,6.8-8.2,13.5-12.3,20.3-.3.5-.6,1-.9,1.5-.1.2,0,.5.3.5.1,0,.3,0,.4,0,.3,0,.7,0,1,0,2.5,0,4.9.1,7.4.2.4,0,.8,0,1.2,0,.2,0,.4.2.4.4,0,.2,0,.4,0,.6,0,1.8,0,3.6,0,5.3,0,.2,0,.4,0,.6,0,.2-.2.4-.4.4-.1,0-.3,0-.4,0-1.7,0-3.5-.1-5.2-.2-1.4,0-2.8,0-4.1-.1-2.2,0-4.4,0-6.7-.2-1.5,0-3.1,0-4.6-.1-1.7,0-3.5-.1-5.2-.2-1.9,0-3.8,0-5.6-.1-2.1,0-4.1-.2-6.2-.3-.1,0-.2-.2-.2-.3,0,0,0,0,0-.1,6-9.7,12-19.4,18-29.1,4.4-7.1,8.8-14.2,13.2-21.3.3-.4.5-.8.7-1.3,0-.2,0-.4-.3-.4-.2,0-.4,0-.6,0-.4,0-.9,0-1.3,0-12,0-24,0-36,0-.6,0-1.2,0-1.8,0-.1,0-.2.3-.2.4,0,.1,0,.3.2.4.2.4.4.7.6,1,1.1,2,2.2,4,3.2,6,.2.3.3.6.5.9,0,.2,0,.4-.2.5,0,0-.2.1-.2.2-1.7,1-3.4,1.9-5.2,2.9-.4.2-.6.2-.8-.3-.1-.3-.3-.5-.4-.8-5.4-9.9-10.7-19.9-16.1-29.8-.2-.3-.3-.6-.5-.9,0-.1,0-.3,0-.4Z"/>
+              </svg>
+            </div>
+            <div class="text-white font-bold">Logo</div>
+            <div class="text-white/60 text-sm">Brand Identity</div>
+          </a>
+
+          <a
+            href="/colors"
+            class="group backdrop-blur-md bg-white/10 hover:bg-white/20 border border-white/20 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:border-white/40"
+          >
+            <div class="text-3xl mb-2 group-hover:scale-110 transition-transform">
+              <div class="flex justify-center gap-1">
+                <div class="w-4 h-4 rounded-full bg-zostel-orange"></div>
+                <div class="w-4 h-4 rounded-full bg-water-2"></div>
+                <div class="w-4 h-4 rounded-full bg-field-2"></div>
+              </div>
+            </div>
+            <div class="text-white font-bold">Colors</div>
+            <div class="text-white/60 text-sm">95+ Swatches</div>
+          </a>
+
+          <a
+            href="/icons"
+            class="group backdrop-blur-md bg-white/10 hover:bg-white/20 border border-white/20 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:border-white/40"
+          >
+            <div class="text-3xl mb-2 group-hover:scale-110 transition-transform">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" class="mx-auto">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="text-white font-bold">Icons</div>
+            <div class="text-white/60 text-sm">55+ Custom</div>
+          </a>
+
+          <a
+            href="/animations"
+            class="group backdrop-blur-md bg-white/10 hover:bg-white/20 border border-white/20 rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:border-white/40"
+          >
+            <div class="text-3xl mb-2 group-hover:scale-110 transition-transform group-hover:animate-spin">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" class="mx-auto">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="10 8 16 12 10 16 10 8" fill="white"/>
+              </svg>
+            </div>
+            <div class="text-white font-bold">Animations</div>
+            <div class="text-white/60 text-sm">Lottie + CSS</div>
+          </a>
+        </div>
+
+        <!-- More Links -->
+        <div class="mt-8 flex flex-wrap justify-center gap-4 animate-links-reveal">
+          <a href="/illustrations" class="text-white/80 hover:text-white transition-colors flex items-center gap-2">
+            <span>Illustrations</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14m0 0l-6-6m6 6l-6 6"/>
+            </svg>
+          </a>
+          <a href="/typography" class="text-white/80 hover:text-white transition-colors flex items-center gap-2">
+            <span>Typography</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14m0 0l-6-6m6 6l-6 6"/>
+            </svg>
+          </a>
+          <a href="/guidelines" class="text-white/80 hover:text-white transition-colors flex items-center gap-2">
+            <span>Guidelines</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14m0 0l-6-6m6 6l-6 6"/>
+            </svg>
+          </a>
+          <a href="/downloads" class="text-zostel-orange hover:text-zostel-orange/80 transition-colors flex items-center gap-2 font-bold">
+            <span>Downloads</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Brand Elements -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden">
+      <!-- Floating Compass -->
+      <div class="absolute top-20 left-10 animate-float-slow opacity-20">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1">
+          <circle cx="12" cy="12" r="10"/>
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="white" fill-opacity="0.3"/>
+        </svg>
+      </div>
+      <!-- Floating Mountain -->
+      <div class="absolute bottom-40 right-10 animate-float-medium opacity-15">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="white" fill-opacity="0.5">
+          <path d="M12 4L2 20h20L12 4zm0 4l6 10H6l6-10z"/>
+        </svg>
+      </div>
+      <!-- Floating Tent -->
+      <div class="absolute top-1/3 right-20 animate-float-fast opacity-10">
+        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+          <path d="M12 2L2 22h20L12 2z"/>
+          <path d="M12 22V12"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Animations -->
+  <style>
+    @keyframes fade-in-up {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes logo-entrance {
+      0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+      }
+      50% {
+        transform: scale(1.1) rotate(5deg);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes tagline-reveal {
+      0% {
+        opacity: 0;
+        transform: translateY(100%);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gradient-shift {
+      0%, 100% {
+        opacity: 0.6;
+      }
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    @keyframes float-slow {
+      0%, 100% {
+        transform: translateY(0) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-20px) rotate(5deg);
+      }
+    }
+
+    @keyframes float-medium {
+      0%, 100% {
+        transform: translateY(0) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-15px) rotate(-3deg);
+      }
+    }
+
+    @keyframes float-fast {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .animate-fade-in-up {
+      animation: fade-in-up 1s ease-out forwards;
+    }
+
+    .animate-logo-entrance {
+      animation: logo-entrance 1.2s ease-out forwards;
+      animation-delay: 0.2s;
+      opacity: 0;
+    }
+
+    .animate-tagline-reveal {
+      animation: tagline-reveal 0.8s ease-out forwards;
+      animation-delay: 0.6s;
+      opacity: 0;
+    }
+
+    .animate-subtitle-reveal {
+      animation: tagline-reveal 0.8s ease-out forwards;
+      animation-delay: 0.8s;
+      opacity: 0;
+    }
+
+    .animate-theme-reveal {
+      animation: fade-in-up 0.8s ease-out forwards;
+      animation-delay: 1s;
+      opacity: 0;
+    }
+
+    .animate-cards-reveal {
+      animation: fade-in-up 0.8s ease-out forwards;
+      animation-delay: 1.2s;
+      opacity: 0;
+    }
+
+    .animate-links-reveal {
+      animation: fade-in-up 0.8s ease-out forwards;
+      animation-delay: 1.4s;
+      opacity: 0;
+    }
+
+    .animate-gradient-shift {
+      animation: gradient-shift 8s ease-in-out infinite;
+    }
+
+    .animate-float-slow {
+      animation: float-slow 8s ease-in-out infinite;
+    }
+
+    .animate-float-medium {
+      animation: float-medium 6s ease-in-out infinite;
+    }
+
+    .animate-float-fast {
+      animation: float-fast 4s ease-in-out infinite;
+    }
+  </style>
+</BaseLayout>

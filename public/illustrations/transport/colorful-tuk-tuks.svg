@@ -1,0 +1,82 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Street background -->
+  <rect x="0" y="0" width="200" height="80" fill="#F0EDDE"/>
+
+  <!-- Buildings -->
+  <rect x="0" y="20" width="40" height="60" fill="#DDCCAA"/>
+  <rect x="45" y="30" width="35" height="50" fill="#F0EDDE"/>
+  <rect x="120" y="25" width="40" height="55" fill="#DDCCAA"/>
+  <rect x="165" y="35" width="35" height="45" fill="#F0EDDE"/>
+
+  <!-- Windows -->
+  <rect x="10" y="35" width="8" height="10" fill="#99DDFF"/>
+  <rect x="22" y="35" width="8" height="10" fill="#99DDFF"/>
+  <rect x="130" y="40" width="10" height="12" fill="#99DDFF"/>
+  <rect x="175" y="45" width="10" height="12" fill="#99DDFF"/>
+
+  <!-- Shop awnings -->
+  <path d="M45 50L60 42L80 50" fill="#f15824"/>
+  <path d="M120 50L140 42L160 50" fill="#00AA77"/>
+
+  <!-- Street -->
+  <rect x="0" y="80" width="200" height="70" fill="#CCBBAA"/>
+
+  <!-- Tuk-tuk 1 (front, orange) -->
+  <rect x="30" y="95" width="40" height="30" rx="5" fill="#f15824"/>
+  <!-- Roof -->
+  <path d="M28 95L50 80L72 95" fill="#FFAA00"/>
+  <!-- Windshield -->
+  <rect x="55" y="98" width="12" height="15" rx="2" fill="#99DDFF"/>
+  <!-- Wheels -->
+  <circle cx="40" cy="128" r="8" fill="#2b2b2a"/>
+  <circle cx="40" cy="128" r="4" fill="#8B8B8B"/>
+  <circle cx="65" cy="128" r="6" fill="#2b2b2a"/>
+  <circle cx="65" cy="128" r="3" fill="#8B8B8B"/>
+  <!-- Seat -->
+  <rect x="33" y="105" width="20" height="12" fill="#FFAA00"/>
+  <!-- Driver silhouette -->
+  <circle cx="62" cy="105" r="5" fill="#2b2b2a"/>
+
+  <!-- Tuk-tuk 2 (middle, green) -->
+  <rect x="90" y="100" width="35" height="25" rx="4" fill="#00AA77"/>
+  <path d="M88 100L107 88L127 100" fill="#33CCCC"/>
+  <rect x="110" y="102" width="10" height="12" rx="2" fill="#99DDFF"/>
+  <circle cx="98" cy="128" r="6" fill="#2b2b2a"/>
+  <circle cx="98" cy="128" r="3" fill="#8B8B8B"/>
+  <circle cx="118" cy="128" r="5" fill="#2b2b2a"/>
+  <circle cx="118" cy="128" r="2.5" fill="#8B8B8B"/>
+  <rect x="92" y="108" width="15" height="10" fill="#00AA77"/>
+  <circle cx="116" cy="108" r="4" fill="#2b2b2a"/>
+
+  <!-- Tuk-tuk 3 (back, pink) -->
+  <rect x="145" y="105" width="30" height="22" rx="4" fill="#FF0066"/>
+  <path d="M143 105L160 95L177 105" fill="#FFCC77"/>
+  <rect x="162" y="107" width="8" height="10" rx="1" fill="#99DDFF"/>
+  <circle cx="152" cy="128" r="5" fill="#2b2b2a"/>
+  <circle cx="152" cy="128" r="2.5" fill="#8B8B8B"/>
+  <circle cx="168" cy="128" r="4" fill="#2b2b2a"/>
+  <circle cx="168" cy="128" r="2" fill="#8B8B8B"/>
+
+  <!-- Decorations on tuk-tuks -->
+  <!-- Tassels on tuk-tuk 1 -->
+  <path d="M28 90L30 95" stroke="#FF0066" stroke-width="2"/>
+  <path d="M32 88L34 93" stroke="#FFAA00" stroke-width="2"/>
+  <path d="M36 87L38 92" stroke="#00AA77" stroke-width="2"/>
+
+  <!-- People waiting -->
+  <circle cx="10" cy="110" r="5" fill="#FFCC77"/>
+  <rect x="7" y="115" width="6" height="12" fill="#0066CC"/>
+
+  <circle cx="185" cy="108" r="5" fill="#FFCC77"/>
+  <rect x="182" y="113" width="6" height="12" fill="#FF0066"/>
+
+  <!-- Street markings -->
+  <rect x="0" y="138" width="25" height="3" fill="#FFFFFF"/>
+  <rect x="40" y="138" width="25" height="3" fill="#FFFFFF"/>
+  <rect x="80" y="138" width="25" height="3" fill="#FFFFFF"/>
+  <rect x="120" y="138" width="25" height="3" fill="#FFFFFF"/>
+  <rect x="160" y="138" width="25" height="3" fill="#FFFFFF"/>
+
+  <!-- Power lines -->
+  <path d="M0 15H200" stroke="#2b2b2a" stroke-width="1"/>
+</svg>

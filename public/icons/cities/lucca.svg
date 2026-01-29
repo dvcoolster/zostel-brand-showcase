@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- City walls -->
+  <rect x="4" y="8" width="16" height="12" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Torre Guinigi with trees -->
+  <rect x="10" y="4" width="4" height="12" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Trees on top -->
+  <circle cx="10" cy="3" r="2" fill="#2b2b2a"/>
+  <circle cx="14" cy="3" r="2" fill="#2b2b2a"/>
+  <!-- Wall battlements -->
+  <path d="M4 8V6H6V8" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M18 8V6H20V8" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Gate -->
+  <path d="M11 20V16H13V20" stroke="#2b2b2a" stroke-width="2"/>
+</svg>

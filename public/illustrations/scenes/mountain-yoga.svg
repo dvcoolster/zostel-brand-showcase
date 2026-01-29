@@ -1,0 +1,36 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sunrise sky -->
+  <rect width="200" height="150" fill="#FFCC77"/>
+  <rect width="200" height="100" fill="#99DDFF" opacity="0.5"/>
+
+  <!-- Sun rising -->
+  <circle cx="100" cy="60" r="25" fill="#FFAA00"/>
+  <circle cx="100" cy="60" r="20" fill="#f15824" opacity="0.3"/>
+
+  <!-- Sun rays -->
+  <path d="M100 30V20" stroke="#FFAA00" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 40L62 32" stroke="#FFAA00" stroke-width="2" stroke-linecap="round"/>
+  <path d="M130 40L138 32" stroke="#FFAA00" stroke-width="2" stroke-linecap="round"/>
+  <path d="M60 60H50" stroke="#FFAA00" stroke-width="2" stroke-linecap="round"/>
+  <path d="M140 60H150" stroke="#FFAA00" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Mountains -->
+  <path d="M0 150L40 70L80 120L120 50L160 90L200 40V150H0Z" fill="#00AA77"/>
+  <path d="M0 150L30 100L60 130L90 90L130 110L170 80L200 100V150H0Z" fill="#00AA77" opacity="0.7"/>
+
+  <!-- Snow caps -->
+  <path d="M115 55L120 50L125 55L120 58Z" fill="white"/>
+  <path d="M195 45L200 40V50L195 48Z" fill="white"/>
+
+  <!-- Yoga platform -->
+  <ellipse cx="100" cy="135" rx="30" ry="8" fill="#5A5A5A" opacity="0.3"/>
+
+  <!-- Yoga person in tree pose -->
+  <circle cx="100" cy="100" r="6" fill="#2b2b2a"/>
+  <path d="M100 106V125" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 125L95 140" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 115L110 105" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 115L90 105" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bent leg -->
+  <path d="M100 118L108 122L100 125" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

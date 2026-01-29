@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- One Pillar Pagoda style -->
+  <path d="M10 22h4v-8h-4v8z" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M6 14h12l-2-4H8l-2 4z" stroke="#2b2b2a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M8 10h8l-2-4h-4l-2 4z" stroke="#2b2b2a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M10 6h4l-2-4-2 4z" stroke="#2b2b2a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M4 22h16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

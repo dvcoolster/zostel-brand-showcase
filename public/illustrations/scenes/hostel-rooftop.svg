@@ -1,0 +1,53 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Night sky -->
+  <rect x="0" y="0" width="200" height="100" fill="#2b2b2a"/>
+
+  <!-- Stars -->
+  <circle cx="20" cy="20" r="1" fill="#FFFFFF"/>
+  <circle cx="50" cy="30" r="1.5" fill="#FFFFFF"/>
+  <circle cx="90" cy="15" r="1" fill="#FFFFFF"/>
+  <circle cx="130" cy="25" r="2" fill="#FFFFFF"/>
+  <circle cx="160" cy="35" r="1" fill="#FFFFFF"/>
+  <circle cx="180" cy="20" r="1.5" fill="#FFFFFF"/>
+  <circle cx="70" cy="45" r="1" fill="#FFFFFF"/>
+
+  <!-- City skyline silhouette -->
+  <path d="M0 100v-20h15v-10h10v-15h8v25h12v-30h15v30h10v-20h12v20h15v-25h10v25h10v-15h15v15h10v-10h15v30h43v20H0z" fill="#5A5A5A"/>
+
+  <!-- Rooftop floor -->
+  <rect x="0" y="100" width="200" height="50" fill="#6B6B6A"/>
+
+  <!-- String lights -->
+  <path d="M10 90h180" stroke="#5A5A5A" stroke-width="2"/>
+  <circle cx="25" cy="92" r="3" fill="#FFAA00"/>
+  <circle cx="50" cy="92" r="3" fill="#f15824"/>
+  <circle cx="75" cy="92" r="3" fill="#FF0066"/>
+  <circle cx="100" cy="92" r="3" fill="#FFAA00"/>
+  <circle cx="125" cy="92" r="3" fill="#33CCCC"/>
+  <circle cx="150" cy="92" r="3" fill="#f15824"/>
+  <circle cx="175" cy="92" r="3" fill="#FFAA00"/>
+
+  <!-- People silhouettes -->
+  <circle cx="50" cy="115" r="5" fill="#2b2b2a"/>
+  <rect x="47" y="120" width="6" height="12" fill="#2b2b2a"/>
+
+  <circle cx="70" cy="115" r="5" fill="#2b2b2a"/>
+  <rect x="67" y="120" width="6" height="12" fill="#2b2b2a"/>
+
+  <circle cx="130" cy="118" r="5" fill="#2b2b2a"/>
+  <rect x="127" y="123" width="6" height="10" fill="#2b2b2a"/>
+
+  <circle cx="150" cy="118" r="5" fill="#2b2b2a"/>
+  <rect x="147" y="123" width="6" height="10" fill="#2b2b2a"/>
+
+  <!-- Seating area -->
+  <rect x="100" y="130" width="30" height="15" rx="2" fill="#f15824"/>
+  <rect x="85" y="135" width="12" height="10" rx="2" fill="#FFAA00"/>
+
+  <!-- Plants -->
+  <rect x="15" y="125" width="8" height="20" fill="#5A5A5A"/>
+  <circle cx="19" cy="118" r="8" fill="#00AA77"/>
+
+  <rect x="175" y="125" width="8" height="20" fill="#5A5A5A"/>
+  <circle cx="179" cy="118" r="8" fill="#00AA77"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="60" fill="#99DDFF"/>
+
+  <!-- Buildings background -->
+  <rect x="0" y="40" width="50" height="110" fill="#F0EDDE"/>
+  <rect x="150" y="35" width="50" height="115" fill="#F0EDDE"/>
+  <rect x="55" y="45" width="40" height="105" fill="#DDCCAA"/>
+  <rect x="105" y="50" width="40" height="100" fill="#DDCCAA"/>
+
+  <!-- Windows on buildings -->
+  <rect x="10" y="50" width="8" height="10" fill="#99DDFF"/>
+  <rect x="25" y="50" width="8" height="10" fill="#99DDFF"/>
+  <rect x="10" y="70" width="8" height="10" fill="#99DDFF"/>
+  <rect x="160" y="45" width="8" height="10" fill="#99DDFF"/>
+  <rect x="175" y="45" width="8" height="10" fill="#99DDFF"/>
+
+  <!-- Market stalls with awnings -->
+  <rect x="20" y="100" width="40" height="30" fill="#8B4513"/>
+  <path d="M15 100L40 85L65 100" fill="#f15824"/>
+
+  <rect x="80" y="95" width="40" height="35" fill="#8B4513"/>
+  <path d="M75 95L100 80L125 95" fill="#00AA77"/>
+
+  <rect x="140" y="100" width="40" height="30" fill="#8B4513"/>
+  <path d="M135 100L160 85L185 100" fill="#FFAA00"/>
+
+  <!-- Products on stalls -->
+  <circle cx="30" cy="110" r="4" fill="#f15824"/>
+  <circle cx="40" cy="110" r="4" fill="#FFAA00"/>
+  <circle cx="50" cy="110" r="4" fill="#00AA77"/>
+
+  <rect x="88" y="105" width="8" height="12" fill="#FF0066"/>
+  <rect x="100" y="105" width="8" height="12" fill="#0066CC"/>
+  <rect x="112" y="105" width="6" height="10" fill="#FFAA00"/>
+
+  <circle cx="150" cy="112" r="5" fill="#FFAA00"/>
+  <circle cx="160" cy="112" r="5" fill="#f15824"/>
+  <circle cx="170" cy="112" r="5" fill="#00AA77"/>
+
+  <!-- String lights across -->
+  <path d="M0 70H200" stroke="#5A5A5A" stroke-width="1"/>
+  <circle cx="25" cy="72" r="2" fill="#FFAA00"/>
+  <circle cx="50" cy="72" r="2" fill="#FF0066"/>
+  <circle cx="75" cy="72" r="2" fill="#00AA77"/>
+  <circle cx="100" cy="72" r="2" fill="#f15824"/>
+  <circle cx="125" cy="72" r="2" fill="#33CCCC"/>
+  <circle cx="150" cy="72" r="2" fill="#FFAA00"/>
+  <circle cx="175" cy="72" r="2" fill="#FF0066"/>
+
+  <!-- People silhouettes -->
+  <circle cx="70" cy="125" r="5" fill="#2b2b2a"/>
+  <rect x="67" y="130" width="6" height="12" fill="#2b2b2a"/>
+
+  <circle cx="130" cy="128" r="5" fill="#2b2b2a"/>
+  <rect x="127" y="133" width="6" height="10" fill="#2b2b2a"/>
+
+  <!-- Ground/street -->
+  <rect x="0" y="140" width="200" height="10" fill="#CCBBAA"/>
+</svg>

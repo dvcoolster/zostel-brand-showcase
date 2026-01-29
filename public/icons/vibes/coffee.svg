@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Coffee cup -->
+  <path d="M5 10H15V18C15 19 14 20 13 20H7C6 20 5 19 5 18V10Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Handle -->
+  <path d="M15 12C17 12 19 13 19 15C19 17 17 18 15 18" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Steam -->
+  <path d="M8 8C8 6 9 5 9 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 8C12 6 13 5 13 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

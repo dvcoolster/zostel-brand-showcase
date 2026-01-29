@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Map -->
+  <rect x="4" y="4" width="16" height="14" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Map folds -->
+  <path d="M8 4V18" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M12 4V18" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M16 4V18" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Location pins -->
+  <circle cx="10" cy="10" r="1.5" fill="#2b2b2a"/>
+  <circle cx="14" cy="12" r="1.5" fill="#2b2b2a"/>
+  <!-- Route -->
+  <path d="M10 10L14 12" stroke="#2b2b2a" stroke-width="1.5" stroke-dasharray="2 1"/>
+  <!-- Pencil -->
+  <path d="M18 18L22 22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

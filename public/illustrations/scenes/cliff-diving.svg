@@ -1,0 +1,69 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="50" cy="25" rx="25" ry="12" fill="white"/>
+  <ellipse cx="70" cy="23" rx="18" ry="10" fill="white"/>
+  <ellipse cx="160" cy="30" rx="20" ry="10" fill="white"/>
+
+  <!-- Left cliff -->
+  <path d="M0 40L40 20L50 80V150H0V40Z" fill="#5A5A5A"/>
+
+  <!-- Right cliff -->
+  <path d="M150 60L200 30V150H150V60Z" fill="#5A5A5A"/>
+
+  <!-- Cliff vegetation -->
+  <path d="M35 25L40 15L45 25Z" fill="#00AA77"/>
+  <path d="M5 50L10 40L15 50Z" fill="#00AA77"/>
+  <path d="M160 55L165 45L170 55Z" fill="#00AA77"/>
+  <path d="M185 40L190 30L195 40Z" fill="#00AA77"/>
+
+  <!-- Water -->
+  <rect y="100" width="200" height="50" fill="#0066CC"/>
+
+  <!-- Water ripples and reflections -->
+  <ellipse cx="100" cy="105" rx="40" ry="5" fill="#99DDFF" opacity="0.3"/>
+  <path d="M60 110C80 108 100 112 120 108C140 104 160 110 180 106" stroke="#99DDFF" stroke-width="1.5" opacity="0.4"/>
+  <path d="M40 120C60 118 80 122 100 118C120 114 140 120 160 116C170 114 180 118 190 115" stroke="#99DDFF" stroke-width="1.5" opacity="0.4"/>
+  <path d="M50 130C70 128 90 132 110 128C130 124 150 130 170 126" stroke="#99DDFF" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Person on cliff (about to jump) -->
+  <circle cx="45" cy="60" r="5" fill="#2b2b2a"/>
+  <path d="M45 65V78" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M41 70L49 70" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M45 78L42 88" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M45 78L48 88" stroke="#2b2b2a" stroke-width="2.5"/>
+
+  <!-- Diver in mid-air -->
+  <circle cx="100" cy="55" r="5" fill="#f15824"/>
+  <path d="M100 60L100 75" stroke="#f15824" stroke-width="2.5"/>
+  <!-- Arms up -->
+  <path d="M95 65L90 58" stroke="#f15824" stroke-width="2"/>
+  <path d="M105 65L110 58" stroke="#f15824" stroke-width="2"/>
+  <!-- Legs together -->
+  <path d="M100 75L98 88" stroke="#f15824" stroke-width="2.5"/>
+  <path d="M100 75L102 88" stroke="#f15824" stroke-width="2.5"/>
+
+  <!-- Splash effect -->
+  <path d="M95 100C92 95 100 90 100 90C100 90 108 95 105 100" stroke="#99DDFF" stroke-width="2" fill="none"/>
+  <circle cx="88" cy="98" r="2" fill="#99DDFF"/>
+  <circle cx="112" cy="97" r="2" fill="#99DDFF"/>
+  <circle cx="100" cy="95" r="1.5" fill="#99DDFF"/>
+
+  <!-- Person in water (swam away from jump zone) -->
+  <circle cx="140" cy="108" r="4" fill="#2b2b2a"/>
+  <path d="M136 112L144 112" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Person watching from other cliff -->
+  <circle cx="165" cy="68" r="4" fill="#2b2b2a"/>
+  <path d="M165 72V82" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M162 76L168 76" stroke="#2b2b2a" stroke-width="1.5"/>
+
+  <!-- Sun -->
+  <circle cx="180" cy="20" r="12" fill="#FFAA00"/>
+
+  <!-- Birds -->
+  <path d="M70 45C72 43 74 45 76 43" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M120 40C122 38 124 40 126 38" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

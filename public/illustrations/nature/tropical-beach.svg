@@ -1,0 +1,67 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky gradient -->
+  <rect x="0" y="0" width="200" height="70" fill="#99DDFF"/>
+
+  <!-- Sun -->
+  <circle cx="160" cy="35" r="18" fill="#FFAA00"/>
+  <circle cx="160" cy="35" r="24" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Clouds -->
+  <ellipse cx="50" cy="25" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="65" cy="23" rx="15" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="120" cy="30" rx="18" ry="9" fill="#FFFFFF"/>
+
+  <!-- Ocean -->
+  <rect x="0" y="70" width="200" height="40" fill="#33CCCC"/>
+  <path d="M0 80C10 78 20 82 30 80C40 78 50 82 60 80C70 78 80 82 90 80C100 78 110 82 120 80C130 78 140 82 150 80C160 78 170 82 180 80C190 78 200 82 200 80" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  <path d="M0 90C15 88 30 92 45 90C60 88 75 92 90 90C105 88 120 92 135 90C150 88 165 92 180 90C195 88 200 90 200 90" stroke="#FFFFFF" stroke-width="2" opacity="0.4"/>
+
+  <!-- Beach -->
+  <path d="M0 100C40 95 80 105 120 100C160 95 200 102 200 100V150H0z" fill="#FFCC77"/>
+
+  <!-- Palm tree 1 -->
+  <rect x="28" y="70" width="6" height="50" fill="#8B4513"/>
+  <!-- Leaves -->
+  <path d="M31 70C20 60 10 55 5 60" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M31 70C25 55 25 45 30 40" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M31 70C40 55 50 50 55 55" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M31 70C45 65 55 65 60 70" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M31 70C15 65 5 70 0 75" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <!-- Coconuts -->
+  <circle cx="30" cy="72" r="3" fill="#8B4513"/>
+  <circle cx="35" cy="74" r="2.5" fill="#8B4513"/>
+
+  <!-- Palm tree 2 (smaller, background) -->
+  <rect x="170" y="85" width="4" height="35" fill="#8B4513"/>
+  <path d="M172 85C165 78 160 75 158 78" stroke="#008866" stroke-width="3" stroke-linecap="round"/>
+  <path d="M172 85C175 75 180 72 185 75" stroke="#008866" stroke-width="3" stroke-linecap="round"/>
+  <path d="M172 85C180 80 188 82 192 85" stroke="#008866" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Beach items -->
+  <!-- Umbrella -->
+  <path d="M100 105L100 130" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M85 105C85 95 100 90 100 90C100 90 115 95 115 105" fill="#FF0066"/>
+  <path d="M85 105C90 103 95 103 100 105C105 103 110 103 115 105" stroke="#CC0055" stroke-width="1"/>
+
+  <!-- Beach towel -->
+  <rect x="105" y="115" width="25" height="15" rx="1" fill="#f15824"/>
+  <path d="M108 118H127" stroke="#FFAA00" stroke-width="2"/>
+  <path d="M108 125H127" stroke="#FFAA00" stroke-width="2"/>
+
+  <!-- Beach ball -->
+  <circle cx="140" cy="120" r="6" fill="#FFAA00"/>
+  <path d="M134 120C137 117 143 117 146 120" stroke="#FF0066" stroke-width="2"/>
+  <path d="M134 120C137 123 143 123 146 120" stroke="#00AA77" stroke-width="2"/>
+
+  <!-- Shells -->
+  <ellipse cx="60" cy="130" rx="3" ry="2" fill="#F0EDDE"/>
+  <ellipse cx="150" cy="135" rx="2" ry="1.5" fill="#F0EDDE"/>
+
+  <!-- Footprints -->
+  <ellipse cx="80" cy="125" rx="2" ry="3" fill="#CC9955"/>
+  <ellipse cx="85" cy="128" rx="2" ry="3" fill="#CC9955"/>
+  <ellipse cx="90" cy="125" rx="2" ry="3" fill="#CC9955"/>
+
+  <!-- Waves on shore -->
+  <path d="M0 110C20 108 40 112 60 110C80 108 100 112 120 110C140 108 160 112 180 110C200 108 200 110 200 110" stroke="#33CCCC" stroke-width="3" opacity="0.6"/>
+</svg>

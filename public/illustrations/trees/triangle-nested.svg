@@ -1,0 +1,13 @@
+<svg width="100" height="120" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Trunk -->
+  <rect x="45" y="95" width="10" height="25" fill="#2b2b2a"/>
+
+  <!-- Outer green triangle -->
+  <polygon points="50,5 95,95 5,95" fill="#00AA77"/>
+
+  <!-- Inner cutout triangle (lighter/background color to create cutout effect) -->
+  <polygon points="50,30 75,75 25,75" fill="#FFFFFF" opacity="0.95"/>
+
+  <!-- Inner green triangle to create nested effect -->
+  <polygon points="50,40 68,70 32,70" fill="#00AA77"/>
+</svg>

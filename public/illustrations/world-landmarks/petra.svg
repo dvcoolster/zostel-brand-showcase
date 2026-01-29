@@ -1,0 +1,48 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="60" fill="#99DDFF"/>
+
+  <!-- Canyon walls -->
+  <path d="M0 0V150H30L40 60L50 80L55 50L60 70L70 40L75 60L80 50V150H0z" fill="#CC8866"/>
+  <path d="M200 0V150H170L160 60L150 80L145 50L140 70L130 40L125 60L120 50V150H200z" fill="#CC8866"/>
+
+  <!-- Darker inner canyon -->
+  <path d="M30 60L40 80L50 100L55 70L60 90L70 60L75 80L80 50V150H30z" fill="#AA6644" opacity="0.5"/>
+  <path d="M170 60L160 80L150 100L145 70L140 90L130 60L125 80L120 50V150H170z" fill="#AA6644" opacity="0.5"/>
+
+  <!-- Treasury building -->
+  <rect x="70" y="60" width="60" height="80" fill="#DDAA88"/>
+
+  <!-- Top pediment -->
+  <path d="M65 60L100 30L135 60" fill="#CC9977"/>
+
+  <!-- Top circular element (tholos) -->
+  <circle cx="100" cy="45" r="10" fill="#CC9977"/>
+  <path d="M90 45L100 35L110 45" fill="#DDAA88"/>
+
+  <!-- Columns -->
+  <rect x="75" y="60" width="8" height="50" fill="#CCAA88"/>
+  <rect x="88" y="60" width="8" height="50" fill="#CCAA88"/>
+  <rect x="104" y="60" width="8" height="50" fill="#CCAA88"/>
+  <rect x="117" y="60" width="8" height="50" fill="#CCAA88"/>
+
+  <!-- Column capitals -->
+  <rect x="73" y="58" width="12" height="4" fill="#BB9977"/>
+  <rect x="86" y="58" width="12" height="4" fill="#BB9977"/>
+  <rect x="102" y="58" width="12" height="4" fill="#BB9977"/>
+  <rect x="115" y="58" width="12" height="4" fill="#BB9977"/>
+
+  <!-- Door -->
+  <rect x="90" y="100" width="20" height="40" fill="#5A5A5A"/>
+
+  <!-- Decorative urns -->
+  <ellipse cx="80" cy="55" rx="4" ry="3" fill="#BB9977"/>
+  <ellipse cx="120" cy="55" rx="4" ry="3" fill="#BB9977"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#CC9966"/>
+
+  <!-- Camel -->
+  <ellipse cx="45" cy="135" rx="8" ry="5" fill="#AA8855"/>
+  <circle cx="52" cy="130" r="4" fill="#AA8855"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Buildings background -->
+  <rect x="0" y="40" width="30" height="60" fill="#FFCC77"/>
+  <rect x="35" y="30" width="40" height="70" fill="#f15824" opacity="0.3"/>
+  <rect x="80" y="45" width="35" height="55" fill="#FFCC77"/>
+  <rect x="120" y="35" width="40" height="65" fill="#00AA77" opacity="0.3"/>
+  <rect x="165" y="50" width="35" height="50" fill="#FFCC77"/>
+
+  <!-- Ground -->
+  <rect y="100" width="200" height="50" fill="#5A5A5A" opacity="0.2"/>
+
+  <!-- Market stalls -->
+  <!-- Stall 1 - Fruits -->
+  <rect x="15" y="105" width="40" height="25" fill="#f15824"/>
+  <path d="M10 105L35 90L60 105" fill="#f15824"/>
+  <circle cx="25" cy="115" r="4" fill="#FFAA00"/>
+  <circle cx="35" cy="117" r="3" fill="#FF0066"/>
+  <circle cx="45" cy="115" r="4" fill="#00AA77"/>
+
+  <!-- Stall 2 - Textiles -->
+  <rect x="80" y="105" width="40" height="25" fill="#FF0066"/>
+  <path d="M75 105L100 90L125 105" fill="#FF0066"/>
+  <rect x="85" y="108" width="10" height="15" fill="#9955CC"/>
+  <rect x="98" y="108" width="10" height="15" fill="#0066CC"/>
+  <rect x="85" y="115" width="25" height="8" fill="#FFAA00" opacity="0.5"/>
+
+  <!-- Stall 3 - Spices -->
+  <rect x="145" y="105" width="40" height="25" fill="#FFAA00"/>
+  <path d="M140 105L165 90L190 105" fill="#FFAA00"/>
+  <circle cx="155" cy="118" r="5" fill="#f15824"/>
+  <circle cx="168" cy="118" r="5" fill="#00AA77"/>
+  <circle cx="180" cy="118" r="5" fill="#5A5A5A"/>
+
+  <!-- People shopping -->
+  <circle cx="65" cy="115" r="4" fill="#2b2b2a"/>
+  <path d="M65 119V130" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M62 123L68 123" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="130" cy="118" r="4" fill="#2b2b2a"/>
+  <path d="M130 122V133" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M127 126L133 126" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Hanging decorations -->
+  <path d="M50 95C55 93 60 95 65 93" stroke="#FF0066" stroke-width="2"/>
+  <path d="M115 93C120 91 125 93 130 91" stroke="#FFAA00" stroke-width="2"/>
+
+  <!-- Lanterns -->
+  <circle cx="55" cy="97" r="3" fill="#f15824"/>
+  <circle cx="120" cy="95" r="3" fill="#f15824"/>
+</svg>

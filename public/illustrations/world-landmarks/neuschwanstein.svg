@@ -1,0 +1,49 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="30" rx="25" ry="12" fill="#FFFFFF"/>
+
+  <!-- Mountain backdrop -->
+  <path d="M0 100L40 40L80 70L120 30L160 60L200 40V150H0z" fill="#6688CC" opacity="0.4"/>
+
+  <!-- Castle hill -->
+  <path d="M40 140L80 80l80 0 40 60z" fill="#00AA77"/>
+
+  <!-- Main castle structure -->
+  <rect x="70" y="60" width="60" height="60" fill="#F0EDDE"/>
+
+  <!-- Main tower (tall) -->
+  <rect x="85" y="30" width="30" height="50" fill="#F0EDDE"/>
+  <path d="M85 30L100 15L115 30" fill="#5A5A5A"/>
+
+  <!-- Side towers -->
+  <rect x="60" y="50" width="15" height="40" fill="#F0EDDE"/>
+  <path d="M60 50L67.5 40L75 50" fill="#5A5A5A"/>
+
+  <rect x="125" y="50" width="15" height="40" fill="#F0EDDE"/>
+  <path d="M125 50L132.5 40L140 50" fill="#5A5A5A"/>
+
+  <!-- Windows -->
+  <rect x="90" y="40" width="6" height="8" fill="#5A5A5A"/>
+  <rect x="104" y="40" width="6" height="8" fill="#5A5A5A"/>
+  <rect x="80" y="70" width="8" height="10" fill="#5A5A5A"/>
+  <rect x="96" y="70" width="8" height="10" fill="#5A5A5A"/>
+  <rect x="112" y="70" width="8" height="10" fill="#5A5A5A"/>
+
+  <!-- Gate -->
+  <path d="M95 120V100C95 95 100 90 105 90C110 90 115 95 115 100V120" fill="#5A5A5A"/>
+
+  <!-- Flag -->
+  <path d="M100 15V5" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M100 5L108 8L100 11" fill="#f15824"/>
+
+  <!-- Forest below -->
+  <ellipse cx="50" cy="130" rx="15" ry="10" fill="#00AA77"/>
+  <ellipse cx="150" cy="130" rx="15" ry="10" fill="#00AA77"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#00AA77"/>
+</svg>

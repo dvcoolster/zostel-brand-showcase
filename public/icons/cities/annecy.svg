@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Palais de l'Isle (island prison) -->
+  <path d="M8 10L12 6L16 10L12 14L8 10Z" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Tower -->
+  <rect x="10" y="4" width="4" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Canal/water -->
+  <path d="M4 16C6 15 8 16 10 15C12 14 14 15 16 14C18 13 20 14 22 13" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 18C4 17 6 18 8 17C10 16 12 17 14 16C16 15 18 16 20 15C21 14.5 22 15 22 15" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Mountains behind -->
+  <path d="M2 12L4 8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 8L22 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

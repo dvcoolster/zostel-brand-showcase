@@ -1,0 +1,74 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky with sunrise -->
+  <rect x="0" y="0" width="200" height="70" fill="#FFCC77"/>
+  <rect x="0" y="0" width="200" height="35" fill="#f15824" opacity="0.3"/>
+
+  <!-- Sun behind temple -->
+  <circle cx="100" cy="50" r="25" fill="#FFAA00"/>
+  <circle cx="100" cy="50" r="35" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Reflection pool -->
+  <rect x="20" y="100" width="160" height="50" fill="#FFCC77" opacity="0.5"/>
+  <rect x="20" y="100" width="160" height="50" fill="#5A5A5A" opacity="0.2"/>
+
+  <!-- Temple base -->
+  <rect x="30" y="75" width="140" height="25" fill="#8B8B8B"/>
+
+  <!-- Main central tower -->
+  <path d="M90 75V35L100 15L110 35V75" fill="#8B8B8B"/>
+  <path d="M85 45L100 15L115 45" fill="#6B6B6A"/>
+  <!-- Tower details -->
+  <path d="M95 35L100 25L105 35" fill="#5A5A5A"/>
+  <path d="M92 45L100 35L108 45" fill="#5A5A5A"/>
+  <path d="M90 55L100 45L110 55" fill="#5A5A5A"/>
+
+  <!-- Left tower -->
+  <path d="M50 75V50L60 35L70 50V75" fill="#8B8B8B"/>
+  <path d="M55 55L60 45L65 55" fill="#5A5A5A"/>
+  <path d="M52 65L60 55L68 65" fill="#5A5A5A"/>
+
+  <!-- Right tower -->
+  <path d="M130 75V50L140 35L150 50V75" fill="#8B8B8B"/>
+  <path d="M135 55L140 45L145 55" fill="#5A5A5A"/>
+  <path d="M132 65L140 55L148 65" fill="#5A5A5A"/>
+
+  <!-- Far left tower (smaller) -->
+  <path d="M35 75V60L42 50L49 60V75" fill="#8B8B8B"/>
+
+  <!-- Far right tower (smaller) -->
+  <path d="M151 75V60L158 50L165 60V75" fill="#8B8B8B"/>
+
+  <!-- Gallery/colonnade -->
+  <rect x="35" y="70" width="130" height="5" fill="#6B6B6A"/>
+  <path d="M40 75V70" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M55 75V70" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M70 75V70" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M130 75V70" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M145 75V70" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M160 75V70" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Entry causeway -->
+  <rect x="85" y="100" width="30" height="8" fill="#8B8B8B"/>
+
+  <!-- Reflection (inverted, faded) -->
+  <path d="M90 108V130L100 145L110 130V108" fill="#8B8B8B" opacity="0.3"/>
+  <path d="M50 108V125L60 135L70 125V108" fill="#8B8B8B" opacity="0.2"/>
+  <path d="M130 108V125L140 135L150 125V108" fill="#8B8B8B" opacity="0.2"/>
+
+  <!-- Lotus flowers in pool -->
+  <circle cx="45" cy="115" r="4" fill="#FF99AA"/>
+  <circle cx="155" cy="120" r="4" fill="#FF99AA"/>
+  <circle cx="65" cy="125" r="3" fill="#FF99AA"/>
+
+  <!-- Lily pads -->
+  <ellipse cx="50" cy="130" rx="5" ry="2" fill="#00AA77" opacity="0.6"/>
+  <ellipse cx="145" cy="128" rx="5" ry="2" fill="#00AA77" opacity="0.6"/>
+
+  <!-- Ground -->
+  <rect x="0" y="100" width="20" height="50" fill="#88DD44"/>
+  <rect x="180" y="100" width="20" height="50" fill="#88DD44"/>
+
+  <!-- Trees silhouette -->
+  <ellipse cx="10" cy="90" rx="15" ry="12" fill="#00AA77"/>
+  <ellipse cx="190" cy="90" rx="15" ry="12" fill="#00AA77"/>
+</svg>

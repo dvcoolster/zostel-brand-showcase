@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Art Deco building -->
+  <rect x="8" y="6" width="8" height="14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Art deco top -->
+  <path d="M8 6L12 3L16 6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Horizontal bands -->
+  <path d="M8 10H16" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M8 14H16" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Windows -->
+  <rect x="10" y="7" width="4" height="2" stroke="#2b2b2a" stroke-width="1"/>
+  <rect x="10" y="11" width="4" height="2" stroke="#2b2b2a" stroke-width="1"/>
+  <!-- Palm trees -->
+  <path d="M4 14V20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M4 14C2 12 2 11 2 11" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M4 14C6 12 6 11 6 11" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

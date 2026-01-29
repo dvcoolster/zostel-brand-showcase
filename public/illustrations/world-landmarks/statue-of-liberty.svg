@@ -1,0 +1,39 @@
+<svg width="120" height="200" viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Water base -->
+  <rect x="0" y="180" width="120" height="20" fill="#99DDFF"/>
+  <path d="M0,185 Q15,182 30,185 T60,185 T90,185 T120,185" stroke="#33CCCC" stroke-width="2" fill="none"/>
+
+  <!-- Pedestal -->
+  <rect x="35" y="145" width="50" height="35" fill="#5A5A5A"/>
+  <rect x="40" y="135" width="40" height="15" fill="#5A5A5A"/>
+  <rect x="30" y="175" width="60" height="8" fill="#2b2b2a"/>
+
+  <!-- Robe/body -->
+  <path d="M45,135 L40,100 L50,70 L60,135 Z" fill="#00AA77"/>
+  <path d="M60,135 L70,70 L80,100 L75,135 Z" fill="#00AA77"/>
+  <path d="M50,70 L60,50 L70,70 Z" fill="#00AA77"/>
+
+  <!-- Face -->
+  <ellipse cx="60" cy="42" rx="10" ry="12" fill="#F0EDDE"/>
+
+  <!-- Crown -->
+  <path d="M50,35 L52,20 L55,32 L58,15 L60,30 L62,15 L65,32 L68,20 L70,35 Z" fill="#FFAA00"/>
+
+  <!-- Torch arm (raised) -->
+  <path d="M70,70 L85,40 L90,45 L75,75 Z" fill="#00AA77"/>
+
+  <!-- Torch -->
+  <rect x="82" y="25" width="8" height="18" fill="#5A5A5A"/>
+  <path d="M80,25 L86,10 L92,25 Z" fill="#f15824"/>
+  <ellipse cx="86" cy="12" rx="6" ry="8" fill="#FFAA00" opacity="0.7"/>
+
+  <!-- Tablet arm -->
+  <path d="M50,70 L35,90 L40,95 L55,78 Z" fill="#00AA77"/>
+
+  <!-- Tablet -->
+  <rect x="30" y="85" width="15" height="20" fill="#F0EDDE" transform="rotate(-15 37 95)"/>
+
+  <!-- Robe folds -->
+  <line x1="55" y1="80" x2="50" y2="135" stroke="#008866" stroke-width="2"/>
+  <line x1="65" y1="80" x2="70" y2="135" stroke="#008866" stroke-width="2"/>
+</svg>

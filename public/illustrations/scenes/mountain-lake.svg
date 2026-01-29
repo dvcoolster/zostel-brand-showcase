@@ -1,0 +1,42 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="70" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="55" cy="22" rx="15" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="30" rx="25" ry="12" fill="#FFFFFF"/>
+  <ellipse cx="170" cy="28" rx="15" ry="8" fill="#FFFFFF"/>
+
+  <!-- Background mountains -->
+  <path d="M0,80 L30,45 L60,75 L90,40 L120,70 L150,35 L180,65 L200,50 L200,80 Z" fill="#6688CC" opacity="0.5"/>
+
+  <!-- Main mountains -->
+  <path d="M0,100 L40,50 L80,90 Z" fill="#5A5A5A"/>
+  <path d="M60,100 L100,40 L140,100 Z" fill="#2b2b2a"/>
+  <path d="M120,100 L160,55 L200,100 Z" fill="#5A5A5A"/>
+
+  <!-- Snow caps -->
+  <path d="M30,60 L40,50 L50,60 Q45,58 40,60 Q35,58 30,60 Z" fill="#FFFFFF"/>
+  <path d="M85,55 L100,40 L115,55 Q108,52 100,55 Q92,52 85,55 Z" fill="#FFFFFF"/>
+  <path d="M150,65 L160,55 L170,65 Q165,63 160,65 Q155,63 150,65 Z" fill="#FFFFFF"/>
+
+  <!-- Lake -->
+  <ellipse cx="100" cy="120" rx="80" ry="25" fill="#33CCCC"/>
+
+  <!-- Lake reflection -->
+  <path d="M60,115 L100,95 L140,115 Z" fill="#2b2b2a" opacity="0.2"/>
+
+  <!-- Pine trees -->
+  <path d="M15,100 L20,75 L25,100 Z" fill="#00AA77"/>
+  <rect x="18" y="100" width="4" height="10" fill="#5A5A5A"/>
+
+  <path d="M175,95 L180,70 L185,95 Z" fill="#00AA77"/>
+  <rect x="178" y="95" width="4" height="10" fill="#5A5A5A"/>
+
+  <path d="M185,100 L190,80 L195,100 Z" fill="#00AA77"/>
+  <rect x="188" y="100" width="4" height="8" fill="#5A5A5A"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#00AA77"/>
+</svg>

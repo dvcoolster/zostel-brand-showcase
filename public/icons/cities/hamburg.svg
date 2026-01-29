@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Elbphilharmonie -->
+  <rect x="4" y="12" width="16" height="8" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Wave roof -->
+  <path d="M4 12C6 10 8 12 10 10C12 8 14 10 16 8C18 6 20 8 20 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Windows pattern -->
+  <path d="M6 14H18" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M6 16H18" stroke="#2b2b2a" stroke-width="1.5"/>
+  <path d="M6 18H18" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

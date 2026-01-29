@@ -1,0 +1,40 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Sun -->
+  <circle cx="160" cy="30" r="15" fill="#FFAA00"/>
+
+  <!-- Mountains background -->
+  <path d="M0 100L40 40l40 50 40-30 40 40 40-20v70H0z" fill="#6688CC" opacity="0.5"/>
+
+  <!-- Mountains foreground -->
+  <path d="M0 130L50 50l50 60 50-40 50 50v30H0z" fill="#5A5A5A"/>
+
+  <!-- Snow caps -->
+  <path d="M40 60l10-10 10 10" fill="#FFFFFF"/>
+  <path d="M140 75l10-15 10 15" fill="#FFFFFF"/>
+
+  <!-- Trail -->
+  <path d="M20 140c20-10 40-5 60-15s40-5 60-10 40 0 50-5" stroke="#8B4513" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 5"/>
+
+  <!-- Trekker 1 -->
+  <circle cx="60" cy="115" r="5" fill="#f15824"/>
+  <rect x="57" y="120" width="6" height="12" fill="#2b2b2a"/>
+  <path d="M55 125l-5 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M65 125l5 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <rect x="58" y="118" width="8" height="10" rx="1" fill="#00AA77"/>
+
+  <!-- Trekker 2 -->
+  <circle cx="100" cy="108" r="5" fill="#FFAA00"/>
+  <rect x="97" y="113" width="6" height="12" fill="#2b2b2a"/>
+  <rect x="98" y="111" width="8" height="10" rx="1" fill="#FF0066"/>
+
+  <!-- Trees -->
+  <path d="M15 140l5-15 5 15" fill="#00AA77"/>
+  <path d="M175 135l5-12 5 12" fill="#00AA77"/>
+  <path d="M185 140l4-10 4 10" fill="#00AA77"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#88DD44"/>
+</svg>

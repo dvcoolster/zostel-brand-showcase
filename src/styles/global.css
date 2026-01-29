@@ -1,0 +1,285 @@
+@import "tailwindcss";
+
+/**
+ * ZOSTEL BRAND DESIGN SYSTEM
+ * Complete CSS Custom Properties & Utilities
+ */
+
+/* ========================================
+   THEME CONFIGURATION (Tailwind v4)
+   ======================================== */
+
+@theme {
+  /* Primary Brand Colors */
+  --color-zostel-orange: #f15824;
+  --color-zostel-grey: #2b2b2a;
+  --color-zostel-white: #FFFFFF;
+  --color-zostel-beige: #F0EDDE;
+
+  /* Secondary Colors - Sunny Days */
+  --color-sunny-1: #FFAA00;
+  --color-sunny-2: #FF5500;
+  --color-sunny-3: #FFF000;
+
+  /* Secondary Colors - Waters */
+  --color-water-1: #99DDFF;
+  --color-water-2: #33CCCC;
+  --color-water-3: #0066CC;
+
+  /* Secondary Colors - Fields */
+  --color-field-1: #CCFF00;
+  --color-field-2: #00AA77;
+  --color-field-3: #99DD00;
+
+  /* Secondary Colors - Flowers */
+  --color-flower-1: #FF0066;
+  --color-flower-2: #FFCC77;
+  --color-flower-3: #FF1199;
+
+  /* Secondary Colors - Valleys */
+  --color-valley-1: #9955CC;
+  --color-valley-2: #6688CC;
+  --color-valley-3: #FF99CC;
+
+  /* Corporate Colors */
+  --color-corporate-orange: #FF3311;
+  --color-corporate-grey: #9999AA;
+  --color-charcoal: #333333;
+
+  /* Font Families */
+  --font-futura: 'Futura', 'Century Gothic', 'Verdana', sans-serif;
+  --font-gotham: 'Gotham Narrow', 'Verdana', sans-serif;
+  --font-mrs-eaves: 'Mrs Eaves', 'Georgia', serif;
+
+  /* Animation Durations */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 1000ms;
+}
+
+/* ========================================
+   BASE STYLES
+   ======================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-futura);
+  background-color: var(--color-zostel-white);
+  color: var(--color-zostel-grey);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========================================
+   TYPOGRAPHY UTILITIES
+   ======================================== */
+
+.font-futura { font-family: var(--font-futura); }
+.font-gotham { font-family: var(--font-gotham); }
+.font-mrs-eaves { font-family: var(--font-mrs-eaves); }
+
+/* Wordmark Style - Spaced Letters */
+.tracking-wordmark {
+  letter-spacing: 0.3em;
+}
+
+/* ========================================
+   BRAND COMPONENTS
+   ======================================== */
+
+/* Tagline Band */
+.zostel-band {
+  background-color: var(--color-zostel-grey);
+  color: var(--color-zostel-white);
+  font-family: var(--font-futura);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1rem;
+}
+
+/* Theme Line Stack */
+.zostel-theme-stack {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-futura);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.zostel-theme-stack span:nth-child(1) { opacity: 1; }
+.zostel-theme-stack span:nth-child(2) { opacity: 0.7; }
+.zostel-theme-stack span:nth-child(3) { opacity: 0.85; }
+.zostel-theme-stack span:nth-child(4) { opacity: 0.6; }
+
+/* Icon Circle */
+.zostel-icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+}
+
+/* ========================================
+   ANIMATION KEYFRAMES
+   ======================================== */
+
+@keyframes zostel-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+}
+
+@keyframes zostel-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes zostel-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes zostel-fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zostel-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zostel-slide-in-right {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes zostel-draw {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes zostel-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Animation Utility Classes */
+.animate-zostel-pulse {
+  animation: zostel-pulse 2s ease-in-out infinite;
+}
+
+.animate-zostel-float {
+  animation: zostel-float 3s ease-in-out infinite;
+}
+
+.animate-zostel-rotate {
+  animation: zostel-rotate 8s linear infinite;
+}
+
+.animate-zostel-fade-up {
+  animation: zostel-fade-up 0.6s ease-out forwards;
+}
+
+.animate-zostel-fade-in {
+  animation: zostel-fade-in 0.5s ease-out forwards;
+}
+
+/* Stagger Animation Delays */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+
+/* ========================================
+   PATTERN BACKGROUNDS
+   ======================================== */
+
+.pattern-gond {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0C13.4 0 0 13.4 0 30s13.4 30 30 30 30-13.4 30-30S46.6 0 30 0zm0 55C16.2 55 5 43.8 5 30S16.2 5 30 5s25 11.2 25 25-11.2 25-25 25z' fill='%23f15824' fill-opacity='0.1'/%3E%3C/svg%3E");
+}
+
+.pattern-geometric {
+  background-image:
+    linear-gradient(45deg, rgba(241, 88, 36, 0.03) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(241, 88, 36, 0.03) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(241, 88, 36, 0.03) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(241, 88, 36, 0.03) 75%);
+  background-size: 20px 20px;
+}
+
+/* ========================================
+   INTERACTIVE STATES
+   ======================================== */
+
+.zostel-hover-lift {
+  transition: transform var(--duration-normal) ease, box-shadow var(--duration-normal) ease;
+}
+
+.zostel-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(43, 43, 42, 0.15);
+}
+
+.zostel-hover-glow:hover {
+  box-shadow: 0 0 20px rgba(241, 88, 36, 0.3);
+}
+
+/* ========================================
+   SCROLLBAR STYLING
+   ======================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-zostel-beige);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-zostel-grey);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-zostel-orange);
+}
+
+/* ========================================
+   SELECTION STYLING
+   ======================================== */
+
+::selection {
+  background-color: var(--color-zostel-orange);
+  color: var(--color-zostel-white);
+}
+
+/* ========================================
+   GRADIENT UTILITIES
+   ======================================== */
+
+.gradient-sunset {
+  background: linear-gradient(135deg, var(--color-sunny-1), var(--color-zostel-orange), var(--color-flower-1));
+}
+
+.gradient-ocean {
+  background: linear-gradient(135deg, var(--color-water-1), var(--color-water-2), var(--color-water-3));
+}
+
+.gradient-forest {
+  background: linear-gradient(135deg, var(--color-field-1), var(--color-field-2), var(--color-field-3));
+}
+
+.gradient-brand {
+  background: linear-gradient(135deg, var(--color-zostel-orange), var(--color-flower-1));
+}

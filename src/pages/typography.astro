@@ -1,0 +1,286 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Typography | Zostel Brand System">
+  <section class="py-20 bg-zostel-beige/30">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Typography</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+          Futura - a geometric sans-serif representing efficiency, forwardness,
+          and modern design from the Bauhaus movement.
+        </p>
+      </div>
+
+      <!-- Primary Typeface -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Primary Typeface: Futura</h2>
+
+        <div class="space-y-6">
+          <!-- Alphabet Display -->
+          <div class="bg-zostel-beige/30 rounded-xl p-6">
+            <p class="text-3xl text-zostel-grey tracking-wide mb-4">
+              ABCDEFGHIJKLMNOPQRSTUVWXYZ
+            </p>
+            <p class="text-3xl text-zostel-grey tracking-wide mb-4">
+              abcdefghijklmnopqrstuvwxyz
+            </p>
+            <p class="text-3xl text-zostel-grey tracking-wide">
+              0123456789 !@#$%^&*()
+            </p>
+          </div>
+
+          <!-- Font Weights -->
+          <div class="grid md:grid-cols-2 gap-8 mt-8">
+            <div class="space-y-4">
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Light (300)</span>
+                <div class="text-5xl font-light text-zostel-grey">Zostel</div>
+              </div>
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Regular (400)</span>
+                <div class="text-5xl font-normal text-zostel-grey">Zostel</div>
+              </div>
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Medium (500)</span>
+                <div class="text-5xl font-medium text-zostel-grey">Zostel</div>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Bold (700)</span>
+                <div class="text-5xl font-bold text-zostel-grey">Zostel</div>
+              </div>
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Heavy (800)</span>
+                <div class="text-5xl font-extrabold text-zostel-grey">Zostel</div>
+              </div>
+              <div>
+                <span class="text-sm text-zostel-grey/60 block mb-1">Black (900)</span>
+                <div class="text-5xl font-black text-zostel-orange">Zostel</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wordmark Style -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Wordmark Style</h2>
+
+        <div class="bg-zostel-grey rounded-xl p-8 mb-6">
+          <p class="tracking-wordmark text-white text-4xl text-center font-medium">
+            Z O S T E L
+          </p>
+        </div>
+
+        <p class="text-zostel-grey/70 mb-4">
+          The Zostel wordmark uses wide letter-spacing (0.3em) to create
+          a distinctive, modern appearance that complements the logo symbol.
+        </p>
+
+        <div class="bg-zostel-beige/30 rounded-lg p-4">
+          <code class="text-sm text-zostel-grey">
+            letter-spacing: 0.3em;<br/>
+            font-weight: 500; (medium)
+          </code>
+        </div>
+      </div>
+
+      <!-- Tagline Typography -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Tagline Typography</h2>
+
+        <div class="bg-zostel-grey p-4 mb-6">
+          <p class="tracking-tagline text-white text-2xl text-center font-bold">
+            LIVE IT. NOW.
+          </p>
+        </div>
+
+        <p class="text-zostel-grey/70 mb-4">
+          The tagline uses extra-wide letter-spacing (0.5em) and bold weight
+          for maximum impact. Always displayed on the steel grey band.
+        </p>
+
+        <div class="bg-zostel-beige/30 rounded-lg p-4">
+          <code class="text-sm text-zostel-grey">
+            letter-spacing: 0.5em;<br/>
+            font-weight: 700; (bold)<br/>
+            text-transform: uppercase;
+          </code>
+        </div>
+      </div>
+
+      <!-- Type Scale -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Type Scale</h2>
+
+        <div class="space-y-6">
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">Display</span>
+            <span class="text-6xl font-bold text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">60px / Bold</span>
+          </div>
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">H1</span>
+            <span class="text-5xl font-bold text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">48px / Bold</span>
+          </div>
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">H2</span>
+            <span class="text-4xl font-bold text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">36px / Bold</span>
+          </div>
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">H3</span>
+            <span class="text-3xl font-bold text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">30px / Bold</span>
+          </div>
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">H4</span>
+            <span class="text-2xl font-bold text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">24px / Bold</span>
+          </div>
+          <div class="flex items-baseline gap-4 border-b border-zostel-beige pb-4">
+            <span class="text-sm text-zostel-grey/60 w-20">Body</span>
+            <span class="text-lg text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">18px / Regular</span>
+          </div>
+          <div class="flex items-baseline gap-4">
+            <span class="text-sm text-zostel-grey/60 w-20">Small</span>
+            <span class="text-sm text-zostel-grey">Aa</span>
+            <span class="text-sm text-zostel-grey/60">14px / Regular</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theme Lines Typography -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Theme Lines Typography</h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-zostel-beige/30 rounded-xl p-6">
+            <div class="space-y-1">
+              <p class="text-3xl font-extrabold text-zostel-orange">RUN</p>
+              <p class="text-3xl font-extrabold text-zostel-orange/80">CLIMB</p>
+              <p class="text-3xl font-extrabold text-zostel-orange/60">CHASE</p>
+              <p class="text-3xl font-extrabold text-zostel-orange/40">LAUGH</p>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <p class="text-zostel-grey/70">
+              Communication theme lines use stacked action words with
+              decreasing opacity to create visual hierarchy.
+            </p>
+            <div class="bg-zostel-beige/30 rounded-lg p-4">
+              <code class="text-sm text-zostel-grey">
+                font-weight: 800; (extrabold)<br/>
+                line-height: 1.1;<br/>
+                opacity: 100%, 80%, 60%, 40%
+              </code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fallback Fonts -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Fallback Fonts</h2>
+
+        <p class="text-zostel-grey/70 mb-6">
+          When Futura is unavailable, use these web-safe alternatives:
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="border-2 border-zostel-beige rounded-xl p-6">
+            <h3 class="font-bold text-zostel-grey mb-2">Century Gothic</h3>
+            <p class="text-zostel-grey/70 text-sm mb-4">Primary fallback - closest match to Futura's geometric style.</p>
+            <p style="font-family: 'Century Gothic', sans-serif;" class="text-2xl text-zostel-grey">
+              The quick brown fox
+            </p>
+          </div>
+          <div class="border-2 border-zostel-beige rounded-xl p-6">
+            <h3 class="font-bold text-zostel-grey mb-2">Verdana</h3>
+            <p class="text-zostel-grey/70 text-sm mb-4">Secondary fallback - highly legible across all platforms.</p>
+            <p style="font-family: Verdana, sans-serif;" class="text-2xl text-zostel-grey">
+              The quick brown fox
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Typeface: Gotham Narrow -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Secondary Typeface: Gotham Narrow</h2>
+        <p class="text-zostel-grey/70 mb-4">
+          Used as an alternative for body text. A narrow, modern sans-serif.
+        </p>
+        <div class="bg-zostel-beige/30 rounded-xl p-6">
+          <p class="font-gotham text-2xl text-zostel-grey mb-4">
+            ABCDEFGHIJKLMNOPQRSTUVWXYZ
+          </p>
+          <p class="font-gotham text-2xl text-zostel-grey mb-4">
+            abcdefghijklmnopqrstuvwxyz
+          </p>
+          <p class="font-gotham text-lg text-zostel-grey">
+            The quick brown fox jumps over the lazy dog.
+          </p>
+        </div>
+        <div class="mt-4 bg-zostel-beige/30 rounded-lg p-4">
+          <code class="text-sm text-zostel-grey">
+            font-family: 'Gotham Narrow', 'Verdana', sans-serif;<br/>
+            Usage: Body text alternative
+          </code>
+        </div>
+      </div>
+
+      <!-- Accent Typeface: Mrs Eaves -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+        <h2 class="text-2xl font-bold text-zostel-grey mb-6">Accent Typeface: Mrs Eaves</h2>
+        <p class="text-zostel-grey/70 mb-4">
+          Used for highlights, quotes, and special text. An elegant serif typeface.
+        </p>
+        <div class="bg-zostel-beige/30 rounded-xl p-6">
+          <p class="font-mrs-eaves text-2xl text-zostel-grey mb-4">
+            ABCDEFGHIJKLMNOPQRSTUVWXYZ
+          </p>
+          <p class="font-mrs-eaves text-2xl text-zostel-grey mb-4">
+            abcdefghijklmnopqrstuvwxyz
+          </p>
+          <p class="font-mrs-eaves text-xl text-zostel-grey italic">
+            "The world is a book and those who do not travel read only one page."
+          </p>
+        </div>
+        <div class="mt-4 bg-zostel-beige/30 rounded-lg p-4">
+          <code class="text-sm text-zostel-grey">
+            font-family: 'Mrs Eaves', 'Georgia', serif;<br/>
+            Usage: Highlights and special text
+          </code>
+        </div>
+      </div>
+
+      <!-- Sample Content -->
+      <div class="bg-zostel-grey rounded-2xl p-8 text-white">
+        <h2 class="text-2xl font-bold mb-6">Sample Content</h2>
+
+        <div class="space-y-6">
+          <blockquote class="text-3xl font-light leading-relaxed border-l-4 border-zostel-orange pl-6">
+            "The world is a book and those who do not travel read only one page."
+          </blockquote>
+          <p class="text-white/60 text-sm">— Saint Augustine</p>
+
+          <div class="mt-8 pt-8 border-t border-white/20">
+            <p class="text-lg leading-relaxed">
+              Zostel is India's first and largest chain of backpacker hostels.
+              We believe in creating spaces where travelers can connect, share stories,
+              and build memories that last a lifetime. From the beaches of Goa to the
+              mountains of Manali, every Zostel is a home away from home.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

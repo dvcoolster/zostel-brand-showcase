@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hagia Sophia / Blue Mosque -->
+  <path d="M4 22v-8a8 8 0 0116 0v8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 22h20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="10" r="4" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M4 14v-4l-2 8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 14v-4l2 8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pool waves -->
+  <path d="M2 14C4 13 6 13 8 14C10 15 12 15 14 14C16 13 18 13 20 14C22 15 22 15 22 15" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 18C4 17 6 17 8 18C10 19 12 19 14 18C16 17 18 17 20 18C22 19 22 19 22 19" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Person swimming -->
+  <circle cx="12" cy="8" r="3" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Arms -->
+  <path d="M8 10L6 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 10L18 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

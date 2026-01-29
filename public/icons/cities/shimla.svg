@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Christ Church style building -->
+  <rect x="6" y="10" width="12" height="10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pointed roof -->
+  <path d="M5 10L12 4L19 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Spire -->
+  <path d="M12 4V2" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Windows -->
+  <path d="M9 14V17" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M15 14V17" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Pine trees -->
+  <path d="M2 20L3 16L4 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 20L21 16L22 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

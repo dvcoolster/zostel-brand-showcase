@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Thai longtail boat -->
+  <path d="M3 16L5 18H17L21 14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Boat prow -->
+  <path d="M3 16L2 14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Palm on island -->
+  <path d="M18 8C16 6 16 4 16 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 8C20 6 22 5 22 5" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 8V12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Waves -->
+  <path d="M2 20C4 19 6 19 8 20C10 21 12 21 14 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

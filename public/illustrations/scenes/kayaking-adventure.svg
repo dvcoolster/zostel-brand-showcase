@@ -1,0 +1,49 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="20" ry="10" fill="white"/>
+  <ellipse cx="55" cy="25" rx="15" ry="8" fill="white"/>
+  <ellipse cx="150" cy="35" rx="25" ry="12" fill="white"/>
+  <ellipse cx="170" cy="35" rx="18" ry="9" fill="white"/>
+
+  <!-- Mountains -->
+  <path d="M0 80L40 40L80 70L130 30L180 60L200 50V150H0V80Z" fill="#00AA77"/>
+  <path d="M125 35L130 30L135 35L130 40Z" fill="white"/>
+
+  <!-- Trees on shore -->
+  <path d="M20 95L25 80L30 95Z" fill="#00AA77"/>
+  <path d="M180 90L185 75L190 90Z" fill="#00AA77"/>
+
+  <!-- Water -->
+  <rect y="95" width="200" height="55" fill="#0066CC"/>
+
+  <!-- Water ripples -->
+  <path d="M10 110C30 108 50 112 70 108C90 104 110 112 130 108C150 104 170 110 190 106" stroke="#99DDFF" stroke-width="1.5" opacity="0.5"/>
+  <path d="M0 125C20 123 40 127 60 123C80 119 100 127 120 123C140 119 160 125 180 121C190 119 200 122 200 125" stroke="#99DDFF" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Kayak 1 -->
+  <path d="M60 115L90 110L60 105L55 110Z" fill="#f15824"/>
+  <path d="M58 110L62 108L62 112Z" fill="#FF5500"/>
+  <!-- Paddler -->
+  <circle cx="75" cy="105" r="4" fill="#2b2b2a"/>
+  <path d="M75 109V112" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M68 108L82 102" stroke="#5A5A5A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Kayak 2 -->
+  <path d="M120 130L150 125L120 120L115 125Z" fill="#FFAA00"/>
+  <path d="M118 125L122 123L122 127Z" fill="#FF9900"/>
+  <!-- Paddler -->
+  <circle cx="135" cy="120" r="4" fill="#2b2b2a"/>
+  <path d="M135 124V127" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M128 123L142 117" stroke="#5A5A5A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Splash effects -->
+  <circle cx="65" cy="112" r="2" fill="white" opacity="0.6"/>
+  <circle cx="125" cy="127" r="2" fill="white" opacity="0.6"/>
+
+  <!-- Birds -->
+  <path d="M90 50C92 48 94 50 96 48" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M100 55C102 53 104 55 106 53" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

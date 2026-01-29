@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Picnic basket -->
+  <path d="M6 12H18L20 20H4L6 12Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Handle -->
+  <path d="M8 12C8 8 10 6 12 6C14 6 16 8 16 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Weave pattern -->
+  <path d="M8 14H16" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M7 16H17" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6 18H18" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Blanket corner -->
+  <path d="M2 20L6 16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

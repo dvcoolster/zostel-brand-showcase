@@ -1,0 +1,78 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="25" rx="25" ry="12" fill="white"/>
+  <ellipse cx="60" cy="23" rx="18" ry="10" fill="white"/>
+  <ellipse cx="160" cy="30" rx="20" ry="10" fill="white"/>
+
+  <!-- Ground/festival area -->
+  <rect y="100" width="200" height="50" fill="#00AA77" opacity="0.3"/>
+
+  <!-- Festival tent/stage -->
+  <path d="M60 100L100 60L140 100" fill="#f15824"/>
+  <path d="M65 100L100 65L135 100" fill="#FF5500"/>
+  <rect x="70" y="100" width="60" height="40" fill="#f15824" opacity="0.3"/>
+
+  <!-- Stage -->
+  <rect x="75" y="110" width="50" height="25" fill="#5A5A5A" opacity="0.3"/>
+
+  <!-- Performer on stage -->
+  <circle cx="100" cy="105" r="5" fill="#2b2b2a"/>
+  <path d="M100 110V122" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M95 115L105 115" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Bunting/flags -->
+  <path d="M30 80Q65 70 100 80Q135 90 170 80" stroke="#5A5A5A" stroke-width="1"/>
+  <path d="M40 82L45 90L50 82" fill="#f15824"/>
+  <path d="M60 78L65 86L70 78" fill="#FFAA00"/>
+  <path d="M80 82L85 90L90 82" fill="#00AA77"/>
+  <path d="M100 80L105 88L110 80" fill="#FF0066"/>
+  <path d="M120 82L125 90L130 82" fill="#0066CC"/>
+  <path d="M140 78L145 86L150 82" fill="#f15824"/>
+  <path d="M158 82L163 90L168 82" fill="#FFAA00"/>
+
+  <!-- Crowd -->
+  <circle cx="45" cy="118" r="4" fill="#2b2b2a"/>
+  <path d="M45 122V132" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="55" cy="120" r="4" fill="#2b2b2a"/>
+  <path d="M55 124V134" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="145" cy="118" r="4" fill="#2b2b2a"/>
+  <path d="M145 122V132" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="158" cy="120" r="4" fill="#2b2b2a"/>
+  <path d="M158 124V134" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="35" cy="125" r="3" fill="#2b2b2a"/>
+  <path d="M35 128V138" stroke="#2b2b2a" stroke-width="2"/>
+
+  <circle cx="165" cy="125" r="3" fill="#2b2b2a"/>
+  <path d="M165 128V138" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Food stall left -->
+  <rect x="10" y="105" width="25" height="20" fill="#FFAA00"/>
+  <path d="M5 105L22.5 90L40 105" fill="#FFAA00"/>
+  <!-- Food items -->
+  <circle cx="18" cy="112" r="3" fill="#f15824"/>
+  <circle cx="28" cy="114" r="2" fill="#00AA77"/>
+
+  <!-- Drink stall right -->
+  <rect x="165" y="105" width="25" height="20" fill="#0066CC"/>
+  <path d="M160 105L177.5 90L195 105" fill="#0066CC"/>
+  <rect x="170" y="110" width="5" height="8" fill="#00AA77"/>
+  <rect x="180" y="110" width="5" height="8" fill="#f15824"/>
+
+  <!-- Balloons -->
+  <ellipse cx="25" cy="70" rx="6" ry="8" fill="#FF0066"/>
+  <path d="M25 78V90" stroke="#5A5A5A" stroke-width="1"/>
+  <ellipse cx="32" cy="65" rx="5" ry="7" fill="#FFAA00"/>
+  <path d="M32 72V90" stroke="#5A5A5A" stroke-width="1"/>
+
+  <ellipse cx="175" cy="68" rx="6" ry="8" fill="#00AA77"/>
+  <path d="M175 76V88" stroke="#5A5A5A" stroke-width="1"/>
+  <ellipse cx="182" cy="72" rx="5" ry="7" fill="#9955CC"/>
+  <path d="M182 79V92" stroke="#5A5A5A" stroke-width="1"/>
+</svg>

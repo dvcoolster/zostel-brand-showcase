@@ -1,0 +1,61 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky gradient -->
+  <rect x="0" y="0" width="200" height="150" fill="#FFCC77"/>
+  <rect x="0" y="0" width="200" height="60" fill="#f15824" opacity="0.3"/>
+
+  <!-- Sun -->
+  <circle cx="170" cy="35" r="20" fill="#FFAA00"/>
+  <circle cx="170" cy="35" r="28" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="40" rx="25" ry="12" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="55" cy="38" rx="18" ry="10" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="130" cy="100" rx="30" ry="15" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- Main balloon (center, large) -->
+  <ellipse cx="100" cy="55" rx="35" ry="40" fill="#f15824"/>
+  <!-- Stripes -->
+  <path d="M75 35C80 20 90 15 100 15C110 15 120 20 125 35" fill="#FFAA00"/>
+  <path d="M70 55C70 45 80 35 100 35C120 35 130 45 130 55" fill="#FF0066"/>
+  <path d="M72 75C72 65 82 55 100 55C118 55 128 65 128 75" fill="#FFAA00"/>
+  <!-- Basket ropes -->
+  <path d="M80 95L90 110" stroke="#8B4513" stroke-width="2"/>
+  <path d="M120 95L110 110" stroke="#8B4513" stroke-width="2"/>
+  <path d="M100 95V110" stroke="#8B4513" stroke-width="2"/>
+  <!-- Basket -->
+  <rect x="85" y="110" width="30" height="18" rx="2" fill="#8B4513"/>
+  <path d="M87 115H113" stroke="#5A5A5A" stroke-width="1"/>
+  <path d="M87 120H113" stroke="#5A5A5A" stroke-width="1"/>
+  <!-- People silhouettes in basket -->
+  <circle cx="95" cy="115" r="3" fill="#2b2b2a"/>
+  <circle cx="105" cy="115" r="3" fill="#2b2b2a"/>
+
+  <!-- Balloon 2 (left, smaller, higher) -->
+  <ellipse cx="35" cy="70" rx="22" ry="26" fill="#00AA77"/>
+  <path d="M20 55C23 45 28 42 35 42C42 42 47 45 50 55" fill="#33CCCC"/>
+  <path d="M18 75C18 68 25 60 35 60C45 60 52 68 52 75" fill="#FFAA00"/>
+  <path d="M30 96L33 105" stroke="#8B4513" stroke-width="1.5"/>
+  <path d="M40 96L37 105" stroke="#8B4513" stroke-width="1.5"/>
+  <rect x="30" y="105" width="10" height="8" rx="1" fill="#8B4513"/>
+
+  <!-- Balloon 3 (right, distant) -->
+  <ellipse cx="160" cy="85" rx="18" ry="22" fill="#9955CC"/>
+  <path d="M147 72C149 65 153 62 160 62C167 62 171 65 173 72" fill="#FF0066"/>
+  <path d="M145 90C145 85 150 78 160 78C170 78 175 85 175 90" fill="#FFAA00"/>
+  <path d="M155 107L157 115" stroke="#8B4513" stroke-width="1"/>
+  <path d="M165 107L163 115" stroke="#8B4513" stroke-width="1"/>
+  <rect x="155" y="115" width="10" height="6" rx="1" fill="#8B4513"/>
+
+  <!-- Balloon 4 (far right, very distant) -->
+  <ellipse cx="185" cy="60" rx="10" ry="12" fill="#FF0066" opacity="0.7"/>
+
+  <!-- Balloon 5 (far left, very distant) -->
+  <ellipse cx="15" cy="95" rx="12" ry="15" fill="#0066CC" opacity="0.6"/>
+
+  <!-- Birds -->
+  <path d="M70" y="25C72 23 74 25 76 23" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M140 50C142 48 144 50 146 48" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Ground landscape hint -->
+  <path d="M0 145C40 140 80 148 120 142C160 136 200 145 200 145V150H0z" fill="#00AA77" opacity="0.3"/>
+</svg>

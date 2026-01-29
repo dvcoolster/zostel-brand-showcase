@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Belfry of Bruges -->
+  <rect x="9" y="10" width="6" height="10" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="10" y="6" width="4" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="11" y="3" width="2" height="3" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Spire -->
+  <path d="M12 3V1" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clock -->
+  <circle cx="12" cy="8" r="1.5" stroke="#2b2b2a" stroke-width="1.5"/>
+  <!-- Canal below -->
+  <path d="M4 20C6 19 8 20 10 19C12 18 14 19 16 18C18 17 20 18 22 17" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

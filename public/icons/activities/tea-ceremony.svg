@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Teapot -->
+  <ellipse cx="10" cy="14" rx="6" ry="4" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Lid -->
+  <ellipse cx="10" cy="10" rx="4" ry="2" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Knob -->
+  <circle cx="10" cy="8" r="1" fill="#2b2b2a"/>
+  <!-- Spout -->
+  <path d="M16 12L20 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Handle -->
+  <path d="M4 12C2 12 2 16 4 16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tea cup -->
+  <path d="M16 16H20V20C20 21 19 22 18 22C17 22 16 21 16 20V16Z" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Steam -->
+  <path d="M18 14C18 13 19 12 19 11" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

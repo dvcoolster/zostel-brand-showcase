@@ -1,0 +1,82 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wall background -->
+  <rect width="200" height="150" fill="#FFCC77" opacity="0.3"/>
+
+  <!-- Back wall -->
+  <rect x="10" y="10" width="180" height="100" fill="#FFCC77" opacity="0.5"/>
+
+  <!-- World map on wall -->
+  <rect x="20" y="20" width="60" height="35" fill="#99DDFF" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M35 35C40 30 50 32 55 38C60 35 70 38 75 42" fill="#00AA77" opacity="0.5"/>
+  <ellipse cx="50" cy="42" rx="15" ry="8" fill="#00AA77" opacity="0.5"/>
+
+  <!-- Polaroid photos on wall -->
+  <rect x="90" y="22" width="20" height="25" fill="white" stroke="#5A5A5A" stroke-width="1"/>
+  <rect x="93" y="25" width="14" height="14" fill="#99DDFF"/>
+  <rect x="115" y="28" width="18" height="22" fill="white" stroke="#5A5A5A" stroke-width="1"/>
+  <rect x="117" y="30" width="14" height="12" fill="#FFCC77"/>
+  <rect x="138" y="22" width="20" height="25" fill="white" stroke="#5A5A5A" stroke-width="1"/>
+  <rect x="141" y="25" width="14" height="14" fill="#00AA77"/>
+
+  <!-- Shelves with travel items -->
+  <path d="M150" y="60H180" stroke="#5A5A5A" stroke-width="2"/>
+  <rect x="152" y="50" width="8" height="10" fill="#f15824"/>
+  <rect x="162" y="52" width="6" height="8" fill="#0066CC"/>
+  <rect x="170" y="50" width="7" height="10" fill="#00AA77"/>
+
+  <!-- Floor -->
+  <rect y="110" width="200" height="40" fill="#5A5A5A" opacity="0.2"/>
+
+  <!-- Reception desk -->
+  <rect x="80" y="80" width="80" height="30" fill="#5A5A5A" opacity="0.4"/>
+  <rect x="85" y="75" width="70" height="8" fill="#5A5A5A" opacity="0.6"/>
+
+  <!-- Computer/register -->
+  <rect x="110" y="68" width="20" height="15" fill="#2b2b2a"/>
+  <rect x="112" y="70" width="16" height="10" fill="#99DDFF"/>
+  <rect x="115" y="83" width="10" height="2" fill="#2b2b2a"/>
+
+  <!-- Brochure stand -->
+  <rect x="145" y="70" width="8" height="12" fill="#5A5A5A"/>
+  <rect x="144" y="68" width="10" height="3" fill="#f15824"/>
+  <rect x="144" y="72" width="10" height="3" fill="#FFAA00"/>
+  <rect x="144" y="76" width="10" height="3" fill="#00AA77"/>
+
+  <!-- Receptionist -->
+  <circle cx="100" cy="70" r="6" fill="#2b2b2a"/>
+  <path d="M100 76V88" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M95 80L105 80" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Guest with backpack -->
+  <circle cx="50" cy="85" r="7" fill="#2b2b2a"/>
+  <path d="M50 92V108" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M45 97L55 97" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M50 108L45 125" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M50 108L55 125" stroke="#2b2b2a" stroke-width="3"/>
+  <!-- Backpack -->
+  <rect x="53" y="93" width="12" height="16" rx="2" fill="#f15824"/>
+  <path d="M56 93V90" stroke="#f15824" stroke-width="2"/>
+  <path d="M62 93V90" stroke="#f15824" stroke-width="2"/>
+
+  <!-- Luggage -->
+  <rect x="30" y="105" width="15" height="25" rx="2" fill="#0066CC"/>
+  <path d="M35 105V100" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M40 105V100" stroke="#2b2b2a" stroke-width="2"/>
+  <circle cx="33" cy="130" r="2" fill="#2b2b2a"/>
+  <circle cx="42" cy="130" r="2" fill="#2b2b2a"/>
+
+  <!-- Plant -->
+  <rect x="170" y="100" width="15" height="20" fill="#5A5A5A"/>
+  <path d="M175 100C173 95 175 88 178 85" stroke="#00AA77" stroke-width="2"/>
+  <path d="M180 100C182 95 180 88 177 85" stroke="#00AA77" stroke-width="2"/>
+  <path d="M178 100C178 95 178 88 178 82" stroke="#00AA77" stroke-width="2"/>
+
+  <!-- Welcome sign -->
+  <rect x="90" y="60" width="30" height="8" fill="#FFAA00"/>
+  <text x="95" y="67" fill="#2b2b2a" font-size="5">WELCOME</text>
+
+  <!-- Clock on wall -->
+  <circle cx="170" cy="30" r="10" stroke="#2b2b2a" stroke-width="2" fill="white"/>
+  <path d="M170 30V24" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M170 30L175 32" stroke="#2b2b2a" stroke-width="1.5"/>
+</svg>

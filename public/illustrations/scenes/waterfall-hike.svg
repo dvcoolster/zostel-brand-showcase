@@ -1,0 +1,61 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="50" cy="20" rx="20" ry="10" fill="white"/>
+  <ellipse cx="150" cy="25" rx="25" ry="12" fill="white"/>
+
+  <!-- Cliff/rock faces -->
+  <path d="M0 60L30 20L60 50L60 150H0V60Z" fill="#5A5A5A"/>
+  <path d="M140 50L170 15L200 40V150H140V50Z" fill="#5A5A5A"/>
+
+  <!-- Vegetation on cliffs -->
+  <path d="M10 55L15 45L20 55Z" fill="#00AA77"/>
+  <path d="M40 40L45 30L50 40Z" fill="#00AA77"/>
+  <path d="M150 45L155 35L160 45Z" fill="#00AA77"/>
+  <path d="M175 35L180 25L185 35Z" fill="#00AA77"/>
+
+  <!-- Waterfall -->
+  <rect x="80" y="30" width="40" height="80" fill="#99DDFF"/>
+  <!-- Water flow lines -->
+  <path d="M85 35V110" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M95 30V115" stroke="white" stroke-width="3" opacity="0.6"/>
+  <path d="M100 35V110" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M108 32V112" stroke="white" stroke-width="2" opacity="0.6"/>
+  <path d="M115 35V108" stroke="white" stroke-width="2" opacity="0.7"/>
+
+  <!-- Mist at bottom -->
+  <ellipse cx="100" cy="115" rx="30" ry="10" fill="white" opacity="0.5"/>
+  <ellipse cx="100" cy="120" rx="35" ry="12" fill="white" opacity="0.3"/>
+
+  <!-- Pool at bottom -->
+  <ellipse cx="100" cy="130" rx="50" ry="15" fill="#0066CC"/>
+  <ellipse cx="100" cy="130" rx="40" ry="10" fill="#99DDFF" opacity="0.3"/>
+
+  <!-- Rocks in pool -->
+  <ellipse cx="70" cy="135" rx="8" ry="5" fill="#5A5A5A"/>
+  <ellipse cx="130" cy="133" rx="6" ry="4" fill="#5A5A5A"/>
+
+  <!-- Rainbow -->
+  <path d="M70 90C70 70 100 60 130 90" stroke="#FF0066" stroke-width="2" opacity="0.4" fill="none"/>
+  <path d="M72 92C72 72 100 62 128 92" stroke="#FFAA00" stroke-width="2" opacity="0.4" fill="none"/>
+  <path d="M74 94C74 74 100 64 126 94" stroke="#00AA77" stroke-width="2" opacity="0.4" fill="none"/>
+
+  <!-- Hiker on trail -->
+  <path d="M20 100C40 95 50 100 60 95" stroke="#5A5A5A" stroke-width="2" stroke-dasharray="4 2"/>
+
+  <circle cx="40" cy="92" r="4" fill="#2b2b2a"/>
+  <path d="M40 96V108" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M37 100L43 100" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M40 108L37 118" stroke="#2b2b2a" stroke-width="2.5"/>
+  <path d="M40 108L43 118" stroke="#2b2b2a" stroke-width="2.5"/>
+  <!-- Backpack -->
+  <rect x="42" y="97" width="6" height="8" rx="1" fill="#f15824"/>
+  <!-- Trekking pole -->
+  <path d="M35 102L30 118" stroke="#5A5A5A" stroke-width="1.5"/>
+
+  <!-- Birds -->
+  <path d="M85 50C87 48 89 50 91 48" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M110 55C112 53 114 55 116 53" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

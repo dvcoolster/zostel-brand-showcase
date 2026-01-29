@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ghats steps -->
+  <path d="M2 20H22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M4 20V16H8V20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 16V12H12V16" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Temple spire -->
+  <path d="M16 12V8L18 4L20 8V12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 20V12H22V20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Diya flame -->
+  <circle cx="6" cy="14" r="1" fill="#2b2b2a"/>
+</svg>

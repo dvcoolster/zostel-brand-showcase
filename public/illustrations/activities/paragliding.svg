@@ -1,0 +1,61 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky gradient -->
+  <rect x="0" y="0" width="200" height="150" fill="#99DDFF"/>
+  <rect x="0" y="100" width="200" height="50" fill="#CCDDFF"/>
+
+  <!-- Sun -->
+  <circle cx="160" cy="30" r="15" fill="#FFAA00"/>
+  <circle cx="160" cy="30" r="20" fill="#FFAA00" opacity="0.3"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="40" rx="25" ry="12" fill="#FFFFFF"/>
+  <ellipse cx="55" cy="38" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="140" cy="60" rx="22" ry="10" fill="#FFFFFF"/>
+
+  <!-- Mountains in distance -->
+  <path d="M0 140L30 100L60 120L90 90L120 110L150 85L180 105L200 95V150H0z" fill="#5A5A5A" opacity="0.4"/>
+  <path d="M80 100L90 90L100 100" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- Valley/ground -->
+  <path d="M0 135C40 130 80 140 120 132C160 124 200 135 200 135V150H0z" fill="#00AA77"/>
+
+  <!-- Patchwork fields -->
+  <rect x="20" y="138" width="30" height="12" fill="#88DD44"/>
+  <rect x="70" y="135" width="25" height="15" fill="#CCFF00" opacity="0.6"/>
+  <rect x="120" y="136" width="35" height="14" fill="#00AA77"/>
+  <rect x="165" y="138" width="25" height="12" fill="#88DD44"/>
+
+  <!-- Paraglider canopy -->
+  <path d="M60 55C70 45 90 40 100 40C110 40 130 45 140 55C135 58 120 62 100 62C80 62 65 58 60 55Z" fill="#f15824"/>
+  <!-- Canopy stripes -->
+  <path d="M70 50C80 47 90 45 100 45C110 45 120 47 130 50" stroke="#FFAA00" stroke-width="3"/>
+  <path d="M65 55C78 52 90 50 100 50C110 50 122 52 135 55" stroke="#FF0066" stroke-width="3"/>
+
+  <!-- Lines from canopy -->
+  <path d="M65 55L95 85" stroke="#2b2b2a" stroke-width="1"/>
+  <path d="M80 52L97 85" stroke="#2b2b2a" stroke-width="1"/>
+  <path d="M100 48L100 85" stroke="#2b2b2a" stroke-width="1"/>
+  <path d="M120 52L103 85" stroke="#2b2b2a" stroke-width="1"/>
+  <path d="M135 55L105 85" stroke="#2b2b2a" stroke-width="1"/>
+
+  <!-- Pilot in harness -->
+  <ellipse cx="100" cy="90" rx="8" ry="5" fill="#2b2b2a"/>
+  <!-- Pilot head -->
+  <circle cx="100" cy="82" r="5" fill="#FFCC77"/>
+  <!-- Helmet -->
+  <ellipse cx="100" cy="80" rx="6" ry="4" fill="#FFFFFF"/>
+  <!-- Arms holding brakes -->
+  <path d="M92 88L85 82" stroke="#FFCC77" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 88L115 82" stroke="#FFCC77" stroke-width="3" stroke-linecap="round"/>
+  <!-- Legs -->
+  <path d="M96 95L94 105" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M104 95L106 105" stroke="#2b2b2a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Second paraglider in distance -->
+  <path d="M30 90C35 87 42 85 47 85C52 85 59 87 64 90" fill="#00AA77" opacity="0.7"/>
+  <circle cx="47" cy="95" r="2" fill="#2b2b2a"/>
+
+  <!-- Birds -->
+  <path d="M170 70C172 68 174 70 176 68" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M25" y="75C27 73 29 75 31 73" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

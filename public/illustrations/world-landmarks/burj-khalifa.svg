@@ -1,0 +1,25 @@
+<svg width="100" height="200" viewBox="0 0 100 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ground -->
+  <rect x="0" y="190" width="100" height="10" fill="#F0EDDE"/>
+
+  <!-- Main tower -->
+  <path d="M50 5L40 190h20L50 5z" fill="#5A5A5A"/>
+
+  <!-- Stepped sections -->
+  <path d="M45 50L35 190h10V50z" fill="#2b2b2a" opacity="0.3"/>
+  <path d="M55 50L65 190h-10V50z" fill="#2b2b2a" opacity="0.3"/>
+
+  <path d="M43 80L30 190h13V80z" fill="#5A5A5A" opacity="0.7"/>
+  <path d="M57 80L70 190h-13V80z" fill="#5A5A5A" opacity="0.7"/>
+
+  <path d="M40 120L25 190h15V120z" fill="#2b2b2a" opacity="0.5"/>
+  <path d="M60 120L75 190h-15V120z" fill="#2b2b2a" opacity="0.5"/>
+
+  <!-- Spire -->
+  <rect x="48" y="0" width="4" height="10" fill="#f15824"/>
+
+  <!-- Window highlights -->
+  <line x1="50" y1="20" x2="50" y2="180" stroke="#99DDFF" stroke-width="1" opacity="0.5"/>
+  <line x1="45" y1="60" x2="45" y2="180" stroke="#99DDFF" stroke-width="1" opacity="0.3"/>
+  <line x1="55" y1="60" x2="55" y2="180" stroke="#99DDFF" stroke-width="1" opacity="0.3"/>
+</svg>

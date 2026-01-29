@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- La Concha Bay -->
+  <path d="M4 12C8 8 16 8 20 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Beach -->
+  <path d="M4 14C8 12 16 12 20 14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Buildings on promenade -->
+  <rect x="6" y="4" width="3" height="6" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="11" y="5" width="4" height="5" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="17" y="4" width="3" height="6" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Waves -->
+  <path d="M2 18C4 17 6 18 8 17C10 16 12 17 14 16C16 15 18 16 20 15C21 14.5 22 15 22 15" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

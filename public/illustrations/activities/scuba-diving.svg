@@ -1,0 +1,73 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ocean gradient -->
+  <rect x="0" y="0" width="200" height="150" fill="#0066CC"/>
+  <rect x="0" y="0" width="200" height="40" fill="#33CCCC" opacity="0.5"/>
+
+  <!-- Light rays from surface -->
+  <path d="M30 0L50 60L20 60z" fill="#99DDFF" opacity="0.2"/>
+  <path d="M80 0L110 70L70 70z" fill="#99DDFF" opacity="0.2"/>
+  <path d="M150 0L180 65L140 65z" fill="#99DDFF" opacity="0.2"/>
+
+  <!-- Diver 1 -->
+  <ellipse cx="100" cy="60" rx="12" ry="8" fill="#2b2b2a"/>
+  <!-- Head with mask -->
+  <circle cx="112" cy="55" r="7" fill="#FFCC77"/>
+  <ellipse cx="114" cy="54" rx="5" ry="4" fill="#33CCCC"/>
+  <rect x="112" y="52" width="6" height="2" fill="#2b2b2a"/>
+  <!-- Tank -->
+  <rect x="88" y="52" width="8" height="16" rx="2" fill="#FFAA00"/>
+  <!-- Fins -->
+  <path d="M90 68L80 75L85 78L95 70" fill="#f15824"/>
+  <!-- Arm -->
+  <path d="M108 62L118 68" stroke="#FFCC77" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bubbles -->
+  <circle cx="120" cy="45" r="3" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.7"/>
+  <circle cx="125" cy="38" r="2" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.6"/>
+  <circle cx="122" cy="30" r="2.5" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.5"/>
+
+  <!-- Diver 2 (in distance) -->
+  <ellipse cx="50" cy="85" rx="8" ry="5" fill="#2b2b2a" opacity="0.7"/>
+  <circle cx="58" cy="82" r="4" fill="#FFCC77" opacity="0.7"/>
+  <circle cx="42" cy="75" r="1.5" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.5"/>
+
+  <!-- Coral reef bottom -->
+  <path d="M0 130C20 125 40 135 60 128C80 121 100 132 120 125C140 118 160 130 180 123C200 116 200 130 200 130V150H0z" fill="#CC9966"/>
+
+  <!-- Coral formations -->
+  <!-- Brain coral -->
+  <ellipse cx="30" cy="125" rx="12" ry="8" fill="#FF99AA"/>
+  <path d="M22 123C26 126 30 123 34 126C38 123 42 126 38 128" stroke="#FF6688" stroke-width="1.5"/>
+
+  <!-- Staghorn coral -->
+  <path d="M70 135L65 115L60 100" stroke="#f15824" stroke-width="4" stroke-linecap="round"/>
+  <path d="M70 135L75 110L80 95" stroke="#f15824" stroke-width="4" stroke-linecap="round"/>
+  <path d="M70 135L70 105" stroke="#f15824" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Fan coral -->
+  <path d="M140 140C130 125 128 110 135 95" stroke="#9955CC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 140C140 120 145 105 155 95" stroke="#9955CC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 140C145 125 155 115 165 110" stroke="#9955CC" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Tube coral -->
+  <path d="M170 140V120" stroke="#00AA77" stroke-width="5" stroke-linecap="round"/>
+  <path d="M180 140V125" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M190 140V130" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Tropical fish -->
+  <ellipse cx="150" cy="70" rx="8" ry="5" fill="#FFAA00"/>
+  <path d="M142 70L136 65L136 75z" fill="#FFAA00"/>
+  <circle cx="155" cy="69" r="1.5" fill="#2b2b2a"/>
+  <path d="M148 70H152" stroke="#f15824" stroke-width="1.5"/>
+
+  <ellipse cx="45" cy="110" rx="6" ry="4" fill="#33CCCC"/>
+  <path d="M39 110L34 106L34 114z" fill="#33CCCC"/>
+  <circle cx="49" cy="109" r="1" fill="#2b2b2a"/>
+
+  <!-- Sea turtle -->
+  <ellipse cx="160" cy="45" rx="12" ry="8" fill="#00AA77"/>
+  <circle cx="172" cy="43" r="4" fill="#00AA77"/>
+  <circle cx="174" cy="42" r="1" fill="#2b2b2a"/>
+  <path d="M152 40L145 35" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M152 50L145 55" stroke="#00AA77" stroke-width="4" stroke-linecap="round"/>
+  <path d="M168 50L175 55" stroke="#00AA77" stroke-width="3" stroke-linecap="round"/>
+</svg>

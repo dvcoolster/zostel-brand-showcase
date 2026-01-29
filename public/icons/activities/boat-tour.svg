@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Boat hull -->
+  <path d="M4 14L6 18H18L20 14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cabin -->
+  <rect x="8" y="10" width="8" height="4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Roof -->
+  <path d="M7 10L12 6L17 10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flag -->
+  <path d="M12 6V3" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 3L15 4L12 5" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Waves -->
+  <path d="M2 20C4 19 6 19 8 20C10 21 12 21 14 20C16 19 18 19 20 20C22 21 22 21 22 21" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hohensalzburg Fortress on hill -->
+  <path d="M4 20L8 12H16L20 20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Fortress -->
+  <rect x="8" y="8" width="8" height="4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tower -->
+  <rect x="10" y="4" width="4" height="4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flag -->
+  <path d="M12 4V2" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M12 2L14 3L12 4" fill="#2b2b2a"/>
+  <!-- Mountains background -->
+  <path d="M2 14L4 10L6 12" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18 12L20 8L22 14" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

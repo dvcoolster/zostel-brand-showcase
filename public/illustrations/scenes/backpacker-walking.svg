@@ -1,0 +1,52 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="200" height="100" fill="#99DDFF"/>
+
+  <!-- Sun -->
+  <circle cx="160" cy="30" r="15" fill="#FFAA00"/>
+
+  <!-- Clouds -->
+  <ellipse cx="50" cy="30" rx="25" ry="12" fill="white"/>
+  <ellipse cx="70" cy="28" rx="18" ry="10" fill="white"/>
+
+  <!-- Hills background -->
+  <path d="M0 100C40 80 80 95 120 75C160 55 200 70 200 100V150H0V100Z" fill="#00AA77" opacity="0.4"/>
+  <path d="M0 120C50 100 100 115 150 95C175 85 200 95 200 120V150H0V120Z" fill="#00AA77" opacity="0.6"/>
+
+  <!-- Path/road -->
+  <path d="M0 140C50 130 100 145 150 135C175 130 200 138 200 140V150H0V140Z" fill="#5A5A5A" opacity="0.3"/>
+  <path d="M80 140Q100 142 120 140" stroke="#5A5A5A" stroke-width="2" stroke-dasharray="5 3"/>
+
+  <!-- Trees -->
+  <path d="M20 130L25 110L30 130Z" fill="#00AA77"/>
+  <rect x="24" y="130" width="2" height="8" fill="#5A5A5A"/>
+
+  <path d="M170 125L177 100L184 125Z" fill="#00AA77"/>
+  <rect x="176" y="125" width="2" height="10" fill="#5A5A5A"/>
+
+  <!-- Backpacker -->
+  <circle cx="100" cy="95" r="6" fill="#2b2b2a"/>
+  <!-- Body -->
+  <path d="M100 101V120" stroke="#2b2b2a" stroke-width="3"/>
+  <!-- Arms -->
+  <path d="M94 107L100 110L106 107" stroke="#2b2b2a" stroke-width="2.5"/>
+  <!-- Legs walking -->
+  <path d="M100 120L94 135" stroke="#2b2b2a" stroke-width="3"/>
+  <path d="M100 120L108 133" stroke="#2b2b2a" stroke-width="3"/>
+  <!-- Backpack -->
+  <rect x="103" y="102" width="10" height="15" rx="2" fill="#f15824"/>
+  <path d="M105 102V99" stroke="#f15824" stroke-width="2"/>
+  <path d="M111 102V99" stroke="#f15824" stroke-width="2"/>
+  <!-- Hat -->
+  <ellipse cx="100" cy="92" rx="8" ry="3" fill="#5A5A5A"/>
+
+  <!-- Direction sign -->
+  <rect x="45" y="115" width="3" height="25" fill="#5A5A5A"/>
+  <path d="M48 120H65L60 125H48V120Z" fill="#FFAA00"/>
+  <path d="M35 128H48V133H40L35 128Z" fill="#FFAA00"/>
+
+  <!-- Flowers -->
+  <circle cx="60" cy="138" r="2" fill="#FF0066"/>
+  <circle cx="140" cy="140" r="2" fill="#FFAA00"/>
+  <circle cx="75" cy="142" r="1.5" fill="#9955CC"/>
+</svg>

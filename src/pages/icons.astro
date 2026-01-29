@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import IconGallery from '../components/IconGallery';
+import SVGIconGallery from '../components/SVGIconGallery';
+---
+
+<BaseLayout title="Icon Library | Zostel Brand System">
+  <!-- Hero Section -->
+  <section class="py-16 bg-gradient-to-br from-zostel-beige to-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <h1 class="text-5xl font-bold text-zostel-grey mb-4">Icon Library</h1>
+        <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
+          115+ custom-designed icons across 9 categories.
+          Click any icon to copy its code.
+        </p>
+        <div class="mt-6 flex justify-center gap-4 flex-wrap">
+          <a
+            href="/downloads"
+            class="inline-flex items-center gap-2 px-6 py-2 bg-zostel-orange text-white font-bold rounded-full hover:bg-zostel-orange/90 transition-colors"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Download All SVGs
+          </a>
+          <a
+            href="#new-icons"
+            class="inline-flex items-center gap-2 px-6 py-2 bg-zostel-grey text-white font-bold rounded-full hover:bg-zostel-grey/90 transition-colors"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12h14" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            New Icons (60+)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Original React Icon Components -->
+  <section class="py-16 bg-zostel-beige/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-zostel-grey mb-2">React Component Icons</h2>
+        <p class="text-zostel-grey/70">55 icons available as React components with full customization.</p>
+      </div>
+      <IconGallery client:load />
+    </div>
+  </section>
+
+  <!-- New SVG Icons -->
+  <section id="new-icons" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <SVGIconGallery client:load />
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-12 bg-zostel-grey text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+        <div>
+          <div class="text-4xl font-bold text-zostel-orange mb-2">115</div>
+          <div class="text-white/70">Total Icons</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-zostel-orange mb-2">9</div>
+          <div class="text-white/70">Categories</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-zostel-orange mb-2">30</div>
+          <div class="text-white/70">World Cities</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-zostel-orange mb-2">20</div>
+          <div class="text-white/70">Activities</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-zostel-orange mb-2">24px</div>
+          <div class="text-white/70">Grid Size</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

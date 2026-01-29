@@ -1,0 +1,58 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pink circle background -->
+  <circle cx="50" cy="45" r="40" fill="#FF99CC"/>
+
+  <!-- Trunk -->
+  <rect x="47" y="75" width="6" height="25" fill="#2b2b2a"/>
+
+  <!-- Connected lines -->
+  <g stroke="#2b2b2a" stroke-width="2">
+    <!-- Main trunk line -->
+    <line x1="50" y1="75" x2="50" y2="20"/>
+
+    <!-- Branch connections -->
+    <line x1="50" y1="65" x2="30" y2="55"/>
+    <line x1="50" y1="65" x2="70" y2="55"/>
+
+    <line x1="30" y1="55" x2="20" y2="40"/>
+    <line x1="30" y1="55" x2="35" y2="35"/>
+
+    <line x1="70" y1="55" x2="80" y2="40"/>
+    <line x1="70" y1="55" x2="65" y2="35"/>
+
+    <line x1="50" y1="45" x2="40" y2="30"/>
+    <line x1="50" y1="45" x2="60" y2="30"/>
+
+    <line x1="40" y1="30" x2="30" y2="20"/>
+    <line x1="60" y1="30" x2="70" y2="20"/>
+
+    <line x1="50" y1="30" x2="45" y2="15"/>
+    <line x1="50" y1="30" x2="55" y2="15"/>
+  </g>
+
+  <!-- Node dots -->
+  <g fill="#2b2b2a">
+    <!-- Main trunk nodes -->
+    <circle cx="50" cy="75" r="4"/>
+    <circle cx="50" cy="65" r="4"/>
+    <circle cx="50" cy="45" r="4"/>
+    <circle cx="50" cy="30" r="4"/>
+    <circle cx="50" cy="20" r="4"/>
+
+    <!-- Left branch nodes -->
+    <circle cx="30" cy="55" r="4"/>
+    <circle cx="20" cy="40" r="3"/>
+    <circle cx="35" cy="35" r="3"/>
+    <circle cx="40" cy="30" r="4"/>
+    <circle cx="30" cy="20" r="3"/>
+    <circle cx="45" cy="15" r="3"/>
+
+    <!-- Right branch nodes -->
+    <circle cx="70" cy="55" r="4"/>
+    <circle cx="80" cy="40" r="3"/>
+    <circle cx="65" cy="35" r="3"/>
+    <circle cx="60" cy="30" r="4"/>
+    <circle cx="70" cy="20" r="3"/>
+    <circle cx="55" cy="15" r="3"/>
+  </g>
+</svg>

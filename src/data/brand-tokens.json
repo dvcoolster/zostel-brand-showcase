@@ -1,0 +1,393 @@
+{
+  "brand": {
+    "name": "Zostel",
+    "tagline": "LIVE IT. NOW.",
+    "description": "India's leading backpacking hostel chain",
+    "website": "www.zostel.com",
+    "personality": [
+      "Young",
+      "Innovative",
+      "Exciting",
+      "Optimistic",
+      "Adventure-driven",
+      "Free-spirited"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "warmOrange": {
+        "name": "Warm Orange",
+        "pantone": "7417 C",
+        "cmyk": { "c": 0, "m": 64, "y": 85, "k": 0 },
+        "rgb": { "r": 241, "g": 88, "b": 36 },
+        "hex": "#f15824",
+        "usage": "Logo symbol, primary accent, CTA buttons"
+      },
+      "steelGrey": {
+        "name": "Steel Grey",
+        "pantone": "7540 C",
+        "cmyk": { "c": 0, "m": 0, "y": 5, "k": 83 },
+        "rgb": { "r": 43, "g": 43, "b": 42 },
+        "hex": "#2b2b2a",
+        "usage": "Wordmark, tagline band, body text"
+      },
+      "white": {
+        "name": "White",
+        "cmyk": { "c": 0, "m": 0, "y": 0, "k": 0 },
+        "rgb": { "r": 255, "g": 255, "b": 255 },
+        "hex": "#FFFFFF",
+        "usage": "Backgrounds, reversed text"
+      },
+      "beige": {
+        "name": "Beige",
+        "cmyk": { "c": 5, "m": 4, "y": 12, "k": 0 },
+        "rgb": { "r": 240, "g": 237, "b": 222 },
+        "hex": "#F0EDDE",
+        "usage": "Page backgrounds, subtle accents"
+      }
+    },
+    "secondary": {
+      "sunnyDays": [
+        { "name": "Sunny Yellow", "cmyk": "C0 M40 Y100 K0", "hex": "#FFAA00" },
+        { "name": "Deep Orange", "cmyk": "C0 M80 Y100 K0", "hex": "#FF5500" },
+        { "name": "Lemon", "cmyk": "C0 M10 Y95 K0", "hex": "#FFF000" }
+      ],
+      "waters": [
+        { "name": "Sky Blue", "cmyk": "C35 M0 Y0 K0", "hex": "#99DDFF" },
+        { "name": "Aqua", "cmyk": "C65 M0 Y15 K0", "hex": "#33CCCC" },
+        { "name": "Deep Cyan", "cmyk": "C100 M50 Y0 K0", "hex": "#0066CC" }
+      ],
+      "fields": [
+        { "name": "Lime", "cmyk": "C15 M0 Y100 K0", "hex": "#CCFF00" },
+        { "name": "Teal", "cmyk": "C80 M0 Y55 K0", "hex": "#00AA77" },
+        { "name": "Green", "cmyk": "C35 M0 Y100 K0", "hex": "#99DD00" }
+      ],
+      "flowers": [
+        { "name": "Magenta", "cmyk": "C0 M100 Y50 K0", "hex": "#FF0066" },
+        { "name": "Peach", "cmyk": "C0 M20 Y60 K0", "hex": "#FFCC77" },
+        { "name": "Pink", "cmyk": "C0 M90 Y0 K0", "hex": "#FF1199" }
+      ],
+      "valleys": [
+        { "name": "Purple", "cmyk": "C35 M75 Y0 K0", "hex": "#9955CC" },
+        { "name": "Lavender", "cmyk": "C70 M40 Y0 K0", "hex": "#6688CC" },
+        { "name": "Mauve", "cmyk": "C0 M40 Y0 K0", "hex": "#FF99CC" }
+      ],
+      "corporates": [
+        { "name": "Corporate Orange", "cmyk": "C0 M90 Y90 K0", "hex": "#FF3311" },
+        { "name": "Warm Grey", "cmyk": "C40 M30 Y30 K0", "hex": "#9999AA" },
+        { "name": "Charcoal", "cmyk": "C0 M0 Y0 K90", "hex": "#333333" }
+      ],
+      "blackGreys": [
+        { "name": "Black", "cmyk": "C0 M0 Y0 K100", "hex": "#000000" }
+      ]
+    }
+  },
+  "typography": {
+    "primary": {
+      "family": "Futura",
+      "weights": [
+        "Light",
+        "Light Oblique",
+        "Book",
+        "Book Oblique",
+        "Medium",
+        "Medium Oblique",
+        "Heavy",
+        "Heavy Oblique",
+        "Bold",
+        "Bold Oblique",
+        "Extra Bold",
+        "Extra Bold Oblique",
+        "Black",
+        "Display",
+        "Light Condensed",
+        "Light Condensed Oblique",
+        "Medium Condensed",
+        "Medium Condensed Oblique",
+        "Bold Condensed",
+        "Bold Condensed Oblique",
+        "Extra Bold Condensed",
+        "Extra Bold Condensed Oblique"
+      ],
+      "usage": {
+        "headlines": ["Heavy", "Bold", "Extra Bold"],
+        "subheadlines": ["Medium", "Bold"],
+        "body": ["Light", "Book"],
+        "captions": ["Light", "Light Condensed"]
+      }
+    },
+    "secondary": {
+      "gothamNarrow": {
+        "family": "Gotham Narrow",
+        "usage": "Body text alternative"
+      },
+      "mrsEaves": {
+        "family": "Mrs Eaves",
+        "usage": "Highlights and special text"
+      }
+    },
+    "fallback": "Verdana"
+  },
+  "logo": {
+    "symbol": {
+      "description": "6-pointed geometric star formed by interconnected arrow/chevron shapes",
+      "primaryColor": "#f15824",
+      "symbolism": [
+        "Multiple directions/paths (travel/exploration)",
+        "Unity and community (convergence at center)",
+        "Energy and dynamism (radiating outward)"
+      ]
+    },
+    "wordmark": {
+      "text": "Z O S T E L",
+      "letterSpacing": "Expanded",
+      "color": "#2b2b2a",
+      "font": "Custom (Do not recreate)"
+    },
+    "clearSpace": {
+      "minimum": "1x symbol height on all sides"
+    },
+    "usage": {
+      "twoColor": {
+        "background": "White only",
+        "canCrop": false
+      },
+      "oneColor": {
+        "colors": ["#f15824", "#FFFFFF"],
+        "backgrounds": ["Dark", "Textured", "Photographic"],
+        "canCrop": true,
+        "canRotate": true
+      }
+    }
+  },
+  "communicationThemes": {
+    "style": {
+      "case": "uppercase",
+      "font": "Futura Bold/Heavy",
+      "layout": "Stacked vertically",
+      "treatment": "Varying opacities"
+    },
+    "examples": [
+      ["RUN", "CLIMB", "CHASE", "LAUGH"],
+      ["EXPLORE", "SEE", "TRAVEL", "GROW"],
+      ["PLAY", "STRETCH", "LIFT", "BREATHE"]
+    ]
+  },
+  "illustrations": {
+    "style": {
+      "approach": "Contemporary, minimal, geometric",
+      "inspiration": "Indian art forms (Khovar, Gond)",
+      "technique": "Flat design with limited color palette"
+    },
+    "categories": {
+      "nature": {
+        "trees": ["Leaf pattern", "Bare branch", "Pine triangle", "Circular dotted", "Linear leaf", "Concentric circles"],
+        "sunMoon": ["Coral sun with rays", "Dotted spiral moon"],
+        "water": ["Wavy line pattern"],
+        "fields": ["Simplified pine patterns"],
+        "valleys": ["Overlapping triangle mountains"]
+      },
+      "animals": ["Elephant", "Camel", "Birds", "Owl"],
+      "people": ["Cyclist", "Scuba diver", "Bungee jumper", "Skier"],
+      "backpacking": ["Tent", "Compass", "Path lines"],
+      "landmarks": {
+        "delhi": "India Gate",
+        "agra": "Taj Mahal",
+        "hyderabad": "Charminar",
+        "rajasthan": "Turban with mustache",
+        "kerala": "Snake boat"
+      }
+    },
+    "textures": {
+      "khovar": "Circular interlocking patterns",
+      "gond": "Fish scale/wave pattern, vertical lines"
+    }
+  },
+  "mascot": {
+    "name": "Z-Man",
+    "description": "Superhero character representing adventure spirit",
+    "appearance": {
+      "bodysuit": "Blue with yellow 'Z' on chest",
+      "accessories": "Yellow boots and gloves",
+      "mask": "Blue mask/cap",
+      "pose": "Flying/dynamic"
+    }
+  },
+  "icons": {
+    "amenities": [
+      { "name": "24x7 Help Desk", "symbol": "Clock", "bgColor": "Yellow" },
+      { "name": "Air-Conditioned", "symbol": "Snowflake", "bgColor": "Blue" },
+      { "name": "Cafes & Restaurants", "symbol": "Fork & Spoon", "bgColor": "Green" },
+      { "name": "Common Kitchen", "symbol": "Stacked Plates", "bgColor": "Orange" },
+      { "name": "Board Games", "symbol": "4 Circles Grid", "bgColor": "Orange" },
+      { "name": "Lakeside View", "symbol": "Mountain/Lake", "bgColor": "Green" },
+      { "name": "Comfortable Beds", "symbol": "Bed", "bgColor": "Teal" },
+      { "name": "Hangout Areas", "symbol": "People", "bgColor": "Peach" },
+      { "name": "Fast WiFi", "symbol": "WiFi Waves", "bgColor": "Purple" },
+      { "name": "Laundry", "symbol": "Washing Machine", "bgColor": "Coral" },
+      { "name": "Secure Lockers", "symbol": "Key", "bgColor": "Lavender" },
+      { "name": "Television", "symbol": "TV", "bgColor": "Light Blue" }
+    ],
+    "backpacking": [
+      "Mountains",
+      "Binoculars",
+      "Wood Log",
+      "Tent/Teepee",
+      "Signpost",
+      "Compass",
+      "Hot Air Balloon",
+      "Deer/Stag",
+      "Map",
+      "Arrow",
+      "Campfire",
+      "Compass Rose"
+    ]
+  },
+  "imagery": {
+    "style": {
+      "requirement": "Natural, authentic, not posed",
+      "mood": "Optimistic, exciting, inspirational",
+      "subjects": "Single concept per image",
+      "treatment": "Can be used in monotones"
+    },
+    "categories": [
+      "Activity Driven",
+      "Backpacking Travellers - People",
+      "Backpacking Travellers - Objects",
+      "India Specific Travel",
+      "Inspirational Landscapes"
+    ],
+    "donts": [
+      "Artificial looking shots",
+      "Overly posed images",
+      "Stock photo aesthetics"
+    ]
+  },
+  "layout": {
+    "straightHeader": {
+      "structure": [
+        { "element": "Logo", "position": "Top center", "background": "White" },
+        { "element": "Tagline Band", "position": "Below logo", "background": "Steel Grey", "content": "LIVE IT. NOW." },
+        { "element": "Main Content", "position": "Center", "background": "Image/Illustration" },
+        { "element": "Footer", "position": "Bottom", "background": "Optional color band" }
+      ]
+    }
+  },
+  "lottieAnimations": {
+    "logo": [
+      {
+        "name": "symbol-assembly",
+        "description": "6 arrows fly in from different directions to form the star",
+        "duration": "1.5s",
+        "easing": "ease-out"
+      },
+      {
+        "name": "symbol-pulse",
+        "description": "Gentle breathing/pulse effect",
+        "duration": "2s",
+        "easing": "ease-in-out",
+        "loop": true
+      },
+      {
+        "name": "symbol-rotation",
+        "description": "Slow 360-degree rotation",
+        "duration": "8s",
+        "easing": "linear",
+        "loop": true
+      }
+    ],
+    "icons": [
+      {
+        "name": "amenity-bounce",
+        "description": "Subtle bounce on icon appearance",
+        "duration": "0.5s"
+      },
+      {
+        "name": "compass-spin",
+        "description": "Compass needle finding north",
+        "duration": "1s"
+      },
+      {
+        "name": "campfire-flicker",
+        "description": "Animated flames",
+        "duration": "1s",
+        "loop": true
+      }
+    ],
+    "illustrations": [
+      {
+        "name": "tree-sway",
+        "description": "Gentle wind movement",
+        "duration": "3s",
+        "loop": true
+      },
+      {
+        "name": "water-waves",
+        "description": "Flowing wave pattern",
+        "duration": "2s",
+        "loop": true
+      },
+      {
+        "name": "sun-rays",
+        "description": "Radiating ray animation",
+        "duration": "4s",
+        "loop": true
+      },
+      {
+        "name": "bird-flight",
+        "description": "Birds taking off",
+        "duration": "2s"
+      },
+      {
+        "name": "mountain-parallax",
+        "description": "Layered mountain reveal",
+        "duration": "1.5s"
+      }
+    ],
+    "mascot": [
+      {
+        "name": "zman-flying",
+        "description": "Superhero flying across",
+        "duration": "2s"
+      },
+      {
+        "name": "zman-wave",
+        "description": "Friendly greeting",
+        "duration": "1s"
+      }
+    ],
+    "patterns": [
+      {
+        "name": "gond-flow",
+        "description": "Repeating wave motion",
+        "duration": "3s",
+        "loop": true
+      },
+      {
+        "name": "khovar-pulse",
+        "description": "Expanding circles",
+        "duration": "2s",
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "name": "theme-line-reveal",
+        "description": "Words appearing sequentially",
+        "duration": "1.5s",
+        "stagger": "0.2s"
+      },
+      {
+        "name": "band-slide",
+        "description": "Header band sliding in",
+        "duration": "0.5s"
+      }
+    ]
+  },
+  "metadata": {
+    "version": "2.0",
+    "originalSource": "Zostel Complete Brand Manual VOL 2, June 2015",
+    "totalPages": 124,
+    "copyright": "2015 ZOSTEL. All rights reserved."
+  }
+}

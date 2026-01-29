@@ -1,0 +1,40 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="70" fill="#99DDFF"/>
+
+  <!-- Distant mountains -->
+  <path d="M0 100L30 60L60 80L90 50L120 70L150 40L180 60L200 50V150H0z" fill="#6688CC" opacity="0.4"/>
+
+  <!-- Green hills -->
+  <path d="M0 120L50 80L100 100L150 70L200 90V150H0z" fill="#00AA77"/>
+
+  <!-- Wall path going into distance -->
+  <path d="M0 140L20 130L50 115L80 95L110 85L140 80L170 78L200 75" stroke="#8B8B8B" stroke-width="8"/>
+
+  <!-- Wall top crenellations -->
+  <path d="M0 136L5 136V134L10 134V136L15 136V134L20 134V136L25 136" stroke="#8B8B8B" stroke-width="2"/>
+  <path d="M20 126L25 126V124L30 124V126L35 126V124L40 124V126L45 126" stroke="#8B8B8B" stroke-width="2"/>
+  <path d="M50 111L55 111V109L60 109V111L65 111V109L70 109V111L75 111" stroke="#8B8B8B" stroke-width="2"/>
+
+  <!-- Watch tower 1 -->
+  <rect x="70" y="85" width="20" height="20" fill="#8B8B8B"/>
+  <path d="M68 85L80 75L92 85" fill="#5A5A5A"/>
+  <rect x="75" y="90" width="4" height="6" fill="#5A5A5A"/>
+  <rect x="81" y="90" width="4" height="6" fill="#5A5A5A"/>
+
+  <!-- Watch tower 2 (distant) -->
+  <rect x="135" y="70" width="15" height="15" fill="#8B8B8B"/>
+  <path d="M133 70L142.5 62L152 70" fill="#5A5A5A"/>
+
+  <!-- Trees -->
+  <ellipse cx="30" cy="125" rx="10" ry="8" fill="#008866"/>
+  <ellipse cx="120" cy="100" rx="8" ry="6" fill="#008866"/>
+  <ellipse cx="180" cy="95" rx="10" ry="8" fill="#008866"/>
+
+  <!-- Clouds -->
+  <ellipse cx="50" cy="30" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="25" rx="25" ry="12" fill="#FFFFFF"/>
+
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#88DD44"/>
+</svg>

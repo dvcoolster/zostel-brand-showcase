@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monte Carlo Casino -->
+  <rect x="4" y="10" width="16" height="10" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Central dome -->
+  <path d="M9 10C9 8 12 5 12 5C12 5 15 8 15 10" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Side towers -->
+  <rect x="4" y="8" width="3" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <rect x="17" y="8" width="3" height="4" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Flag -->
+  <path d="M12 5V2" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Columns -->
+  <path d="M8 14V18" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M12 14V18" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M16 14V18" stroke="#2b2b2a" stroke-width="2"/>
+</svg>

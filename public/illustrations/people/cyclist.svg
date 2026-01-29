@@ -1,0 +1,34 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Back wheel -->
+  <circle cx="25" cy="75" r="18" stroke="#2b2b2a" stroke-width="3" fill="none"/>
+  <circle cx="25" cy="75" r="3" fill="#2b2b2a"/>
+
+  <!-- Front wheel -->
+  <circle cx="75" cy="75" r="18" stroke="#2b2b2a" stroke-width="3" fill="none"/>
+  <circle cx="75" cy="75" r="3" fill="#2b2b2a"/>
+
+  <!-- Frame -->
+  <path d="M25,75 L50,50 L75,75 M50,50 L50,65 L25,75 M50,65 L75,75" stroke="#f15824" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Handlebars -->
+  <path d="M75,75 L70,55 L78,50" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Seat -->
+  <ellipse cx="50" cy="48" rx="6" ry="3" fill="#2b2b2a"/>
+
+  <!-- Rider body -->
+  <path d="M50,48 L55,35" stroke="#f15824" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <circle cx="55" cy="28" r="8" fill="#DEB887"/>
+
+  <!-- Helmet -->
+  <path d="M48,25 Q55,15 62,25" stroke="#33CCCC" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <path d="M55,35 L70,45" stroke="#DEB887" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Legs -->
+  <path d="M50,48 L35,65 L25,75" stroke="#2E4A62" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50,48 L55,68 L45,78" stroke="#2E4A62" stroke-width="3" stroke-linecap="round"/>
+</svg>

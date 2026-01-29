@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Moroccan Medina arch -->
+  <path d="M4 22v-10c0-4 3.5-8 8-8s8 4 8 8v10" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M2 22h20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 22v-6a4 4 0 018 0v6" stroke="#2b2b2a" stroke-width="2"/>
+  <path d="M12 4l-1-2h2l-1 2" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="10" r="1" fill="#2b2b2a"/>
+</svg>

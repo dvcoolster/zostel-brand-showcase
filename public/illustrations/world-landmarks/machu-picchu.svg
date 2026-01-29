@@ -1,0 +1,41 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect x="0" y="0" width="200" height="80" fill="#99DDFF"/>
+
+  <!-- Clouds -->
+  <ellipse cx="40" cy="30" rx="20" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="55" cy="28" rx="15" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="25" rx="25" ry="12" fill="#FFFFFF"/>
+
+  <!-- Huayna Picchu (iconic peak) -->
+  <path d="M150 80L180 20l30 60" fill="#5A5A5A"/>
+  <path d="M180 20l15 30 15 30" fill="#2b2b2a" opacity="0.3"/>
+
+  <!-- Mountains background -->
+  <path d="M0 100L30 50l40 40 30-20 30 30h70v50H0z" fill="#6688CC" opacity="0.5"/>
+
+  <!-- Main plateau -->
+  <path d="M20 130L50 80l100 0 30 50z" fill="#00AA77"/>
+
+  <!-- Terraces -->
+  <path d="M55 85h90" stroke="#008866" stroke-width="3"/>
+  <path d="M50 95h95" stroke="#008866" stroke-width="3"/>
+  <path d="M45 105h100" stroke="#008866" stroke-width="3"/>
+  <path d="M40 115h105" stroke="#008866" stroke-width="3"/>
+
+  <!-- Stone buildings -->
+  <rect x="70" y="75" width="15" height="12" fill="#8B8B8B"/>
+  <rect x="90" y="72" width="20" height="15" fill="#8B8B8B"/>
+  <rect x="115" y="75" width="15" height="12" fill="#8B8B8B"/>
+
+  <!-- Temple of the Sun (circular) -->
+  <ellipse cx="100" cy="78" rx="8" ry="4" fill="#A0A0A0"/>
+
+  <!-- Ground/base -->
+  <rect x="0" y="130" width="200" height="20" fill="#00AA77"/>
+
+  <!-- Llama -->
+  <ellipse cx="160" cy="118" rx="8" ry="5" fill="#F0EDDE"/>
+  <circle cx="166" cy="113" r="3" fill="#F0EDDE"/>
+  <path d="M166 110v-4" stroke="#F0EDDE" stroke-width="2" stroke-linecap="round"/>
+</svg>

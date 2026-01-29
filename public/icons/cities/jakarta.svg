@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monas monument -->
+  <rect x="10" y="6" width="4" height="14" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tapered top -->
+  <path d="M10 6L12 2L14 6" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flame on top -->
+  <circle cx="12" cy="3" r="1.5" fill="#2b2b2a"/>
+  <!-- Base platform -->
+  <rect x="6" y="18" width="12" height="2" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Museum base -->
+  <path d="M4 20H20" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

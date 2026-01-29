@@ -1,0 +1,84 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wall -->
+  <rect x="0" y="0" width="200" height="150" fill="#F0EDDE"/>
+
+  <!-- Floor -->
+  <rect x="0" y="120" width="200" height="30" fill="#8B4513"/>
+
+  <!-- Bunk bed frame -->
+  <rect x="20" y="30" width="70" height="90" stroke="#5A5A5A" stroke-width="4" fill="none"/>
+  <!-- Middle bunk divider -->
+  <path d="M20 70H90" stroke="#5A5A5A" stroke-width="4"/>
+
+  <!-- Lower bunk bedding -->
+  <rect x="24" y="75" width="62" height="35" fill="#FFFFFF"/>
+  <rect x="24" y="75" width="62" height="8" fill="#f15824"/>
+  <rect x="24" y="78" width="15" height="25" rx="2" fill="#FFCC77"/>
+
+  <!-- Upper bunk bedding -->
+  <rect x="24" y="35" width="62" height="30" fill="#FFFFFF"/>
+  <rect x="24" y="35" width="62" height="8" fill="#00AA77"/>
+  <rect x="24" y="38" width="15" height="22" rx="2" fill="#FFCC77"/>
+
+  <!-- Ladder -->
+  <rect x="85" y="30" width="5" height="90" fill="#5A5A5A"/>
+  <path d="M85 45H95" stroke="#5A5A5A" stroke-width="3"/>
+  <path d="M85 60H95" stroke="#5A5A5A" stroke-width="3"/>
+  <path d="M85 80H95" stroke="#5A5A5A" stroke-width="3"/>
+  <path d="M85 95H95" stroke="#5A5A5A" stroke-width="3"/>
+
+  <!-- Second bunk bed -->
+  <rect x="110" y="30" width="70" height="90" stroke="#5A5A5A" stroke-width="4" fill="none"/>
+  <path d="M110 70H180" stroke="#5A5A5A" stroke-width="4"/>
+
+  <!-- Lower bunk 2 -->
+  <rect x="114" y="75" width="62" height="35" fill="#FFFFFF"/>
+  <rect x="114" y="75" width="62" height="8" fill="#0066CC"/>
+  <rect x="114" y="78" width="15" height="25" rx="2" fill="#FFCC77"/>
+
+  <!-- Upper bunk 2 -->
+  <rect x="114" y="35" width="62" height="30" fill="#FFFFFF"/>
+  <rect x="114" y="35" width="62" height="8" fill="#FFAA00"/>
+  <rect x="114" y="38" width="15" height="22" rx="2" fill="#FFCC77"/>
+
+  <!-- Window between bunks -->
+  <rect x="95" y="25" width="10" height="30" fill="#99DDFF"/>
+  <path d="M100 25V55" stroke="#5A5A5A" stroke-width="2"/>
+
+  <!-- Curtains -->
+  <path d="M93 25C93 35 95 40 93 55" stroke="#FF0066" stroke-width="3"/>
+  <path d="M107 25C107 35 105 40 107 55" stroke="#FF0066" stroke-width="3"/>
+
+  <!-- String lights -->
+  <path d="M15 20H185" stroke="#5A5A5A" stroke-width="1"/>
+  <circle cx="30" cy="22" r="3" fill="#FFAA00"/>
+  <circle cx="50" cy="22" r="3" fill="#f15824"/>
+  <circle cx="70" cy="22" r="3" fill="#FF0066"/>
+  <circle cx="100" cy="22" r="3" fill="#00AA77"/>
+  <circle cx="130" cy="22" r="3" fill="#33CCCC"/>
+  <circle cx="150" cy="22" r="3" fill="#FFAA00"/>
+  <circle cx="170" cy="22" r="3" fill="#f15824"/>
+
+  <!-- Lockers -->
+  <rect x="5" y="80" width="12" height="35" fill="#5A5A5A"/>
+  <circle cx="11" cy="97" r="2" fill="#FFAA00"/>
+  <rect x="183" y="80" width="12" height="35" fill="#5A5A5A"/>
+  <circle cx="189" cy="97" r="2" fill="#FFAA00"/>
+
+  <!-- Backpack on floor -->
+  <rect x="45" y="110" width="12" height="15" rx="2" fill="#00AA77"/>
+  <path d="M48 110C48 108 51 106 51 106C51 106 54 108 54 110" stroke="#008866" stroke-width="2"/>
+
+  <!-- Shoes -->
+  <ellipse cx="145" cy="118" rx="5" ry="3" fill="#2b2b2a"/>
+  <ellipse cx="155" cy="118" rx="5" ry="3" fill="#2b2b2a"/>
+
+  <!-- Wall decorations -->
+  <rect x="95" y="60" width="10" height="8" fill="#FFAA00"/>
+  <rect x="96" y="61" width="3" height="3" fill="#f15824"/>
+  <rect x="101" y="61" width="3" height="3" fill="#00AA77"/>
+
+  <!-- Clock -->
+  <circle cx="100" cy="12" r="6" stroke="#5A5A5A" stroke-width="2" fill="#FFFFFF"/>
+  <path d="M100 10V12H102" stroke="#2b2b2a" stroke-width="1"/>
+</svg>

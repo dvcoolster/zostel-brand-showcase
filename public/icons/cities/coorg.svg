@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Coffee plant with beans -->
+  <path d="M12 20V8" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 8C10 8 8 6 8 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 8C14 8 16 6 16 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Coffee beans -->
+  <ellipse cx="8" cy="12" rx="2" ry="3" stroke="#2b2b2a" stroke-width="2"/>
+  <ellipse cx="16" cy="12" rx="2" ry="3" stroke="#2b2b2a" stroke-width="2"/>
+  <!-- Leaves -->
+  <path d="M6 16C4 14 4 12 6 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 16C20 14 20 12 18 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>

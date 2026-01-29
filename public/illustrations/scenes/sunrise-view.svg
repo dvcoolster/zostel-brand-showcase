@@ -1,0 +1,62 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient sky layers -->
+  <rect width="200" height="150" fill="#1a1a2e"/>
+  <rect width="200" height="120" fill="#FF0066" opacity="0.2"/>
+  <rect width="200" height="90" fill="#f15824" opacity="0.3"/>
+  <rect width="200" height="60" fill="#FFAA00" opacity="0.4"/>
+
+  <!-- Stars fading -->
+  <circle cx="30" cy="20" r="1" fill="white" opacity="0.3"/>
+  <circle cx="170" cy="25" r="1" fill="white" opacity="0.3"/>
+  <circle cx="90" cy="15" r="0.75" fill="white" opacity="0.2"/>
+
+  <!-- Sun rising -->
+  <circle cx="100" cy="70" r="35" fill="#FFAA00"/>
+  <circle cx="100" cy="70" r="30" fill="#f15824" opacity="0.3"/>
+  <circle cx="100" cy="70" r="25" fill="#FFCC77" opacity="0.5"/>
+
+  <!-- Sun rays -->
+  <path d="M100 30V15" stroke="#FFAA00" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M60 50L50 40" stroke="#FFAA00" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M140 50L150 40" stroke="#FFAA00" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M45 70H30" stroke="#FFAA00" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M155 70H170" stroke="#FFAA00" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Mountain silhouettes -->
+  <path d="M0 150L30 90L60 120L100 75L140 105L180 85L200 100V150H0Z" fill="#2b2b2a"/>
+  <path d="M0 150L40 110L80 130L120 100L160 120L200 110V150H0Z" fill="#2b2b2a" opacity="0.7"/>
+
+  <!-- Mist in valley -->
+  <ellipse cx="100" cy="135" rx="80" ry="15" fill="white" opacity="0.2"/>
+  <ellipse cx="60" cy="140" rx="50" ry="10" fill="white" opacity="0.15"/>
+  <ellipse cx="140" cy="138" rx="45" ry="10" fill="white" opacity="0.15"/>
+
+  <!-- Viewing deck/platform -->
+  <rect x="75" y="125" width="50" height="3" fill="#5A5A5A"/>
+  <path d="M75 128V135" stroke="#5A5A5A" stroke-width="3"/>
+  <path d="M125 128V135" stroke="#5A5A5A" stroke-width="3"/>
+
+  <!-- Railing -->
+  <path d="M75 127H125" stroke="#5A5A5A" stroke-width="2"/>
+  <path d="M85 127V132" stroke="#5A5A5A" stroke-width="1"/>
+  <path d="M95 127V132" stroke="#5A5A5A" stroke-width="1"/>
+  <path d="M105 127V132" stroke="#5A5A5A" stroke-width="1"/>
+  <path d="M115 127V132" stroke="#5A5A5A" stroke-width="1"/>
+
+  <!-- Person watching sunrise -->
+  <circle cx="100" cy="115" r="5" fill="#2b2b2a"/>
+  <path d="M100 120V128" stroke="#2b2b2a" stroke-width="2.5"/>
+  <!-- Arms on railing -->
+  <path d="M96 123H104" stroke="#2b2b2a" stroke-width="2"/>
+
+  <!-- Coffee mug -->
+  <rect x="105" y="122" width="4" height="5" fill="#5A5A5A"/>
+  <path d="M109 123C110 123 111 124 111 125C111 126 110 127 109 127" stroke="#5A5A5A" stroke-width="1"/>
+  <!-- Steam -->
+  <path d="M107 120C106 118 108 117 107 115" stroke="#5A5A5A" stroke-width="1" opacity="0.5"/>
+
+  <!-- Birds flying -->
+  <path d="M50 85C52 83 54 85 56 83" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M150 80C152 78 154 80 156 78" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M130 75C132 73 134 75 136 73" stroke="#2b2b2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

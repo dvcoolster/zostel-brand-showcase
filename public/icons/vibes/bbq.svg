@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Grill bowl -->
+  <path d="M4 12C4 12 4 16 8 18H16C20 16 20 12 20 12" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Grill grate -->
+  <path d="M6 12H18" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Legs -->
+  <path d="M8 18L6 22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 18L18 22" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Smoke -->
+  <path d="M10 10C10 8 11 6 10 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14 10C14 8 15 6 14 4" stroke="#2b2b2a" stroke-width="2" stroke-linecap="round"/>
+</svg>
