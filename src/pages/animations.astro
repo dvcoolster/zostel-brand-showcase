@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AnimationsShowcase from '../components/AnimationsShowcase';
+import LottieExporter from '../components/lottie/LottieExporter';
 ---
 
 <BaseLayout title="Animations | Zostel Brand System">
@@ -9,11 +10,30 @@ import AnimationsShowcase from '../components/AnimationsShowcase';
       <div class="text-center mb-12">
         <h1 class="text-5xl font-bold text-zostel-grey mb-4">Animations</h1>
         <p class="text-xl text-zostel-grey/70 max-w-2xl mx-auto">
-          Programmatic Lottie animations and CSS transitions that bring the Zostel brand to life.
+          A complete motion design system with 23+ Lottie animations, 20+ CSS animations,
+          Framer Motion components, and spring physics presets.
         </p>
+        <div class="flex flex-wrap justify-center gap-3 mt-6">
+          <span class="px-3 py-1 bg-zostel-orange/10 text-zostel-orange rounded-full text-sm font-bold">Lottie JSON</span>
+          <span class="px-3 py-1 bg-water-3/10 text-water-3 rounded-full text-sm font-bold">CSS Keyframes</span>
+          <span class="px-3 py-1 bg-field-2/10 text-field-2 rounded-full text-sm font-bold">Framer Motion</span>
+          <span class="px-3 py-1 bg-valley-1/10 text-valley-1 rounded-full text-sm font-bold">Spring Physics</span>
+        </div>
       </div>
 
       <AnimationsShowcase client:load />
+
+      <!-- Lottie Exporter Section -->
+      <div class="mt-20">
+        <div class="text-center mb-10">
+          <h2 class="text-4xl font-bold text-zostel-grey mb-3">Animation Explorer & Exporter</h2>
+          <p class="text-lg text-zostel-grey/60 max-w-2xl mx-auto">
+            Browse, preview, and export any animation as Lottie JSON. Inspired by LottieFiles workflow.
+          </p>
+        </div>
+
+        <LottieExporter client:load />
+      </div>
     </div>
   </section>
 </BaseLayout>

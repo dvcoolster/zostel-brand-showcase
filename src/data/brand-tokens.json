@@ -277,78 +277,143 @@
     "logo": [
       {
         "name": "symbol-assembly",
-        "description": "6 arrows fly in from different directions to form the star",
+        "description": "Star scales up with bounce and slight rotation",
         "duration": "1.5s",
-        "easing": "ease-out"
+        "easing": "ease-out",
+        "implemented": true
       },
       {
         "name": "symbol-pulse",
         "description": "Gentle breathing/pulse effect",
         "duration": "2s",
         "easing": "ease-in-out",
-        "loop": true
+        "loop": true,
+        "implemented": true
       },
       {
         "name": "symbol-rotation",
         "description": "Slow 360-degree rotation",
         "duration": "8s",
         "easing": "linear",
-        "loop": true
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "symbol-draw",
+        "description": "Stroke-based drawing reveal with fill fade-in",
+        "duration": "2s",
+        "easing": "ease-out",
+        "implemented": true
       }
     ],
     "icons": [
       {
-        "name": "amenity-bounce",
-        "description": "Subtle bounce on icon appearance",
-        "duration": "0.5s"
+        "name": "icon-bounce",
+        "description": "Bouncy entrance for icons and elements",
+        "duration": "0.6s",
+        "implemented": true
       },
       {
         "name": "compass-spin",
-        "description": "Compass needle finding north",
-        "duration": "1s"
+        "description": "Compass needle finding north with overshoot",
+        "duration": "1.2s",
+        "implemented": true
       },
       {
         "name": "campfire-flicker",
-        "description": "Animated flames",
+        "description": "Flickering flames for outdoor theme",
         "duration": "1s",
-        "loop": true
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "loading-spinner",
+        "description": "Brand-styled rotating dot loader",
+        "duration": "1.2s",
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "confetti-burst",
+        "description": "Celebration burst with brand-colored particles",
+        "duration": "2s",
+        "implemented": true
+      },
+      {
+        "name": "backpack-bounce",
+        "description": "Backpack with spring physics entrance",
+        "duration": "1s",
+        "implemented": true
       }
     ],
     "illustrations": [
       {
         "name": "tree-sway",
-        "description": "Gentle wind movement",
+        "description": "Gentle wind-blown tree motion",
         "duration": "3s",
-        "loop": true
+        "loop": true,
+        "implemented": true
       },
       {
         "name": "water-waves",
         "description": "Flowing wave pattern",
         "duration": "2s",
-        "loop": true
+        "loop": true,
+        "implemented": true
       },
       {
         "name": "sun-rays",
-        "description": "Radiating ray animation",
+        "description": "Rotating sun with pulsing rays",
         "duration": "4s",
-        "loop": true
+        "loop": true,
+        "implemented": true
       },
       {
         "name": "bird-flight",
-        "description": "Birds taking off",
-        "duration": "2s"
+        "description": "Flock of birds taking off and flying across",
+        "duration": "2s",
+        "implemented": true
       },
       {
         "name": "mountain-parallax",
-        "description": "Layered mountain reveal",
-        "duration": "1.5s"
+        "description": "Layered mountain ranges with depth reveal",
+        "duration": "1.5s",
+        "implemented": true
+      },
+      {
+        "name": "star-twinkle",
+        "description": "Night sky with twinkling star field",
+        "duration": "4s",
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "rain",
+        "description": "Gentle rain drops falling diagonally",
+        "duration": "1.5s",
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "snow",
+        "description": "Snowflakes drifting down with rotation",
+        "duration": "3s",
+        "loop": true,
+        "implemented": true
+      },
+      {
+        "name": "path-draw",
+        "description": "Animated travel path drawing with waypoints",
+        "duration": "2.5s",
+        "implemented": true
       }
     ],
     "mascot": [
       {
         "name": "zman-flying",
-        "description": "Superhero flying across",
-        "duration": "2s"
+        "description": "Superhero mascot flying across with cape animation",
+        "duration": "2s",
+        "implemented": true
       },
       {
         "name": "zman-wave",
@@ -359,29 +424,70 @@
     "patterns": [
       {
         "name": "gond-flow",
-        "description": "Repeating wave motion",
+        "description": "Traditional Gond art-inspired fish-scale pattern motion",
         "duration": "3s",
-        "loop": true
+        "loop": true,
+        "implemented": true
       },
       {
         "name": "khovar-pulse",
-        "description": "Expanding circles",
+        "description": "Expanding concentric circles in Khovar tribal style",
         "duration": "2s",
-        "loop": true
+        "loop": true,
+        "implemented": true
       }
     ],
     "transitions": [
       {
-        "name": "theme-line-reveal",
-        "description": "Words appearing sequentially",
+        "name": "staggered-reveal",
+        "description": "Words appearing sequentially with offset",
         "duration": "1.5s",
-        "stagger": "0.2s"
+        "stagger": "0.2s",
+        "implemented": true
       },
       {
         "name": "band-slide",
         "description": "Header band sliding in",
         "duration": "0.5s"
       }
+    ]
+  },
+  "animationSystem": {
+    "springs": {
+      "gentle": { "stiffness": 120, "damping": 14, "mass": 1, "use": "Cards, panels" },
+      "bouncy": { "stiffness": 300, "damping": 10, "mass": 0.8, "use": "Icons, badges" },
+      "stiff": { "stiffness": 400, "damping": 30, "mass": 1, "use": "Toggles, buttons" },
+      "wobbly": { "stiffness": 180, "damping": 8, "mass": 1, "use": "Notifications" },
+      "slow": { "stiffness": 80, "damping": 20, "mass": 1.2, "use": "Page transitions" },
+      "snap": { "stiffness": 500, "damping": 25, "mass": 0.5, "use": "Micro-interactions" },
+      "float": { "stiffness": 60, "damping": 12, "mass": 1.5, "use": "Hover/ambient" }
+    },
+    "easings": {
+      "standard": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "enter": "cubic-bezier(0, 0, 0.2, 1)",
+      "exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "bounce": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "elastic": "cubic-bezier(0.68, -0.55, 0.27, 1.55)"
+    },
+    "durations": {
+      "instant": "100ms",
+      "fast": "150ms",
+      "normal": "300ms",
+      "slow": "500ms",
+      "slower": "700ms",
+      "page": "600ms",
+      "ambient": "3000ms"
+    },
+    "cssAnimations": [
+      "pulse", "float", "rotate", "fade-up", "fade-down", "fade-left", "fade-right",
+      "bounce", "bounce-in", "shake", "wiggle", "elastic", "scale-up",
+      "flip-x", "flip-y", "typewriter", "gradient-shift", "morph",
+      "glow-pulse", "ping", "spin-slow", "swing", "rubber-band", "heartbeat", "shimmer"
+    ],
+    "motionComponents": [
+      "ScrollReveal", "StaggerList", "StaggerItem", "InteractiveCard",
+      "Floating", "PulseGlow", "Spinner", "Shake", "TapBounce",
+      "PageTransition", "CountUp", "TextReveal", "Parallax"
     ]
   },
   "metadata": {
